@@ -1,0 +1,24 @@
+# Raw third-party data (download separately; see data/README.md)
+data/opera/
+data/bcf/
+data/envirotox/
+
+# Keep the curated analysis-ready data
+!data/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log

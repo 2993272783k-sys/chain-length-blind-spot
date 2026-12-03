@@ -1,0 +1,11 @@
+dataset,task,N,degen_series_ge2,degen_series_ge3,degen_mols_dn1,degen_mols_dn2,pairs_dn2,linear_pairs,macrocycle_pairs,extra_fold2048_collisions,classes,units,dy_median,dy_p90,dy_max,label_disagree_pct
+OPERA_LogP,reg,14021,110,60,358,286,382,306,76,0,"{'Alkyl_Aliphatic': 338, 'Halogenated_Aliph': 2, 'Surfactant_Ethox_Sulf': 41, 'PFAS': 1}","{'CH2': 344, 'C2H4O': 37, 'CF2': 1}",1.47,3.788,8.455,
+OPERA_WS,reg,4189,44,23,161,124,272,252,20,0,"{'Alkyl_Aliphatic': 269, 'Halogenated_Aliph': 2, 'Other': 1}",{'CH2': 272},1.599,3.963,7.152,
+OPERA_VP,reg,2701,41,22,231,208,930,905,25,0,"{'Alkyl_Aliphatic': 750, 'Halogenated_Aliph': 179, 'PFAS': 1}","{'CH2': 929, 'CF2': 1}",2.794,6.509,12.931,
+OPERA_BP,reg,5414,87,48,393,333,1267,1176,91,0,"{'Alkyl_Aliphatic': 1154, 'Halogenated_Aliph': 85, 'Surfactant_Ethox_Sulf': 1, 'PFAS': 27}","{'CH2': 1239, 'C2H4O': 1, 'CF2': 27}",87.0,210.96,449.5,
+OPERA_MP,reg,8571,110,62,551,513,2016,1896,120,0,"{'Alkyl_Aliphatic': 1854, 'Halogenated_Aliph': 139, 'Surfactant_Ethox_Sulf': 6, 'PFAS': 17}","{'CH2': 1995, 'C2H4O': 4, 'CF2': 17}",38.5,92.8,289.0,
+OPERA_RBioDeg,cls,1602,29,9,117,115,612,610,2,0,"{'Alkyl_Aliphatic': 600, 'Halogenated_Aliph': 1, 'Surfactant_Ethox_Sulf': 7, 'PFAS': 4}","{'CH2': 608, 'CF2': 4}",0.0,0.0,1.0,5.72
+BCF_Curated,reg,1690,18,6,53,49,72,71,1,0,"{'PFAS': 42, 'Alkyl_Aliphatic': 25, 'Surfactant_Ethox_Sulf': 4, 'Other': 1}","{'CF2': 42, 'CH2': 30}",1.207,2.505,3.61,
+EnviroTox_FISH,reg,2202,22,9,67,57,77,76,1,0,"{'Alkyl_Aliphatic': 68, 'Halogenated_Aliph': 1, 'Surfactant_Ethox_Sulf': 8}",{'CH2': 77},1.017,2.04,2.958,
+EnviroTox_INVERT,reg,1883,18,10,62,55,105,105,0,0,"{'Alkyl_Aliphatic': 96, 'Surfactant_Ethox_Sulf': 9}",{'CH2': 105},1.426,2.702,3.622,
+EnviroTox_GHS_Min,reg_ghs,2982,30,18,104,94,150,149,1,0,"{'Alkyl_Aliphatic': 122, 'Halogenated_Aliph': 7, 'Surfactant_Ethox_Sulf': 21}","{'CH2': 148, 'C2H4O': 2}",1.176,2.786,4.607,

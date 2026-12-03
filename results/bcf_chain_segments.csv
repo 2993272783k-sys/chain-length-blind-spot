@@ -1,0 +1,10 @@
+segment,n_mols,mean_true_logBCF,metric,MAE_AllTiesPool,MAE_Strict1NN
+C6-C8,13,1.574,Bin_Morgan_r2,1.3797,1.6982
+C6-C8,13,1.574,Count_Morgan_r2,0.6933,0.6933
+C6-C8,13,1.574,Count_AtomPair,0.5186,0.5186
+C9-C12,18,2.842,Bin_Morgan_r2,0.8768,0.9772
+C9-C12,18,2.842,Count_Morgan_r2,0.9298,0.9298
+C9-C12,18,2.842,Count_AtomPair,0.9088,0.9088
+C13+,22,2.357,Bin_Morgan_r2,0.9555,0.95
+C13+,22,2.357,Count_Morgan_r2,0.9655,0.9655
+C13+,22,2.357,Count_AtomPair,0.8309,0.8309

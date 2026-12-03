@@ -1,0 +1,13 @@
+dataset,similarity_kernel,model,Global_Q2,Global_MAE,Degen_Q2,Degen_MAE,Degen_Pct_CVsim_Zero
+OPERA_VP,Binary_Morgan_r2,qRASAR_Ridge,0.8577,0.9502,0.8172,0.9105,66.7
+OPERA_VP,Binary_Morgan_r2,qRASAR_RF,0.8934,0.7947,0.9185,0.5975,66.7
+OPERA_VP,Count_Morgan_r2,qRASAR_Ridge,0.8848,0.8363,0.9206,0.5564,0.0
+OPERA_VP,Count_Morgan_r2,qRASAR_RF,0.898,0.769,0.9397,0.4932,0.0
+BCF_Curated,Binary_Morgan_r2,qRASAR_Ridge,0.6383,0.6586,0.0873,0.8255,18.9
+BCF_Curated,Binary_Morgan_r2,qRASAR_RF,0.6936,0.5921,0.0597,0.8914,18.9
+BCF_Curated,Count_Morgan_r2,qRASAR_Ridge,0.6555,0.6423,0.404,0.666,0.0
+BCF_Curated,Count_Morgan_r2,qRASAR_RF,0.6924,0.5908,0.2815,0.7257,0.0
+EnviroTox_INVERT,Binary_Morgan_r2,qRASAR_Ridge,0.5891,0.8019,0.4529,0.8175,32.3
+EnviroTox_INVERT,Binary_Morgan_r2,qRASAR_RF,0.5964,0.7843,0.5398,0.7501,32.3
+EnviroTox_INVERT,Count_Morgan_r2,qRASAR_Ridge,0.6067,0.7777,0.6124,0.6688,0.0
+EnviroTox_INVERT,Count_Morgan_r2,qRASAR_RF,0.5975,0.7772,0.6484,0.6443,0.0

@@ -1,0 +1,931 @@
+i,j,dk,unit,dy,chem_class,name_i,name_j,formula_i,formula_j,y_i,y_j
+23,24,2,CH2,0.2788000000000004,Alkyl_Aliphatic,Hexadecanoic acid,Octadecanoic acid,C16H32O2,C18H36O2,-6.4202,-6.1414
+23,591,9,CH2,4.4496,Alkyl_Aliphatic,Hexadecanoic acid,Heptanoic acid,C16H32O2,C7H14O2,-6.4202,-1.9706
+23,624,7,CH2,3.6377,Alkyl_Aliphatic,Hexadecanoic acid,Nonanoic acid,C16H32O2,C9H18O2,-6.4202,-2.7825
+23,635,5,CH2,4.001,Alkyl_Aliphatic,Hexadecanoic acid,Undecanoic acid,C16H32O2,C11H22O2,-6.4202,-2.4192
+23,746,8,CH2,3.9896000000000003,Alkyl_Aliphatic,Hexadecanoic acid,Octanoic acid,C16H32O2,C8H16O2,-6.4202,-2.4306
+23,806,4,CH2,1.6249000000000002,Alkyl_Aliphatic,Hexadecanoic acid,Dodecanoic acid,C16H32O2,C12H24O2,-6.4202,-4.7953
+23,871,6,CH2,2.9838000000000005,Alkyl_Aliphatic,Hexadecanoic acid,Decanoic acid,C16H32O2,C10H20O2,-6.4202,-3.4364
+23,1016,2,CH2,0.5663,Alkyl_Aliphatic,Hexadecanoic acid,Tetradecanoic acid,C16H32O2,C14H28O2,-6.4202,-5.8539
+23,1251,3,CH2,1.5206,Alkyl_Aliphatic,Hexadecanoic acid,Tridecanoic acid,C16H32O2,C13H26O2,-6.4202,-4.8996
+23,2340,4,CH2,2.3213999999999997,Alkyl_Aliphatic,Hexadecanoic acid,Eicosanoic acid,C16H32O2,C20H40O2,-6.4202,-8.7416
+24,591,11,CH2,4.1708,Alkyl_Aliphatic,Octadecanoic acid,Heptanoic acid,C18H36O2,C7H14O2,-6.1414,-1.9706
+24,624,9,CH2,3.3588999999999998,Alkyl_Aliphatic,Octadecanoic acid,Nonanoic acid,C18H36O2,C9H18O2,-6.1414,-2.7825
+24,635,7,CH2,3.7222,Alkyl_Aliphatic,Octadecanoic acid,Undecanoic acid,C18H36O2,C11H22O2,-6.1414,-2.4192
+24,746,10,CH2,3.7108,Alkyl_Aliphatic,Octadecanoic acid,Octanoic acid,C18H36O2,C8H16O2,-6.1414,-2.4306
+24,806,6,CH2,1.3460999999999999,Alkyl_Aliphatic,Octadecanoic acid,Dodecanoic acid,C18H36O2,C12H24O2,-6.1414,-4.7953
+24,871,8,CH2,2.705,Alkyl_Aliphatic,Octadecanoic acid,Decanoic acid,C18H36O2,C10H20O2,-6.1414,-3.4364
+24,1016,4,CH2,0.28749999999999964,Alkyl_Aliphatic,Octadecanoic acid,Tetradecanoic acid,C18H36O2,C14H28O2,-6.1414,-5.8539
+24,1251,5,CH2,1.2417999999999996,Alkyl_Aliphatic,Octadecanoic acid,Tridecanoic acid,C18H36O2,C13H26O2,-6.1414,-4.8996
+24,1344,3,CH2,0.2201000000000004,Alkyl_Aliphatic,Octadecanoic acid,Pentadecanoic acid,C18H36O2,C15H30O2,-6.1414,-6.3615
+24,2340,2,CH2,2.6002,Alkyl_Aliphatic,Octadecanoic acid,Eicosanoic acid,C18H36O2,C20H40O2,-6.1414,-8.7416
+591,624,2,CH2,0.8119000000000003,Alkyl_Aliphatic,Heptanoic acid,Nonanoic acid,C7H14O2,C9H18O2,-1.9706,-2.7825
+591,635,4,CH2,0.4486000000000001,Alkyl_Aliphatic,Heptanoic acid,Undecanoic acid,C7H14O2,C11H22O2,-1.9706,-2.4192
+591,806,5,CH2,2.8247,Alkyl_Aliphatic,Heptanoic acid,Dodecanoic acid,C7H14O2,C12H24O2,-1.9706,-4.7953
+591,871,3,CH2,1.4658,Alkyl_Aliphatic,Heptanoic acid,Decanoic acid,C7H14O2,C10H20O2,-1.9706,-3.4364
+591,949,10,CH2,5.2349,Alkyl_Aliphatic,Heptanoic acid,Heptadecanoic acid,C7H14O2,C17H34O2,-1.9706,-7.2055
+591,1016,7,CH2,3.8833,Alkyl_Aliphatic,Heptanoic acid,Tetradecanoic acid,C7H14O2,C14H28O2,-1.9706,-5.8539
+591,1251,6,CH2,2.9290000000000003,Alkyl_Aliphatic,Heptanoic acid,Tridecanoic acid,C7H14O2,C13H26O2,-1.9706,-4.8996
+591,1344,8,CH2,4.3909,Alkyl_Aliphatic,Heptanoic acid,Pentadecanoic acid,C7H14O2,C15H30O2,-1.9706,-6.3615
+591,2340,13,CH2,6.771,Alkyl_Aliphatic,Heptanoic acid,Eicosanoic acid,C7H14O2,C20H40O2,-1.9706,-8.7416
+624,635,2,CH2,0.3633000000000002,Alkyl_Aliphatic,Nonanoic acid,Undecanoic acid,C9H18O2,C11H22O2,-2.7825,-2.4192
+624,806,3,CH2,2.0128,Alkyl_Aliphatic,Nonanoic acid,Dodecanoic acid,C9H18O2,C12H24O2,-2.7825,-4.7953
+624,949,8,CH2,4.423,Alkyl_Aliphatic,Nonanoic acid,Heptadecanoic acid,C9H18O2,C17H34O2,-2.7825,-7.2055
+624,1016,5,CH2,3.0714,Alkyl_Aliphatic,Nonanoic acid,Tetradecanoic acid,C9H18O2,C14H28O2,-2.7825,-5.8539
+624,1251,4,CH2,2.1171,Alkyl_Aliphatic,Nonanoic acid,Tridecanoic acid,C9H18O2,C13H26O2,-2.7825,-4.8996
+624,1344,6,CH2,3.579,Alkyl_Aliphatic,Nonanoic acid,Pentadecanoic acid,C9H18O2,C15H30O2,-2.7825,-6.3615
+624,2340,11,CH2,5.959099999999999,Alkyl_Aliphatic,Nonanoic acid,Eicosanoic acid,C9H18O2,C20H40O2,-2.7825,-8.7416
+635,746,3,CH2,0.011400000000000077,Alkyl_Aliphatic,Undecanoic acid,Octanoic acid,C11H22O2,C8H16O2,-2.4192,-2.4306
+635,949,6,CH2,4.7863,Alkyl_Aliphatic,Undecanoic acid,Heptadecanoic acid,C11H22O2,C17H34O2,-2.4192,-7.2055
+635,1016,3,CH2,3.4347000000000003,Alkyl_Aliphatic,Undecanoic acid,Tetradecanoic acid,C11H22O2,C14H28O2,-2.4192,-5.8539
+635,1251,2,CH2,2.4804000000000004,Alkyl_Aliphatic,Undecanoic acid,Tridecanoic acid,C11H22O2,C13H26O2,-2.4192,-4.8996
+635,1344,4,CH2,3.9423000000000004,Alkyl_Aliphatic,Undecanoic acid,Pentadecanoic acid,C11H22O2,C15H30O2,-2.4192,-6.3615
+635,2340,9,CH2,6.3224,Alkyl_Aliphatic,Undecanoic acid,Eicosanoic acid,C11H22O2,C20H40O2,-2.4192,-8.7416
+746,806,4,CH2,2.3647,Alkyl_Aliphatic,Octanoic acid,Dodecanoic acid,C8H16O2,C12H24O2,-2.4306,-4.7953
+746,871,2,CH2,1.0057999999999998,Alkyl_Aliphatic,Octanoic acid,Decanoic acid,C8H16O2,C10H20O2,-2.4306,-3.4364
+746,949,9,CH2,4.7749,Alkyl_Aliphatic,Octanoic acid,Heptadecanoic acid,C8H16O2,C17H34O2,-2.4306,-7.2055
+746,1016,6,CH2,3.4233000000000002,Alkyl_Aliphatic,Octanoic acid,Tetradecanoic acid,C8H16O2,C14H28O2,-2.4306,-5.8539
+746,1251,5,CH2,2.4690000000000003,Alkyl_Aliphatic,Octanoic acid,Tridecanoic acid,C8H16O2,C13H26O2,-2.4306,-4.8996
+746,1344,7,CH2,3.9309000000000003,Alkyl_Aliphatic,Octanoic acid,Pentadecanoic acid,C8H16O2,C15H30O2,-2.4306,-6.3615
+746,2340,12,CH2,6.311,Alkyl_Aliphatic,Octanoic acid,Eicosanoic acid,C8H16O2,C20H40O2,-2.4306,-8.7416
+806,871,2,CH2,1.3589000000000002,Alkyl_Aliphatic,Dodecanoic acid,Decanoic acid,C12H24O2,C10H20O2,-4.7953,-3.4364
+806,949,5,CH2,2.4101999999999997,Alkyl_Aliphatic,Dodecanoic acid,Heptadecanoic acid,C12H24O2,C17H34O2,-4.7953,-7.2055
+806,1016,2,CH2,1.0586000000000002,Alkyl_Aliphatic,Dodecanoic acid,Tetradecanoic acid,C12H24O2,C14H28O2,-4.7953,-5.8539
+806,1344,3,CH2,1.5662000000000003,Alkyl_Aliphatic,Dodecanoic acid,Pentadecanoic acid,C12H24O2,C15H30O2,-4.7953,-6.3615
+806,2340,8,CH2,3.9463,Alkyl_Aliphatic,Dodecanoic acid,Eicosanoic acid,C12H24O2,C20H40O2,-4.7953,-8.7416
+871,949,7,CH2,3.7691,Alkyl_Aliphatic,Decanoic acid,Heptadecanoic acid,C10H20O2,C17H34O2,-3.4364,-7.2055
+871,1016,4,CH2,2.4175000000000004,Alkyl_Aliphatic,Decanoic acid,Tetradecanoic acid,C10H20O2,C14H28O2,-3.4364,-5.8539
+871,1251,3,CH2,1.4632000000000005,Alkyl_Aliphatic,Decanoic acid,Tridecanoic acid,C10H20O2,C13H26O2,-3.4364,-4.8996
+871,1344,5,CH2,2.9251000000000005,Alkyl_Aliphatic,Decanoic acid,Pentadecanoic acid,C10H20O2,C15H30O2,-3.4364,-6.3615
+871,2340,10,CH2,5.3052,Alkyl_Aliphatic,Decanoic acid,Eicosanoic acid,C10H20O2,C20H40O2,-3.4364,-8.7416
+949,1016,3,CH2,1.3515999999999995,Alkyl_Aliphatic,Heptadecanoic acid,Tetradecanoic acid,C17H34O2,C14H28O2,-7.2055,-5.8539
+949,1251,4,CH2,2.3058999999999994,Alkyl_Aliphatic,Heptadecanoic acid,Tridecanoic acid,C17H34O2,C13H26O2,-7.2055,-4.8996
+949,1344,2,CH2,0.8439999999999994,Alkyl_Aliphatic,Heptadecanoic acid,Pentadecanoic acid,C17H34O2,C15H30O2,-7.2055,-6.3615
+949,2340,3,CH2,1.5361000000000002,Alkyl_Aliphatic,Heptadecanoic acid,Eicosanoic acid,C17H34O2,C20H40O2,-7.2055,-8.7416
+1016,2340,6,CH2,2.8876999999999997,Alkyl_Aliphatic,Tetradecanoic acid,Eicosanoic acid,C14H28O2,C20H40O2,-5.8539,-8.7416
+1251,1344,2,CH2,1.4619,Alkyl_Aliphatic,Tridecanoic acid,Pentadecanoic acid,C13H26O2,C15H30O2,-4.8996,-6.3615
+1251,2340,7,CH2,3.8419999999999996,Alkyl_Aliphatic,Tridecanoic acid,Eicosanoic acid,C13H26O2,C20H40O2,-4.8996,-8.7416
+1344,2340,5,CH2,2.3800999999999997,Alkyl_Aliphatic,Pentadecanoic acid,Eicosanoic acid,C15H30O2,C20H40O2,-6.3615,-8.7416
+87,582,3,CH2,1.7473999999999998,Alkyl_Aliphatic,Cyclopropane,Cyclohexane,C3H6,C6H12,3.7335,1.9861
+87,843,2,CH2,1.2312999999999996,Alkyl_Aliphatic,Cyclopropane,Cyclopentane,C3H6,C5H10,3.7335,2.5022
+87,847,4,CH2,2.399,Alkyl_Aliphatic,Cyclopropane,Cycloheptane,C3H6,C7H14,3.7335,1.3345
+87,848,7,CH2,3.9850999999999996,Alkyl_Aliphatic,Cyclopropane,Cyclodecane,C3H6,C10H20,3.7335,-0.2516
+87,2306,5,CH2,2.9922999999999997,Alkyl_Aliphatic,Cyclopropane,Cyclooctane,C3H6,C8H16,3.7335,0.7412
+582,848,4,CH2,2.2377,Alkyl_Aliphatic,Cyclohexane,Cyclodecane,C6H12,C10H20,1.9861,-0.2516
+582,2304,2,CH2,1.0838999999999999,Alkyl_Aliphatic,Cyclohexane,Cyclobutane,C6H12,C4H8,1.9861,3.07
+582,2306,2,CH2,1.2449,Alkyl_Aliphatic,Cyclohexane,Cyclooctane,C6H12,C8H16,1.9861,0.7412
+843,847,2,CH2,1.1677000000000002,Alkyl_Aliphatic,Cyclopentane,Cycloheptane,C5H10,C7H14,2.5022,1.3345
+843,848,5,CH2,2.7538,Alkyl_Aliphatic,Cyclopentane,Cyclodecane,C5H10,C10H20,2.5022,-0.2516
+843,2306,3,CH2,1.7610000000000001,Alkyl_Aliphatic,Cyclopentane,Cyclooctane,C5H10,C8H16,2.5022,0.7412
+847,848,3,CH2,1.5861,Alkyl_Aliphatic,Cycloheptane,Cyclodecane,C7H14,C10H20,1.3345,-0.2516
+847,2304,3,CH2,1.7354999999999998,Alkyl_Aliphatic,Cycloheptane,Cyclobutane,C7H14,C4H8,1.3345,3.07
+848,2304,6,CH2,3.3215999999999997,Alkyl_Aliphatic,Cyclodecane,Cyclobutane,C10H20,C4H8,-0.2516,3.07
+848,2306,2,CH2,0.9927999999999999,Alkyl_Aliphatic,Cyclodecane,Cyclooctane,C10H20,C8H16,-0.2516,0.7412
+2304,2306,4,CH2,2.3287999999999998,Alkyl_Aliphatic,Cyclobutane,Cyclooctane,C4H8,C8H16,3.07,0.7412
+206,682,4,CH2,2.1460999999999997,Alkyl_Aliphatic,Dihexyl phthalate,Dioctyl phthalate,C20H30O4,C24H38O4,-4.8539,-7.0
+414,722,3,CH2,2.0034000000000005,Alkyl_Aliphatic,Decylbenzene,1-Phenyltridecane,C16H26,C19H32,-2.8928,-4.8962
+414,1357,4,CH2,1.9741,Alkyl_Aliphatic,Decylbenzene,"Benzene, hexyl-",C16H26,C12H18,-2.8928,-0.9187
+414,1384,6,CH2,2.5558,Alkyl_Aliphatic,Decylbenzene,Hexadecylbenzene,C16H26,C22H38,-2.8928,-5.4486
+414,1475,2,CH2,0.9465999999999999,Alkyl_Aliphatic,Decylbenzene,"Benzene, octyl-",C16H26,C14H22,-2.8928,-1.9462
+414,2264,2,CH2,1.3988,Alkyl_Aliphatic,Decylbenzene,Dodecylbenzene,C16H26,C18H30,-2.8928,-4.2916
+414,2478,3,CH2,1.3841999999999999,Alkyl_Aliphatic,Decylbenzene,Heptylbenzene,C16H26,C13H20,-2.8928,-1.5086
+414,2487,4,CH2,1.7306000000000004,Alkyl_Aliphatic,Decylbenzene,Tetradecylbenzene,C16H26,C20H34,-2.8928,-4.6234
+414,2515,5,CH2,2.2499,Alkyl_Aliphatic,Decylbenzene,Pentadecylbenzene,C16H26,C21H36,-2.8928,-5.1427
+722,1357,7,CH2,3.9775000000000005,Alkyl_Aliphatic,1-Phenyltridecane,"Benzene, hexyl-",C19H32,C12H18,-4.8962,-0.9187
+722,1358,4,CH2,2.6528000000000005,Alkyl_Aliphatic,1-Phenyltridecane,1-Phenylnonane,C19H32,C15H24,-4.8962,-2.2434
+722,1384,3,CH2,0.5523999999999996,Alkyl_Aliphatic,1-Phenyltridecane,Hexadecylbenzene,C19H32,C22H38,-4.8962,-5.4486
+722,1475,5,CH2,2.95,Alkyl_Aliphatic,1-Phenyltridecane,"Benzene, octyl-",C19H32,C14H22,-4.8962,-1.9462
+722,1629,2,CH2,1.2807000000000004,Alkyl_Aliphatic,1-Phenyltridecane,1-Phenylundecane,C19H32,C17H28,-4.8962,-3.6155
+722,2478,6,CH2,3.3876000000000004,Alkyl_Aliphatic,1-Phenyltridecane,Heptylbenzene,C19H32,C13H20,-4.8962,-1.5086
+722,2515,2,CH2,0.24649999999999928,Alkyl_Aliphatic,1-Phenyltridecane,Pentadecylbenzene,C19H32,C21H36,-4.8962,-5.1427
+1357,1358,3,CH2,1.3247,Alkyl_Aliphatic,"Benzene, hexyl-",1-Phenylnonane,C12H18,C15H24,-0.9187,-2.2434
+1357,1384,10,CH2,4.5299,Alkyl_Aliphatic,"Benzene, hexyl-",Hexadecylbenzene,C12H18,C22H38,-0.9187,-5.4486
+1357,1475,2,CH2,1.0274999999999999,Alkyl_Aliphatic,"Benzene, hexyl-","Benzene, octyl-",C12H18,C14H22,-0.9187,-1.9462
+1357,1629,5,CH2,2.6968,Alkyl_Aliphatic,"Benzene, hexyl-",1-Phenylundecane,C12H18,C17H28,-0.9187,-3.6155
+1357,2264,6,CH2,3.3729,Alkyl_Aliphatic,"Benzene, hexyl-",Dodecylbenzene,C12H18,C18H30,-0.9187,-4.2916
+1357,2487,8,CH2,3.7047000000000003,Alkyl_Aliphatic,"Benzene, hexyl-",Tetradecylbenzene,C12H18,C20H34,-0.9187,-4.6234
+1357,2515,9,CH2,4.223999999999999,Alkyl_Aliphatic,"Benzene, hexyl-",Pentadecylbenzene,C12H18,C21H36,-0.9187,-5.1427
+1358,1384,7,CH2,3.2052,Alkyl_Aliphatic,1-Phenylnonane,Hexadecylbenzene,C15H24,C22H38,-2.2434,-5.4486
+1358,1629,2,CH2,1.3721,Alkyl_Aliphatic,1-Phenylnonane,1-Phenylundecane,C15H24,C17H28,-2.2434,-3.6155
+1358,2264,3,CH2,2.0482,Alkyl_Aliphatic,1-Phenylnonane,Dodecylbenzene,C15H24,C18H30,-2.2434,-4.2916
+1358,2478,2,CH2,0.7347999999999999,Alkyl_Aliphatic,1-Phenylnonane,Heptylbenzene,C15H24,C13H20,-2.2434,-1.5086
+1358,2487,5,CH2,2.3800000000000003,Alkyl_Aliphatic,1-Phenylnonane,Tetradecylbenzene,C15H24,C20H34,-2.2434,-4.6234
+1358,2515,6,CH2,2.8992999999999998,Alkyl_Aliphatic,1-Phenylnonane,Pentadecylbenzene,C15H24,C21H36,-2.2434,-5.1427
+1384,1475,8,CH2,3.5023999999999997,Alkyl_Aliphatic,Hexadecylbenzene,"Benzene, octyl-",C22H38,C14H22,-5.4486,-1.9462
+1384,1629,5,CH2,1.8331,Alkyl_Aliphatic,Hexadecylbenzene,1-Phenylundecane,C22H38,C17H28,-5.4486,-3.6155
+1384,2264,4,CH2,1.157,Alkyl_Aliphatic,Hexadecylbenzene,Dodecylbenzene,C22H38,C18H30,-5.4486,-4.2916
+1384,2478,9,CH2,3.94,Alkyl_Aliphatic,Hexadecylbenzene,Heptylbenzene,C22H38,C13H20,-5.4486,-1.5086
+1384,2487,2,CH2,0.8251999999999997,Alkyl_Aliphatic,Hexadecylbenzene,Tetradecylbenzene,C22H38,C20H34,-5.4486,-4.6234
+1475,1629,3,CH2,1.6693,Alkyl_Aliphatic,"Benzene, octyl-",1-Phenylundecane,C14H22,C17H28,-1.9462,-3.6155
+1475,2264,4,CH2,2.3453999999999997,Alkyl_Aliphatic,"Benzene, octyl-",Dodecylbenzene,C14H22,C18H30,-1.9462,-4.2916
+1475,2487,6,CH2,2.6772,Alkyl_Aliphatic,"Benzene, octyl-",Tetradecylbenzene,C14H22,C20H34,-1.9462,-4.6234
+1475,2515,7,CH2,3.1964999999999995,Alkyl_Aliphatic,"Benzene, octyl-",Pentadecylbenzene,C14H22,C21H36,-1.9462,-5.1427
+1629,2478,4,CH2,2.1069,Alkyl_Aliphatic,1-Phenylundecane,Heptylbenzene,C17H28,C13H20,-3.6155,-1.5086
+1629,2487,3,CH2,1.0079000000000002,Alkyl_Aliphatic,1-Phenylundecane,Tetradecylbenzene,C17H28,C20H34,-3.6155,-4.6234
+1629,2515,4,CH2,1.5271999999999997,Alkyl_Aliphatic,1-Phenylundecane,Pentadecylbenzene,C17H28,C21H36,-3.6155,-5.1427
+2264,2478,5,CH2,2.783,Alkyl_Aliphatic,Dodecylbenzene,Heptylbenzene,C18H30,C13H20,-4.2916,-1.5086
+2264,2487,2,CH2,0.3318000000000003,Alkyl_Aliphatic,Dodecylbenzene,Tetradecylbenzene,C18H30,C20H34,-4.2916,-4.6234
+2264,2515,3,CH2,0.8510999999999997,Alkyl_Aliphatic,Dodecylbenzene,Pentadecylbenzene,C18H30,C21H36,-4.2916,-5.1427
+2478,2487,7,CH2,3.1148000000000002,Alkyl_Aliphatic,Heptylbenzene,Tetradecylbenzene,C13H20,C20H34,-1.5086,-4.6234
+2478,2515,8,CH2,3.6340999999999997,Alkyl_Aliphatic,Heptylbenzene,Pentadecylbenzene,C13H20,C21H36,-1.5086,-5.1427
+440,1218,9,CH2,4.463299999999999,Alkyl_Aliphatic,Ethyl heptanoate,Ethyl hexadecanoate,C9H18O2,C18H36O2,-0.1675,-4.6308
+440,1692,13,CH2,7.5489999999999995,Alkyl_Aliphatic,Ethyl heptanoate,Ethyl arachidate,C9H18O2,C22H44O2,-0.1675,-7.7165
+440,2225,11,CH2,5.4192,Alkyl_Aliphatic,Ethyl heptanoate,Ethyl stearate,C9H18O2,C20H40O2,-0.1675,-5.5867
+440,2427,4,CH2,2.199,Alkyl_Aliphatic,Ethyl heptanoate,"Undecanoic acid, ethyl ester",C9H18O2,C13H26O2,-0.1675,-2.3665
+1218,1692,4,CH2,3.0857,Alkyl_Aliphatic,Ethyl hexadecanoate,Ethyl arachidate,C18H36O2,C22H44O2,-4.6308,-7.7165
+1218,2225,2,CH2,0.9559000000000006,Alkyl_Aliphatic,Ethyl hexadecanoate,Ethyl stearate,C18H36O2,C20H40O2,-4.6308,-5.5867
+1218,2427,5,CH2,2.2643,Alkyl_Aliphatic,Ethyl hexadecanoate,"Undecanoic acid, ethyl ester",C18H36O2,C13H26O2,-4.6308,-2.3665
+1692,2225,2,CH2,2.1297999999999995,Alkyl_Aliphatic,Ethyl arachidate,Ethyl stearate,C22H44O2,C20H40O2,-7.7165,-5.5867
+1692,2427,9,CH2,5.35,Alkyl_Aliphatic,Ethyl arachidate,"Undecanoic acid, ethyl ester",C22H44O2,C13H26O2,-7.7165,-2.3665
+2225,2427,7,CH2,3.2202000000000006,Alkyl_Aliphatic,Ethyl stearate,"Undecanoic acid, ethyl ester",C20H40O2,C13H26O2,-5.5867,-2.3665
+530,939,2,CH2,1.0257999999999998,Alkyl_Aliphatic,Cyclohexanone,Cyclooctanone,C6H10O,C8H14O,0.6365,-0.3893
+530,1317,5,CH2,1.9428,Alkyl_Aliphatic,Cyclohexanone,Cycloundecanone,C6H10O,C11H20O,0.6365,-1.3063
+939,1317,3,CH2,0.917,Alkyl_Aliphatic,Cyclooctanone,Cycloundecanone,C8H14O,C11H20O,-0.3893,-1.3063
+1317,2336,4,CH2,1.4032,Alkyl_Aliphatic,Cycloundecanone,Cycloheptanone,C11H20O,C7H12O,-1.3063,0.0969
+564,804,2,CH2,0.2234999999999996,Alkyl_Aliphatic,Isopropyl tetradecanoic acid,"Hexadecanoic acid, 1-methylethyl ester",C17H34O2,C19H38O2,-4.0292,-4.2527
+564,1612,6,CH2,3.0666,Alkyl_Aliphatic,Isopropyl tetradecanoic acid,Isopropyl caprylate,C17H34O2,C11H22O2,-4.0292,-0.9626
+564,1653,2,CH2,1.4573000000000005,Alkyl_Aliphatic,Isopropyl tetradecanoic acid,"Dodecanoic acid, 1-methylethyl ester",C17H34O2,C15H30O2,-4.0292,-2.5719
+564,2231,4,CH2,0.3719999999999999,Alkyl_Aliphatic,Isopropyl tetradecanoic acid,Isopropyl octadecanoate,C17H34O2,C21H42O2,-4.0292,-4.4012
+804,1612,8,CH2,3.2901,Alkyl_Aliphatic,"Hexadecanoic acid, 1-methylethyl ester",Isopropyl caprylate,C19H38O2,C11H22O2,-4.2527,-0.9626
+804,1653,4,CH2,1.6808,Alkyl_Aliphatic,"Hexadecanoic acid, 1-methylethyl ester","Dodecanoic acid, 1-methylethyl ester",C19H38O2,C15H30O2,-4.2527,-2.5719
+804,2231,2,CH2,0.1485000000000003,Alkyl_Aliphatic,"Hexadecanoic acid, 1-methylethyl ester",Isopropyl octadecanoate,C19H38O2,C21H42O2,-4.2527,-4.4012
+1612,1653,4,CH2,1.6092999999999997,Alkyl_Aliphatic,Isopropyl caprylate,"Dodecanoic acid, 1-methylethyl ester",C11H22O2,C15H30O2,-0.9626,-2.5719
+1612,2231,10,CH2,3.4386,Alkyl_Aliphatic,Isopropyl caprylate,Isopropyl octadecanoate,C11H22O2,C21H42O2,-0.9626,-4.4012
+1653,2231,6,CH2,1.8293000000000004,Alkyl_Aliphatic,"Dodecanoic acid, 1-methylethyl ester",Isopropyl octadecanoate,C15H30O2,C21H42O2,-2.5719,-4.4012
+565,2270,4,CH2,0.5299999999999994,Alkyl_Aliphatic,Dihexyl hexanedioate,Dioctyl hexanedioate,C18H34O4,C22H42O4,-5.5406,-6.0706
+566,616,2,CH2,0.9544000000000001,Alkyl_Aliphatic,Methyl decanoate,Methyl dodecanoate,C11H22O2,C13H26O2,-1.4318,-2.3862
+566,637,6,CH2,2.8960999999999997,Alkyl_Aliphatic,Methyl decanoate,Methyl hexadecanoate,C11H22O2,C17H34O2,-1.4318,-4.3279
+566,649,8,CH2,3.4363,Alkyl_Aliphatic,Methyl decanoate,Methyl stearate,C11H22O2,C19H38O2,-1.4318,-4.8681
+566,748,4,CH2,1.8782999999999999,Alkyl_Aliphatic,Methyl decanoate,Methyl tetradecanoate,C11H22O2,C15H30O2,-1.4318,-3.3101
+566,1640,5,CH2,2.3565,Alkyl_Aliphatic,Methyl decanoate,Methyl pentadecanoate,C11H22O2,C16H32O2,-1.4318,-3.7883
+566,2219,2,CH2,1.1644999999999999,Alkyl_Aliphatic,Methyl decanoate,Methyl octanoate,C11H22O2,C9H18O2,-1.4318,-0.2673
+566,2500,3,CH2,1.4576000000000002,Alkyl_Aliphatic,Methyl decanoate,Methyl tridecanoate,C11H22O2,C14H28O2,-1.4318,-2.8894
+616,637,4,CH2,1.9416999999999995,Alkyl_Aliphatic,Methyl dodecanoate,Methyl hexadecanoate,C13H26O2,C17H34O2,-2.3862,-4.3279
+616,649,6,CH2,2.4819,Alkyl_Aliphatic,Methyl dodecanoate,Methyl stearate,C13H26O2,C19H38O2,-2.3862,-4.8681
+616,748,2,CH2,0.9238999999999997,Alkyl_Aliphatic,Methyl dodecanoate,Methyl tetradecanoate,C13H26O2,C15H30O2,-2.3862,-3.3101
+616,1640,3,CH2,1.4021,Alkyl_Aliphatic,Methyl dodecanoate,Methyl pentadecanoate,C13H26O2,C16H32O2,-2.3862,-3.7883
+616,2219,4,CH2,2.1189,Alkyl_Aliphatic,Methyl dodecanoate,Methyl octanoate,C13H26O2,C9H18O2,-2.3862,-0.2673
+637,649,2,CH2,0.5402000000000005,Alkyl_Aliphatic,Methyl hexadecanoate,Methyl stearate,C17H34O2,C19H38O2,-4.3279,-4.8681
+637,748,2,CH2,1.0177999999999998,Alkyl_Aliphatic,Methyl hexadecanoate,Methyl tetradecanoate,C17H34O2,C15H30O2,-4.3279,-3.3101
+637,2219,8,CH2,4.0606,Alkyl_Aliphatic,Methyl hexadecanoate,Methyl octanoate,C17H34O2,C9H18O2,-4.3279,-0.2673
+637,2500,3,CH2,1.4384999999999994,Alkyl_Aliphatic,Methyl hexadecanoate,Methyl tridecanoate,C17H34O2,C14H28O2,-4.3279,-2.8894
+649,748,4,CH2,1.5580000000000003,Alkyl_Aliphatic,Methyl stearate,Methyl tetradecanoate,C19H38O2,C15H30O2,-4.8681,-3.3101
+649,1640,3,CH2,1.0798,Alkyl_Aliphatic,Methyl stearate,Methyl pentadecanoate,C19H38O2,C16H32O2,-4.8681,-3.7883
+649,2219,10,CH2,4.6008000000000004,Alkyl_Aliphatic,Methyl stearate,Methyl octanoate,C19H38O2,C9H18O2,-4.8681,-0.2673
+649,2500,5,CH2,1.9787,Alkyl_Aliphatic,Methyl stearate,Methyl tridecanoate,C19H38O2,C14H28O2,-4.8681,-2.8894
+748,2219,6,CH2,3.0427999999999997,Alkyl_Aliphatic,Methyl tetradecanoate,Methyl octanoate,C15H30O2,C9H18O2,-3.3101,-0.2673
+1640,2219,7,CH2,3.521,Alkyl_Aliphatic,Methyl pentadecanoate,Methyl octanoate,C16H32O2,C9H18O2,-3.7883,-0.2673
+1640,2500,2,CH2,0.8988999999999998,Alkyl_Aliphatic,Methyl pentadecanoate,Methyl tridecanoate,C16H32O2,C14H28O2,-3.7883,-2.8894
+2219,2500,5,CH2,2.6221,Alkyl_Aliphatic,Methyl octanoate,Methyl tridecanoate,C9H18O2,C14H28O2,-0.2673,-2.8894
+590,626,3,CH2,1.5133,Alkyl_Aliphatic,2-Octanone,2-Undecanone,C8H16O,C11H22O,0.1303,-1.383
+590,1123,5,CH2,2.1124,Alkyl_Aliphatic,2-Octanone,2-Tridecanone,C8H16O,C13H26O,0.1303,-1.9821
+590,1273,2,CH2,0.7009,Alkyl_Aliphatic,2-Octanone,2-Decanone,C8H16O,C10H20O,0.1303,-0.5706
+590,1624,4,CH2,1.8164,Alkyl_Aliphatic,2-Octanone,2-Dodecanone,C8H16O,C12H24O,0.1303,-1.6861
+626,1123,2,CH2,0.5991,Alkyl_Aliphatic,2-Undecanone,2-Tridecanone,C11H22O,C13H26O,-1.383,-1.9821
+626,1303,2,CH2,1.1782,Alkyl_Aliphatic,2-Undecanone,2-Nonanone,C11H22O,C9H18O,-1.383,-0.2048
+1123,1273,3,CH2,1.4115,Alkyl_Aliphatic,2-Tridecanone,2-Decanone,C13H26O,C10H20O,-1.9821,-0.5706
+1123,1303,4,CH2,1.7772999999999999,Alkyl_Aliphatic,2-Tridecanone,2-Nonanone,C13H26O,C9H18O,-1.9821,-0.2048
+1273,1624,2,CH2,1.1155,Alkyl_Aliphatic,2-Decanone,2-Dodecanone,C10H20O,C12H24O,-0.5706,-1.6861
+1303,1624,3,CH2,1.4812999999999998,Alkyl_Aliphatic,2-Nonanone,2-Dodecanone,C9H18O,C12H24O,-0.2048,-1.6861
+593,2220,3,CH2,0.2099000000000002,Alkyl_Aliphatic,Decanedioic acid,Heptanedioic acid,C10H18O4,C7H12O4,-7.2557,-7.0458
+593,2339,2,CH2,0.7150999999999996,Alkyl_Aliphatic,Decanedioic acid,Octanedioic acid,C10H18O4,C8H14O4,-7.2557,-6.5406
+743,2220,2,CH2,0.9244000000000003,Alkyl_Aliphatic,Nonanedioic acid,Heptanedioic acid,C9H16O4,C7H12O4,-7.9702,-7.0458
+594,652,8,CH2,3.9383,Halogenated_Aliph,1-Bromohexane,1-Bromotetradecane,C6H13Br,C14H29Br,0.5906,-3.3477
+594,655,10,CH2,4.9046,Halogenated_Aliph,1-Bromohexane,"Hexadecane,1-bromo-",C6H13Br,C16H33Br,0.5906,-4.314
+594,656,12,CH2,5.8165000000000004,Halogenated_Aliph,1-Bromohexane,"Octadecane, 1-bromo-",C6H13Br,C18H37Br,0.5906,-5.2259
+594,1275,5,CH2,2.5071000000000003,Halogenated_Aliph,1-Bromohexane,1-Bromoundecane,C6H13Br,C11H23Br,0.5906,-1.9165
+594,1291,7,CH2,3.4570999999999996,Halogenated_Aliph,1-Bromohexane,"Tridecane,1-bromo-",C6H13Br,C13H27Br,0.5906,-2.8665
+594,1588,14,CH2,6.6738,Halogenated_Aliph,1-Bromohexane,"Eicosane, 1-bromo-",C6H13Br,C20H41Br,0.5906,-6.0832
+594,1594,13,CH2,6.2423,Halogenated_Aliph,1-Bromohexane,"Nonadecane, 1-bromo-",C6H13Br,C19H39Br,0.5906,-5.6517
+594,2228,2,CH2,1.0087000000000002,Halogenated_Aliph,1-Bromohexane,1-Bromooctane,C6H13Br,C8H17Br,0.5906,-0.4181
+594,2233,4,CH2,1.9885,Halogenated_Aliph,1-Bromohexane,1-Bromodecane,C6H13Br,C10H21Br,0.5906,-1.3979
+594,2293,6,CH2,2.9962,Halogenated_Aliph,1-Bromohexane,1-Bromododecane,C6H13Br,C12H25Br,0.5906,-2.4056
+594,2435,9,CH2,4.42,Halogenated_Aliph,1-Bromohexane,"Pentadecane,1-bromo-",C6H13Br,C15H31Br,0.5906,-3.8294
+594,2450,3,CH2,1.5118,Halogenated_Aliph,1-Bromohexane,Nonylbromide,C6H13Br,C9H19Br,0.5906,-0.9212
+594,2548,11,CH2,5.3279000000000005,Halogenated_Aliph,1-Bromohexane,"Heptadecane,1-bromo-",C6H13Br,C17H35Br,0.5906,-4.7373
+652,655,2,CH2,0.9662999999999999,Halogenated_Aliph,1-Bromotetradecane,"Hexadecane,1-bromo-",C14H29Br,C16H33Br,-3.3477,-4.314
+652,656,4,CH2,1.8782,Halogenated_Aliph,1-Bromotetradecane,"Octadecane, 1-bromo-",C14H29Br,C18H37Br,-3.3477,-5.2259
+652,1275,3,CH2,1.4312,Halogenated_Aliph,1-Bromotetradecane,1-Bromoundecane,C14H29Br,C11H23Br,-3.3477,-1.9165
+652,1588,6,CH2,2.7354999999999996,Halogenated_Aliph,1-Bromotetradecane,"Eicosane, 1-bromo-",C14H29Br,C20H41Br,-3.3477,-6.0832
+652,1594,5,CH2,2.304,Halogenated_Aliph,1-Bromotetradecane,"Nonadecane, 1-bromo-",C14H29Br,C19H39Br,-3.3477,-5.6517
+652,2228,6,CH2,2.9296,Halogenated_Aliph,1-Bromotetradecane,1-Bromooctane,C14H29Br,C8H17Br,-3.3477,-0.4181
+652,2233,4,CH2,1.9498000000000002,Halogenated_Aliph,1-Bromotetradecane,1-Bromodecane,C14H29Br,C10H21Br,-3.3477,-1.3979
+652,2293,2,CH2,0.9420999999999999,Halogenated_Aliph,1-Bromotetradecane,1-Bromododecane,C14H29Br,C12H25Br,-3.3477,-2.4056
+652,2432,7,CH2,3.4525,Halogenated_Aliph,1-Bromotetradecane,1-Bromoheptane,C14H29Br,C7H15Br,-3.3477,0.1048
+652,2450,5,CH2,2.4265,Halogenated_Aliph,1-Bromotetradecane,Nonylbromide,C14H29Br,C9H19Br,-3.3477,-0.9212
+652,2548,3,CH2,1.3896000000000002,Halogenated_Aliph,1-Bromotetradecane,"Heptadecane,1-bromo-",C14H29Br,C17H35Br,-3.3477,-4.7373
+655,656,2,CH2,0.9119000000000002,Halogenated_Aliph,"Hexadecane,1-bromo-","Octadecane, 1-bromo-",C16H33Br,C18H37Br,-4.314,-5.2259
+655,1275,5,CH2,2.3975,Halogenated_Aliph,"Hexadecane,1-bromo-",1-Bromoundecane,C16H33Br,C11H23Br,-4.314,-1.9165
+655,1291,3,CH2,1.4475000000000002,Halogenated_Aliph,"Hexadecane,1-bromo-","Tridecane,1-bromo-",C16H33Br,C13H27Br,-4.314,-2.8665
+655,1588,4,CH2,1.7691999999999997,Halogenated_Aliph,"Hexadecane,1-bromo-","Eicosane, 1-bromo-",C16H33Br,C20H41Br,-4.314,-6.0832
+655,1594,3,CH2,1.3377,Halogenated_Aliph,"Hexadecane,1-bromo-","Nonadecane, 1-bromo-",C16H33Br,C19H39Br,-4.314,-5.6517
+655,2228,8,CH2,3.8959,Halogenated_Aliph,"Hexadecane,1-bromo-",1-Bromooctane,C16H33Br,C8H17Br,-4.314,-0.4181
+655,2233,6,CH2,2.9161,Halogenated_Aliph,"Hexadecane,1-bromo-",1-Bromodecane,C16H33Br,C10H21Br,-4.314,-1.3979
+655,2293,4,CH2,1.9083999999999999,Halogenated_Aliph,"Hexadecane,1-bromo-",1-Bromododecane,C16H33Br,C12H25Br,-4.314,-2.4056
+655,2432,9,CH2,4.4188,Halogenated_Aliph,"Hexadecane,1-bromo-",1-Bromoheptane,C16H33Br,C7H15Br,-4.314,0.1048
+655,2450,7,CH2,3.3928000000000003,Halogenated_Aliph,"Hexadecane,1-bromo-",Nonylbromide,C16H33Br,C9H19Br,-4.314,-0.9212
+656,1275,7,CH2,3.3094,Halogenated_Aliph,"Octadecane, 1-bromo-",1-Bromoundecane,C18H37Br,C11H23Br,-5.2259,-1.9165
+656,1291,5,CH2,2.3594000000000004,Halogenated_Aliph,"Octadecane, 1-bromo-","Tridecane,1-bromo-",C18H37Br,C13H27Br,-5.2259,-2.8665
+656,1588,2,CH2,0.8572999999999995,Halogenated_Aliph,"Octadecane, 1-bromo-","Eicosane, 1-bromo-",C18H37Br,C20H41Br,-5.2259,-6.0832
+656,2228,10,CH2,4.8078,Halogenated_Aliph,"Octadecane, 1-bromo-",1-Bromooctane,C18H37Br,C8H17Br,-5.2259,-0.4181
+656,2233,8,CH2,3.8280000000000003,Halogenated_Aliph,"Octadecane, 1-bromo-",1-Bromodecane,C18H37Br,C10H21Br,-5.2259,-1.3979
+656,2293,6,CH2,2.8203,Halogenated_Aliph,"Octadecane, 1-bromo-",1-Bromododecane,C18H37Br,C12H25Br,-5.2259,-2.4056
+656,2432,11,CH2,5.3307,Halogenated_Aliph,"Octadecane, 1-bromo-",1-Bromoheptane,C18H37Br,C7H15Br,-5.2259,0.1048
+656,2435,3,CH2,1.3965,Halogenated_Aliph,"Octadecane, 1-bromo-","Pentadecane,1-bromo-",C18H37Br,C15H31Br,-5.2259,-3.8294
+656,2450,9,CH2,4.3047,Halogenated_Aliph,"Octadecane, 1-bromo-",Nonylbromide,C18H37Br,C9H19Br,-5.2259,-0.9212
+1275,1291,2,CH2,0.9499999999999997,Halogenated_Aliph,1-Bromoundecane,"Tridecane,1-bromo-",C11H23Br,C13H27Br,-1.9165,-2.8665
+1275,1588,9,CH2,4.1667,Halogenated_Aliph,1-Bromoundecane,"Eicosane, 1-bromo-",C11H23Br,C20H41Br,-1.9165,-6.0832
+1275,1594,8,CH2,3.7352,Halogenated_Aliph,1-Bromoundecane,"Nonadecane, 1-bromo-",C11H23Br,C19H39Br,-1.9165,-5.6517
+1275,2228,3,CH2,1.4984000000000002,Halogenated_Aliph,1-Bromoundecane,1-Bromooctane,C11H23Br,C8H17Br,-1.9165,-0.4181
+1275,2432,4,CH2,2.0213,Halogenated_Aliph,1-Bromoundecane,1-Bromoheptane,C11H23Br,C7H15Br,-1.9165,0.1048
+1275,2435,4,CH2,1.9129,Halogenated_Aliph,1-Bromoundecane,"Pentadecane,1-bromo-",C11H23Br,C15H31Br,-1.9165,-3.8294
+1275,2450,2,CH2,0.9953000000000001,Halogenated_Aliph,1-Bromoundecane,Nonylbromide,C11H23Br,C9H19Br,-1.9165,-0.9212
+1275,2548,6,CH2,2.8208,Halogenated_Aliph,1-Bromoundecane,"Heptadecane,1-bromo-",C11H23Br,C17H35Br,-1.9165,-4.7373
+1291,1588,7,CH2,3.2167,Halogenated_Aliph,"Tridecane,1-bromo-","Eicosane, 1-bromo-",C13H27Br,C20H41Br,-2.8665,-6.0832
+1291,1594,6,CH2,2.7852,Halogenated_Aliph,"Tridecane,1-bromo-","Nonadecane, 1-bromo-",C13H27Br,C19H39Br,-2.8665,-5.6517
+1291,2228,5,CH2,2.4484,Halogenated_Aliph,"Tridecane,1-bromo-",1-Bromooctane,C13H27Br,C8H17Br,-2.8665,-0.4181
+1291,2233,3,CH2,1.4686,Halogenated_Aliph,"Tridecane,1-bromo-",1-Bromodecane,C13H27Br,C10H21Br,-2.8665,-1.3979
+1291,2432,6,CH2,2.9713,Halogenated_Aliph,"Tridecane,1-bromo-",1-Bromoheptane,C13H27Br,C7H15Br,-2.8665,0.1048
+1291,2435,2,CH2,0.9629000000000003,Halogenated_Aliph,"Tridecane,1-bromo-","Pentadecane,1-bromo-",C13H27Br,C15H31Br,-2.8665,-3.8294
+1291,2450,4,CH2,1.9452999999999998,Halogenated_Aliph,"Tridecane,1-bromo-",Nonylbromide,C13H27Br,C9H19Br,-2.8665,-0.9212
+1291,2548,4,CH2,1.8708000000000005,Halogenated_Aliph,"Tridecane,1-bromo-","Heptadecane,1-bromo-",C13H27Br,C17H35Br,-2.8665,-4.7373
+1588,2228,12,CH2,5.6651,Halogenated_Aliph,"Eicosane, 1-bromo-",1-Bromooctane,C20H41Br,C8H17Br,-6.0832,-0.4181
+1588,2233,10,CH2,4.6853,Halogenated_Aliph,"Eicosane, 1-bromo-",1-Bromodecane,C20H41Br,C10H21Br,-6.0832,-1.3979
+1588,2293,8,CH2,3.6775999999999995,Halogenated_Aliph,"Eicosane, 1-bromo-",1-Bromododecane,C20H41Br,C12H25Br,-6.0832,-2.4056
+1588,2432,13,CH2,6.188,Halogenated_Aliph,"Eicosane, 1-bromo-",1-Bromoheptane,C20H41Br,C7H15Br,-6.0832,0.1048
+1588,2435,5,CH2,2.2537999999999996,Halogenated_Aliph,"Eicosane, 1-bromo-","Pentadecane,1-bromo-",C20H41Br,C15H31Br,-6.0832,-3.8294
+1588,2450,11,CH2,5.162,Halogenated_Aliph,"Eicosane, 1-bromo-",Nonylbromide,C20H41Br,C9H19Br,-6.0832,-0.9212
+1588,2548,3,CH2,1.3458999999999994,Halogenated_Aliph,"Eicosane, 1-bromo-","Heptadecane,1-bromo-",C20H41Br,C17H35Br,-6.0832,-4.7373
+1594,2228,11,CH2,5.2336,Halogenated_Aliph,"Nonadecane, 1-bromo-",1-Bromooctane,C19H39Br,C8H17Br,-5.6517,-0.4181
+1594,2233,9,CH2,4.2538,Halogenated_Aliph,"Nonadecane, 1-bromo-",1-Bromodecane,C19H39Br,C10H21Br,-5.6517,-1.3979
+1594,2293,7,CH2,3.2460999999999998,Halogenated_Aliph,"Nonadecane, 1-bromo-",1-Bromododecane,C19H39Br,C12H25Br,-5.6517,-2.4056
+1594,2432,12,CH2,5.7565,Halogenated_Aliph,"Nonadecane, 1-bromo-",1-Bromoheptane,C19H39Br,C7H15Br,-5.6517,0.1048
+1594,2435,4,CH2,1.8222999999999998,Halogenated_Aliph,"Nonadecane, 1-bromo-","Pentadecane,1-bromo-",C19H39Br,C15H31Br,-5.6517,-3.8294
+1594,2450,10,CH2,4.7305,Halogenated_Aliph,"Nonadecane, 1-bromo-",Nonylbromide,C19H39Br,C9H19Br,-5.6517,-0.9212
+1594,2548,2,CH2,0.9143999999999997,Halogenated_Aliph,"Nonadecane, 1-bromo-","Heptadecane,1-bromo-",C19H39Br,C17H35Br,-5.6517,-4.7373
+2228,2233,2,CH2,0.9797999999999999,Halogenated_Aliph,1-Bromooctane,1-Bromodecane,C8H17Br,C10H21Br,-0.4181,-1.3979
+2228,2293,4,CH2,1.9875000000000003,Halogenated_Aliph,1-Bromooctane,1-Bromododecane,C8H17Br,C12H25Br,-0.4181,-2.4056
+2228,2435,7,CH2,3.4113,Halogenated_Aliph,1-Bromooctane,"Pentadecane,1-bromo-",C8H17Br,C15H31Br,-0.4181,-3.8294
+2228,2548,9,CH2,4.3192,Halogenated_Aliph,1-Bromooctane,"Heptadecane,1-bromo-",C8H17Br,C17H35Br,-0.4181,-4.7373
+2233,2293,2,CH2,1.0077000000000003,Halogenated_Aliph,1-Bromodecane,1-Bromododecane,C10H21Br,C12H25Br,-1.3979,-2.4056
+2233,2432,3,CH2,1.5027,Halogenated_Aliph,1-Bromodecane,1-Bromoheptane,C10H21Br,C7H15Br,-1.3979,0.1048
+2233,2435,5,CH2,2.4315,Halogenated_Aliph,1-Bromodecane,"Pentadecane,1-bromo-",C10H21Br,C15H31Br,-1.3979,-3.8294
+2233,2548,7,CH2,3.3394000000000004,Halogenated_Aliph,1-Bromodecane,"Heptadecane,1-bromo-",C10H21Br,C17H35Br,-1.3979,-4.7373
+2293,2432,5,CH2,2.5104,Halogenated_Aliph,1-Bromododecane,1-Bromoheptane,C12H25Br,C7H15Br,-2.4056,0.1048
+2293,2435,3,CH2,1.4238,Halogenated_Aliph,1-Bromododecane,"Pentadecane,1-bromo-",C12H25Br,C15H31Br,-2.4056,-3.8294
+2293,2450,3,CH2,1.4844000000000002,Halogenated_Aliph,1-Bromododecane,Nonylbromide,C12H25Br,C9H19Br,-2.4056,-0.9212
+2293,2548,5,CH2,2.3317,Halogenated_Aliph,1-Bromododecane,"Heptadecane,1-bromo-",C12H25Br,C17H35Br,-2.4056,-4.7373
+2432,2435,8,CH2,3.9342,Halogenated_Aliph,1-Bromoheptane,"Pentadecane,1-bromo-",C7H15Br,C15H31Br,0.1048,-3.8294
+2432,2450,2,CH2,1.026,Halogenated_Aliph,1-Bromoheptane,Nonylbromide,C7H15Br,C9H19Br,0.1048,-0.9212
+2432,2548,10,CH2,4.8421,Halogenated_Aliph,1-Bromoheptane,"Heptadecane,1-bromo-",C7H15Br,C17H35Br,0.1048,-4.7373
+2435,2450,6,CH2,2.9082,Halogenated_Aliph,"Pentadecane,1-bromo-",Nonylbromide,C15H31Br,C9H19Br,-3.8294,-0.9212
+2435,2548,2,CH2,0.9079000000000002,Halogenated_Aliph,"Pentadecane,1-bromo-","Heptadecane,1-bromo-",C15H31Br,C17H35Br,-3.8294,-4.7373
+2450,2548,8,CH2,3.8161000000000005,Halogenated_Aliph,Nonylbromide,"Heptadecane,1-bromo-",C9H19Br,C17H35Br,-0.9212,-4.7373
+595,619,2,CH2,0.9675,Alkyl_Aliphatic,Hexylamine,1-Octanamine,C6H15N,C8H19N,0.9538,-0.0137
+595,628,3,CH2,1.5098,Alkyl_Aliphatic,Hexylamine,Nonylamine,C6H15N,C9H21N,0.9538,-0.556
+595,753,6,CH2,3.048,Alkyl_Aliphatic,Hexylamine,1-Dodecanamine,C6H15N,C12H27N,0.9538,-2.0942
+595,810,10,CH2,4.8299,Alkyl_Aliphatic,Hexylamine,Hexadecylamine,C6H15N,C16H35N,0.9538,-3.8761
+595,1450,8,CH2,3.9650999999999996,Alkyl_Aliphatic,Hexylamine,Tetradecylamine,C6H15N,C14H31N,0.9538,-3.0113
+595,2509,4,CH2,1.9538,Alkyl_Aliphatic,Hexylamine,1-Decanamine,C6H15N,C10H23N,0.9538,-1.0
+619,753,4,CH2,2.0805,Alkyl_Aliphatic,1-Octanamine,1-Dodecanamine,C8H19N,C12H27N,-0.0137,-2.0942
+619,810,8,CH2,3.8624,Alkyl_Aliphatic,1-Octanamine,Hexadecylamine,C8H19N,C16H35N,-0.0137,-3.8761
+619,1450,6,CH2,2.9976,Alkyl_Aliphatic,1-Octanamine,Tetradecylamine,C8H19N,C14H31N,-0.0137,-3.0113
+619,2509,2,CH2,0.9863,Alkyl_Aliphatic,1-Octanamine,1-Decanamine,C8H19N,C10H23N,-0.0137,-1.0
+628,753,3,CH2,1.5381999999999998,Alkyl_Aliphatic,Nonylamine,1-Dodecanamine,C9H21N,C12H27N,-0.556,-2.0942
+628,810,7,CH2,3.3201,Alkyl_Aliphatic,Nonylamine,Hexadecylamine,C9H21N,C16H35N,-0.556,-3.8761
+628,1450,5,CH2,2.4553,Alkyl_Aliphatic,Nonylamine,Tetradecylamine,C9H21N,C14H31N,-0.556,-3.0113
+628,2226,2,CH2,0.9938,Alkyl_Aliphatic,Nonylamine,Heptylamine,C9H21N,C7H17N,-0.556,0.4378
+753,810,4,CH2,1.7819000000000003,Alkyl_Aliphatic,1-Dodecanamine,Hexadecylamine,C12H27N,C16H35N,-2.0942,-3.8761
+753,1450,2,CH2,0.9171,Alkyl_Aliphatic,1-Dodecanamine,Tetradecylamine,C12H27N,C14H31N,-2.0942,-3.0113
+753,2226,5,CH2,2.532,Alkyl_Aliphatic,1-Dodecanamine,Heptylamine,C12H27N,C7H17N,-2.0942,0.4378
+753,2509,2,CH2,1.0941999999999998,Alkyl_Aliphatic,1-Dodecanamine,1-Decanamine,C12H27N,C10H23N,-2.0942,-1.0
+810,1450,2,CH2,0.8648000000000002,Alkyl_Aliphatic,Hexadecylamine,Tetradecylamine,C16H35N,C14H31N,-3.8761,-3.0113
+810,2226,9,CH2,4.3139,Alkyl_Aliphatic,Hexadecylamine,Heptylamine,C16H35N,C7H17N,-3.8761,0.4378
+810,2509,6,CH2,2.8761,Alkyl_Aliphatic,Hexadecylamine,1-Decanamine,C16H35N,C10H23N,-3.8761,-1.0
+1450,2226,7,CH2,3.4491,Alkyl_Aliphatic,Tetradecylamine,Heptylamine,C14H31N,C7H17N,-3.0113,0.4378
+1450,2509,4,CH2,2.0113,Alkyl_Aliphatic,Tetradecylamine,1-Decanamine,C14H31N,C10H23N,-3.0113,-1.0
+2226,2509,3,CH2,1.4378,Alkyl_Aliphatic,Heptylamine,1-Decanamine,C7H17N,C10H23N,0.4378,-1.0
+598,620,2,CH2,0.9956,Alkyl_Aliphatic,1-Hexanethiol,1-Octanethiol,C6H14S,C8H18S,0.6235,-0.3721
+598,645,6,CH2,2.6928,Alkyl_Aliphatic,1-Hexanethiol,1-Dodecanethiol,C6H14S,C12H26S,0.6235,-2.0693
+598,808,4,CH2,2.0588,Alkyl_Aliphatic,1-Hexanethiol,1-Decanethiol,C6H14S,C10H22S,0.6235,-1.4353
+598,1383,3,CH2,1.5042,Alkyl_Aliphatic,1-Hexanethiol,1-Nonanethiol,C6H14S,C9H20S,0.6235,-0.8807
+598,1540,10,CH2,5.609,Alkyl_Aliphatic,1-Hexanethiol,1-Hexadecanethiol,C6H14S,C16H34S,0.6235,-4.9855
+598,1697,7,CH2,3.7828,Alkyl_Aliphatic,1-Hexanethiol,1-Tridecanethiol,C6H14S,C13H28S,0.6235,-3.1593
+598,2539,12,CH2,7.0214,Alkyl_Aliphatic,1-Hexanethiol,1-Octadecanethiol,C6H14S,C18H38S,0.6235,-6.3979
+620,645,4,CH2,1.6972,Alkyl_Aliphatic,1-Octanethiol,1-Dodecanethiol,C8H18S,C12H26S,-0.3721,-2.0693
+620,808,2,CH2,1.0632000000000001,Alkyl_Aliphatic,1-Octanethiol,1-Decanethiol,C8H18S,C10H22S,-0.3721,-1.4353
+620,1540,8,CH2,4.6134,Alkyl_Aliphatic,1-Octanethiol,1-Hexadecanethiol,C8H18S,C16H34S,-0.3721,-4.9855
+620,1697,5,CH2,2.7872,Alkyl_Aliphatic,1-Octanethiol,1-Tridecanethiol,C8H18S,C13H28S,-0.3721,-3.1593
+620,2539,10,CH2,6.0258,Alkyl_Aliphatic,1-Octanethiol,1-Octadecanethiol,C8H18S,C18H38S,-0.3721,-6.3979
+645,808,2,CH2,0.6340000000000001,Alkyl_Aliphatic,1-Dodecanethiol,1-Decanethiol,C12H26S,C10H22S,-2.0693,-1.4353
+645,1383,3,CH2,1.1886,Alkyl_Aliphatic,1-Dodecanethiol,1-Nonanethiol,C12H26S,C9H20S,-2.0693,-0.8807
+645,1540,4,CH2,2.9162,Alkyl_Aliphatic,1-Dodecanethiol,1-Hexadecanethiol,C12H26S,C16H34S,-2.0693,-4.9855
+645,2494,5,CH2,2.1856,Alkyl_Aliphatic,1-Dodecanethiol,1-Heptanethiol,C12H26S,C7H16S,-2.0693,0.1163
+645,2539,6,CH2,4.3286,Alkyl_Aliphatic,1-Dodecanethiol,1-Octadecanethiol,C12H26S,C18H38S,-2.0693,-6.3979
+808,1540,6,CH2,3.5502000000000002,Alkyl_Aliphatic,1-Decanethiol,1-Hexadecanethiol,C10H22S,C16H34S,-1.4353,-4.9855
+808,1697,3,CH2,1.724,Alkyl_Aliphatic,1-Decanethiol,1-Tridecanethiol,C10H22S,C13H28S,-1.4353,-3.1593
+808,2494,3,CH2,1.5516,Alkyl_Aliphatic,1-Decanethiol,1-Heptanethiol,C10H22S,C7H16S,-1.4353,0.1163
+808,2539,8,CH2,4.9626,Alkyl_Aliphatic,1-Decanethiol,1-Octadecanethiol,C10H22S,C18H38S,-1.4353,-6.3979
+1383,1540,7,CH2,4.1048,Alkyl_Aliphatic,1-Nonanethiol,1-Hexadecanethiol,C9H20S,C16H34S,-0.8807,-4.9855
+1383,1697,4,CH2,2.2786,Alkyl_Aliphatic,1-Nonanethiol,1-Tridecanethiol,C9H20S,C13H28S,-0.8807,-3.1593
+1383,2494,2,CH2,0.997,Alkyl_Aliphatic,1-Nonanethiol,1-Heptanethiol,C9H20S,C7H16S,-0.8807,0.1163
+1383,2539,9,CH2,5.5172,Alkyl_Aliphatic,1-Nonanethiol,1-Octadecanethiol,C9H20S,C18H38S,-0.8807,-6.3979
+1540,1697,3,CH2,1.8262,Alkyl_Aliphatic,1-Hexadecanethiol,1-Tridecanethiol,C16H34S,C13H28S,-4.9855,-3.1593
+1540,2494,9,CH2,5.1018,Alkyl_Aliphatic,1-Hexadecanethiol,1-Heptanethiol,C16H34S,C7H16S,-4.9855,0.1163
+1540,2539,2,CH2,1.4123999999999999,Alkyl_Aliphatic,1-Hexadecanethiol,1-Octadecanethiol,C16H34S,C18H38S,-4.9855,-6.3979
+1697,2494,6,CH2,3.2756,Alkyl_Aliphatic,1-Tridecanethiol,1-Heptanethiol,C13H28S,C7H16S,-3.1593,0.1163
+1697,2539,5,CH2,3.2386,Alkyl_Aliphatic,1-Tridecanethiol,1-Octadecanethiol,C13H28S,C18H38S,-3.1593,-6.3979
+2494,2539,11,CH2,6.5142,Alkyl_Aliphatic,1-Heptanethiol,1-Octadecanethiol,C7H16S,C18H38S,0.1163,-6.3979
+608,658,12,CH2,6.4832,Alkyl_Aliphatic,Octane,Eicosane,C8H18,C20H42,1.1477,-5.3355
+608,1017,8,CH2,3.9924,Alkyl_Aliphatic,Octane,Hexadecane,C8H18,C16H34,1.1477,-2.8447
+608,1124,10,CH2,4.614599999999999,Alkyl_Aliphatic,Octane,Octadecane,C8H18,C18H38,1.1477,-3.4669
+608,1226,5,CH2,2.4011,Alkyl_Aliphatic,Octane,Tridecane,C8H18,C13H28,1.1477,-1.2534
+608,1227,6,CH2,3.0831999999999997,Alkyl_Aliphatic,Octane,Tetradecane,C8H18,C14H30,1.1477,-1.9355
+608,1228,7,CH2,3.6124,Alkyl_Aliphatic,Octane,Pentadecane,C8H18,C15H32,1.1477,-2.4647
+608,1231,9,CH2,4.7898,Alkyl_Aliphatic,Octane,Heptadecane,C8H18,C17H36,1.1477,-3.6421
+608,1233,13,CH2,5.206899999999999,Alkyl_Aliphatic,Octane,Heneicosane,C8H18,C21H44,1.1477,-4.0592
+608,1235,17,CH2,6.9687,Alkyl_Aliphatic,Octane,Pentacosane,C8H18,C25H52,1.1477,-5.821
+608,1236,18,CH2,7.4764,Alkyl_Aliphatic,Octane,Hexacosane,C8H18,C26H54,1.1477,-6.3287
+608,1237,20,CH2,9.9436,Alkyl_Aliphatic,Octane,Octacosane,C8H18,C28H58,1.1477,-8.7959
+608,1238,23,CH2,12.0016,Alkyl_Aliphatic,Octane,Hentriacontane,C8H18,C31H64,1.1477,-10.8539
+608,1239,25,CH2,11.5435,Alkyl_Aliphatic,Octane,Tritriacontane,C8H18,C33H68,1.1477,-10.3958
+608,1240,27,CH2,12.4161,Alkyl_Aliphatic,Octane,Pentatriacontane,C8H18,C35H72,1.1477,-11.2684
+608,1252,15,CH2,5.9077,Alkyl_Aliphatic,Octane,Tricosane,C8H18,C23H48,1.1477,-4.76
+608,2235,4,CH2,2.0174,Alkyl_Aliphatic,Octane,Dodecane,C8H18,C12H26,1.1477,-0.8697
+608,2274,2,CH2,0.9924,Alkyl_Aliphatic,Octane,Decane,C8H18,C10H22,1.1477,0.1553
+608,2399,19,CH2,7.6987000000000005,Alkyl_Aliphatic,Octane,Heptacosane,C8H18,C27H56,1.1477,-6.551
+608,2436,11,CH2,5.4572,Alkyl_Aliphatic,Octane,Nonadecane,C8H18,C19H40,1.1477,-4.3095
+608,2437,14,CH2,7.0405,Alkyl_Aliphatic,Octane,Docosane,C8H18,C22H46,1.1477,-5.8928
+608,2438,21,CH2,10.5142,Alkyl_Aliphatic,Octane,Nonacosane,C8H18,C29H60,1.1477,-9.3665
+608,2443,22,CH2,11.711500000000001,Alkyl_Aliphatic,Octane,Triacontane,C8H18,C30H62,1.1477,-10.5638
+608,2445,16,CH2,6.5382,Alkyl_Aliphatic,Octane,Tetracosane,C8H18,C24H50,1.1477,-5.3905
+608,2480,3,CH2,1.5329,Alkyl_Aliphatic,Octane,Undecane,C8H18,C11H24,1.1477,-0.3852
+617,658,11,CH2,5.983899999999999,Alkyl_Aliphatic,Nonane,Eicosane,C9H20,C20H42,0.6484,-5.3355
+617,1017,7,CH2,3.4931,Alkyl_Aliphatic,Nonane,Hexadecane,C9H20,C16H34,0.6484,-2.8447
+617,1124,9,CH2,4.1152999999999995,Alkyl_Aliphatic,Nonane,Octadecane,C9H20,C18H38,0.6484,-3.4669
+617,1226,4,CH2,1.9018000000000002,Alkyl_Aliphatic,Nonane,Tridecane,C9H20,C13H28,0.6484,-1.2534
+617,1227,5,CH2,2.5839,Alkyl_Aliphatic,Nonane,Tetradecane,C9H20,C14H30,0.6484,-1.9355
+617,1228,6,CH2,3.1131,Alkyl_Aliphatic,Nonane,Pentadecane,C9H20,C15H32,0.6484,-2.4647
+617,1231,8,CH2,4.2905,Alkyl_Aliphatic,Nonane,Heptadecane,C9H20,C17H36,0.6484,-3.6421
+617,1233,12,CH2,4.707599999999999,Alkyl_Aliphatic,Nonane,Heneicosane,C9H20,C21H44,0.6484,-4.0592
+617,1235,16,CH2,6.469399999999999,Alkyl_Aliphatic,Nonane,Pentacosane,C9H20,C25H52,0.6484,-5.821
+617,1236,17,CH2,6.9771,Alkyl_Aliphatic,Nonane,Hexacosane,C9H20,C26H54,0.6484,-6.3287
+617,1237,19,CH2,9.4443,Alkyl_Aliphatic,Nonane,Octacosane,C9H20,C28H58,0.6484,-8.7959
+617,1238,22,CH2,11.5023,Alkyl_Aliphatic,Nonane,Hentriacontane,C9H20,C31H64,0.6484,-10.8539
+617,1239,24,CH2,11.0442,Alkyl_Aliphatic,Nonane,Tritriacontane,C9H20,C33H68,0.6484,-10.3958
+617,1240,26,CH2,11.9168,Alkyl_Aliphatic,Nonane,Pentatriacontane,C9H20,C35H72,0.6484,-11.2684
+617,1252,14,CH2,5.408399999999999,Alkyl_Aliphatic,Nonane,Tricosane,C9H20,C23H48,0.6484,-4.76
+617,2235,3,CH2,1.5181,Alkyl_Aliphatic,Nonane,Dodecane,C9H20,C12H26,0.6484,-0.8697
+617,2291,2,CH2,1.0144000000000002,Alkyl_Aliphatic,Nonane,Heptane,C9H20,C7H16,0.6484,1.6628
+617,2399,18,CH2,7.1994,Alkyl_Aliphatic,Nonane,Heptacosane,C9H20,C27H56,0.6484,-6.551
+617,2436,10,CH2,4.9578999999999995,Alkyl_Aliphatic,Nonane,Nonadecane,C9H20,C19H40,0.6484,-4.3095
+617,2437,13,CH2,6.5412,Alkyl_Aliphatic,Nonane,Docosane,C9H20,C22H46,0.6484,-5.8928
+617,2438,20,CH2,10.0149,Alkyl_Aliphatic,Nonane,Nonacosane,C9H20,C29H60,0.6484,-9.3665
+617,2443,21,CH2,11.212200000000001,Alkyl_Aliphatic,Nonane,Triacontane,C9H20,C30H62,0.6484,-10.5638
+617,2445,15,CH2,6.0389,Alkyl_Aliphatic,Nonane,Tetracosane,C9H20,C24H50,0.6484,-5.3905
+617,2480,2,CH2,1.0335999999999999,Alkyl_Aliphatic,Nonane,Undecane,C9H20,C11H24,0.6484,-0.3852
+658,1017,4,CH2,2.4907999999999997,Alkyl_Aliphatic,Eicosane,Hexadecane,C20H42,C16H34,-5.3355,-2.8447
+658,1124,2,CH2,1.8685999999999998,Alkyl_Aliphatic,Eicosane,Octadecane,C20H42,C18H38,-5.3355,-3.4669
+658,1226,7,CH2,4.0821,Alkyl_Aliphatic,Eicosane,Tridecane,C20H42,C13H28,-5.3355,-1.2534
+658,1227,6,CH2,3.3999999999999995,Alkyl_Aliphatic,Eicosane,Tetradecane,C20H42,C14H30,-5.3355,-1.9355
+658,1228,5,CH2,2.8707999999999996,Alkyl_Aliphatic,Eicosane,Pentadecane,C20H42,C15H32,-5.3355,-2.4647
+658,1231,3,CH2,1.6933999999999996,Alkyl_Aliphatic,Eicosane,Heptadecane,C20H42,C17H36,-5.3355,-3.6421
+658,1235,5,CH2,0.48550000000000004,Alkyl_Aliphatic,Eicosane,Pentacosane,C20H42,C25H52,-5.3355,-5.821
+658,1236,6,CH2,0.9932000000000007,Alkyl_Aliphatic,Eicosane,Hexacosane,C20H42,C26H54,-5.3355,-6.3287
+658,1237,8,CH2,3.4604,Alkyl_Aliphatic,Eicosane,Octacosane,C20H42,C28H58,-5.3355,-8.7959
+658,1238,11,CH2,5.5184,Alkyl_Aliphatic,Eicosane,Hentriacontane,C20H42,C31H64,-5.3355,-10.8539
+658,1239,13,CH2,5.0603,Alkyl_Aliphatic,Eicosane,Tritriacontane,C20H42,C33H68,-5.3355,-10.3958
+658,1240,15,CH2,5.9329,Alkyl_Aliphatic,Eicosane,Pentatriacontane,C20H42,C35H72,-5.3355,-11.2684
+658,1252,3,CH2,0.5754999999999999,Alkyl_Aliphatic,Eicosane,Tricosane,C20H42,C23H48,-5.3355,-4.76
+658,2235,8,CH2,4.4658,Alkyl_Aliphatic,Eicosane,Dodecane,C20H42,C12H26,-5.3355,-0.8697
+658,2274,10,CH2,5.4908,Alkyl_Aliphatic,Eicosane,Decane,C20H42,C10H22,-5.3355,0.1553
+658,2291,13,CH2,6.9982999999999995,Alkyl_Aliphatic,Eicosane,Heptane,C20H42,C7H16,-5.3355,1.6628
+658,2399,7,CH2,1.2155000000000005,Alkyl_Aliphatic,Eicosane,Heptacosane,C20H42,C27H56,-5.3355,-6.551
+658,2437,2,CH2,0.5573000000000006,Alkyl_Aliphatic,Eicosane,Docosane,C20H42,C22H46,-5.3355,-5.8928
+658,2438,9,CH2,4.031000000000001,Alkyl_Aliphatic,Eicosane,Nonacosane,C20H42,C29H60,-5.3355,-9.3665
+658,2443,10,CH2,5.228300000000001,Alkyl_Aliphatic,Eicosane,Triacontane,C20H42,C30H62,-5.3355,-10.5638
+658,2445,4,CH2,0.055000000000000604,Alkyl_Aliphatic,Eicosane,Tetracosane,C20H42,C24H50,-5.3355,-5.3905
+658,2480,9,CH2,4.9502999999999995,Alkyl_Aliphatic,Eicosane,Undecane,C20H42,C11H24,-5.3355,-0.3852
+1017,1124,2,CH2,0.6221999999999999,Alkyl_Aliphatic,Hexadecane,Octadecane,C16H34,C18H38,-2.8447,-3.4669
+1017,1226,3,CH2,1.5913,Alkyl_Aliphatic,Hexadecane,Tridecane,C16H34,C13H28,-2.8447,-1.2534
+1017,1227,2,CH2,0.9092,Alkyl_Aliphatic,Hexadecane,Tetradecane,C16H34,C14H30,-2.8447,-1.9355
+1017,1233,5,CH2,1.2144999999999997,Alkyl_Aliphatic,Hexadecane,Heneicosane,C16H34,C21H44,-2.8447,-4.0592
+1017,1235,9,CH2,2.9762999999999997,Alkyl_Aliphatic,Hexadecane,Pentacosane,C16H34,C25H52,-2.8447,-5.821
+1017,1236,10,CH2,3.4840000000000004,Alkyl_Aliphatic,Hexadecane,Hexacosane,C16H34,C26H54,-2.8447,-6.3287
+1017,1237,12,CH2,5.9512,Alkyl_Aliphatic,Hexadecane,Octacosane,C16H34,C28H58,-2.8447,-8.7959
+1017,1238,15,CH2,8.0092,Alkyl_Aliphatic,Hexadecane,Hentriacontane,C16H34,C31H64,-2.8447,-10.8539
+1017,1239,17,CH2,7.5511,Alkyl_Aliphatic,Hexadecane,Tritriacontane,C16H34,C33H68,-2.8447,-10.3958
+1017,1240,19,CH2,8.4237,Alkyl_Aliphatic,Hexadecane,Pentatriacontane,C16H34,C35H72,-2.8447,-11.2684
+1017,1252,7,CH2,1.9152999999999998,Alkyl_Aliphatic,Hexadecane,Tricosane,C16H34,C23H48,-2.8447,-4.76
+1017,2235,4,CH2,1.975,Alkyl_Aliphatic,Hexadecane,Dodecane,C16H34,C12H26,-2.8447,-0.8697
+1017,2274,6,CH2,3.0,Alkyl_Aliphatic,Hexadecane,Decane,C16H34,C10H22,-2.8447,0.1553
+1017,2291,9,CH2,4.5075,Alkyl_Aliphatic,Hexadecane,Heptane,C16H34,C7H16,-2.8447,1.6628
+1017,2399,11,CH2,3.7063,Alkyl_Aliphatic,Hexadecane,Heptacosane,C16H34,C27H56,-2.8447,-6.551
+1017,2436,3,CH2,1.4647999999999999,Alkyl_Aliphatic,Hexadecane,Nonadecane,C16H34,C19H40,-2.8447,-4.3095
+1017,2437,6,CH2,3.0481000000000003,Alkyl_Aliphatic,Hexadecane,Docosane,C16H34,C22H46,-2.8447,-5.8928
+1017,2438,13,CH2,6.521800000000001,Alkyl_Aliphatic,Hexadecane,Nonacosane,C16H34,C29H60,-2.8447,-9.3665
+1017,2443,14,CH2,7.719100000000001,Alkyl_Aliphatic,Hexadecane,Triacontane,C16H34,C30H62,-2.8447,-10.5638
+1017,2445,8,CH2,2.5458000000000003,Alkyl_Aliphatic,Hexadecane,Tetracosane,C16H34,C24H50,-2.8447,-5.3905
+1017,2480,5,CH2,2.4595000000000002,Alkyl_Aliphatic,Hexadecane,Undecane,C16H34,C11H24,-2.8447,-0.3852
+1124,1226,5,CH2,2.2135,Alkyl_Aliphatic,Octadecane,Tridecane,C18H38,C13H28,-3.4669,-1.2534
+1124,1227,4,CH2,1.5313999999999999,Alkyl_Aliphatic,Octadecane,Tetradecane,C18H38,C14H30,-3.4669,-1.9355
+1124,1228,3,CH2,1.0021999999999998,Alkyl_Aliphatic,Octadecane,Pentadecane,C18H38,C15H32,-3.4669,-2.4647
+1124,1233,3,CH2,0.5922999999999998,Alkyl_Aliphatic,Octadecane,Heneicosane,C18H38,C21H44,-3.4669,-4.0592
+1124,1235,7,CH2,2.3541,Alkyl_Aliphatic,Octadecane,Pentacosane,C18H38,C25H52,-3.4669,-5.821
+1124,1236,8,CH2,2.8618000000000006,Alkyl_Aliphatic,Octadecane,Hexacosane,C18H38,C26H54,-3.4669,-6.3287
+1124,1237,10,CH2,5.329,Alkyl_Aliphatic,Octadecane,Octacosane,C18H38,C28H58,-3.4669,-8.7959
+1124,1238,13,CH2,7.387,Alkyl_Aliphatic,Octadecane,Hentriacontane,C18H38,C31H64,-3.4669,-10.8539
+1124,1239,15,CH2,6.9289,Alkyl_Aliphatic,Octadecane,Tritriacontane,C18H38,C33H68,-3.4669,-10.3958
+1124,1240,17,CH2,7.8015,Alkyl_Aliphatic,Octadecane,Pentatriacontane,C18H38,C35H72,-3.4669,-11.2684
+1124,1252,5,CH2,1.2931,Alkyl_Aliphatic,Octadecane,Tricosane,C18H38,C23H48,-3.4669,-4.76
+1124,2235,6,CH2,2.5972,Alkyl_Aliphatic,Octadecane,Dodecane,C18H38,C12H26,-3.4669,-0.8697
+1124,2274,8,CH2,3.6222,Alkyl_Aliphatic,Octadecane,Decane,C18H38,C10H22,-3.4669,0.1553
+1124,2291,11,CH2,5.1297,Alkyl_Aliphatic,Octadecane,Heptane,C18H38,C7H16,-3.4669,1.6628
+1124,2399,9,CH2,3.0841000000000003,Alkyl_Aliphatic,Octadecane,Heptacosane,C18H38,C27H56,-3.4669,-6.551
+1124,2437,4,CH2,2.4259000000000004,Alkyl_Aliphatic,Octadecane,Docosane,C18H38,C22H46,-3.4669,-5.8928
+1124,2438,11,CH2,5.8996,Alkyl_Aliphatic,Octadecane,Nonacosane,C18H38,C29H60,-3.4669,-9.3665
+1124,2443,12,CH2,7.096900000000001,Alkyl_Aliphatic,Octadecane,Triacontane,C18H38,C30H62,-3.4669,-10.5638
+1124,2445,6,CH2,1.9236000000000004,Alkyl_Aliphatic,Octadecane,Tetracosane,C18H38,C24H50,-3.4669,-5.3905
+1124,2480,7,CH2,3.0816999999999997,Alkyl_Aliphatic,Octadecane,Undecane,C18H38,C11H24,-3.4669,-0.3852
+1226,1228,2,CH2,1.2113,Alkyl_Aliphatic,Tridecane,Pentadecane,C13H28,C15H32,-1.2534,-2.4647
+1226,1231,4,CH2,2.3887,Alkyl_Aliphatic,Tridecane,Heptadecane,C13H28,C17H36,-1.2534,-3.6421
+1226,1233,8,CH2,2.8057999999999996,Alkyl_Aliphatic,Tridecane,Heneicosane,C13H28,C21H44,-1.2534,-4.0592
+1226,1235,12,CH2,4.5676,Alkyl_Aliphatic,Tridecane,Pentacosane,C13H28,C25H52,-1.2534,-5.821
+1226,1236,13,CH2,5.0753,Alkyl_Aliphatic,Tridecane,Hexacosane,C13H28,C26H54,-1.2534,-6.3287
+1226,1237,15,CH2,7.5424999999999995,Alkyl_Aliphatic,Tridecane,Octacosane,C13H28,C28H58,-1.2534,-8.7959
+1226,1238,18,CH2,9.6005,Alkyl_Aliphatic,Tridecane,Hentriacontane,C13H28,C31H64,-1.2534,-10.8539
+1226,1239,20,CH2,9.142399999999999,Alkyl_Aliphatic,Tridecane,Tritriacontane,C13H28,C33H68,-1.2534,-10.3958
+1226,1240,22,CH2,10.015,Alkyl_Aliphatic,Tridecane,Pentatriacontane,C13H28,C35H72,-1.2534,-11.2684
+1226,1252,10,CH2,3.5065999999999997,Alkyl_Aliphatic,Tridecane,Tricosane,C13H28,C23H48,-1.2534,-4.76
+1226,2274,3,CH2,1.4087,Alkyl_Aliphatic,Tridecane,Decane,C13H28,C10H22,-1.2534,0.1553
+1226,2291,6,CH2,2.9162,Alkyl_Aliphatic,Tridecane,Heptane,C13H28,C7H16,-1.2534,1.6628
+1226,2399,14,CH2,5.2976,Alkyl_Aliphatic,Tridecane,Heptacosane,C13H28,C27H56,-1.2534,-6.551
+1226,2436,6,CH2,3.0561,Alkyl_Aliphatic,Tridecane,Nonadecane,C13H28,C19H40,-1.2534,-4.3095
+1226,2437,9,CH2,4.6394,Alkyl_Aliphatic,Tridecane,Docosane,C13H28,C22H46,-1.2534,-5.8928
+1226,2438,16,CH2,8.1131,Alkyl_Aliphatic,Tridecane,Nonacosane,C13H28,C29H60,-1.2534,-9.3665
+1226,2443,17,CH2,9.310400000000001,Alkyl_Aliphatic,Tridecane,Triacontane,C13H28,C30H62,-1.2534,-10.5638
+1226,2445,11,CH2,4.1371,Alkyl_Aliphatic,Tridecane,Tetracosane,C13H28,C24H50,-1.2534,-5.3905
+1226,2480,2,CH2,0.8682000000000001,Alkyl_Aliphatic,Tridecane,Undecane,C13H28,C11H24,-1.2534,-0.3852
+1227,1231,3,CH2,1.7066000000000001,Alkyl_Aliphatic,Tetradecane,Heptadecane,C14H30,C17H36,-1.9355,-3.6421
+1227,1233,7,CH2,2.1236999999999995,Alkyl_Aliphatic,Tetradecane,Heneicosane,C14H30,C21H44,-1.9355,-4.0592
+1227,1235,11,CH2,3.8854999999999995,Alkyl_Aliphatic,Tetradecane,Pentacosane,C14H30,C25H52,-1.9355,-5.821
+1227,1236,12,CH2,4.3932,Alkyl_Aliphatic,Tetradecane,Hexacosane,C14H30,C26H54,-1.9355,-6.3287
+1227,1237,14,CH2,6.860399999999999,Alkyl_Aliphatic,Tetradecane,Octacosane,C14H30,C28H58,-1.9355,-8.7959
+1227,1238,17,CH2,8.9184,Alkyl_Aliphatic,Tetradecane,Hentriacontane,C14H30,C31H64,-1.9355,-10.8539
+1227,1239,19,CH2,8.4603,Alkyl_Aliphatic,Tetradecane,Tritriacontane,C14H30,C33H68,-1.9355,-10.3958
+1227,1240,21,CH2,9.3329,Alkyl_Aliphatic,Tetradecane,Pentatriacontane,C14H30,C35H72,-1.9355,-11.2684
+1227,1252,9,CH2,2.8244999999999996,Alkyl_Aliphatic,Tetradecane,Tricosane,C14H30,C23H48,-1.9355,-4.76
+1227,2235,2,CH2,1.0657999999999999,Alkyl_Aliphatic,Tetradecane,Dodecane,C14H30,C12H26,-1.9355,-0.8697
+1227,2274,4,CH2,2.0907999999999998,Alkyl_Aliphatic,Tetradecane,Decane,C14H30,C10H22,-1.9355,0.1553
+1227,2291,7,CH2,3.5983,Alkyl_Aliphatic,Tetradecane,Heptane,C14H30,C7H16,-1.9355,1.6628
+1227,2399,13,CH2,4.6155,Alkyl_Aliphatic,Tetradecane,Heptacosane,C14H30,C27H56,-1.9355,-6.551
+1227,2436,5,CH2,2.3739999999999997,Alkyl_Aliphatic,Tetradecane,Nonadecane,C14H30,C19H40,-1.9355,-4.3095
+1227,2437,8,CH2,3.9573,Alkyl_Aliphatic,Tetradecane,Docosane,C14H30,C22H46,-1.9355,-5.8928
+1227,2438,15,CH2,7.431,Alkyl_Aliphatic,Tetradecane,Nonacosane,C14H30,C29H60,-1.9355,-9.3665
+1227,2443,16,CH2,8.628300000000001,Alkyl_Aliphatic,Tetradecane,Triacontane,C14H30,C30H62,-1.9355,-10.5638
+1227,2445,10,CH2,3.455,Alkyl_Aliphatic,Tetradecane,Tetracosane,C14H30,C24H50,-1.9355,-5.3905
+1227,2480,3,CH2,1.5503,Alkyl_Aliphatic,Tetradecane,Undecane,C14H30,C11H24,-1.9355,-0.3852
+1228,1231,2,CH2,1.1774,Alkyl_Aliphatic,Pentadecane,Heptadecane,C15H32,C17H36,-2.4647,-3.6421
+1228,1233,6,CH2,1.5944999999999996,Alkyl_Aliphatic,Pentadecane,Heneicosane,C15H32,C21H44,-2.4647,-4.0592
+1228,1235,10,CH2,3.3562999999999996,Alkyl_Aliphatic,Pentadecane,Pentacosane,C15H32,C25H52,-2.4647,-5.821
+1228,1236,11,CH2,3.8640000000000003,Alkyl_Aliphatic,Pentadecane,Hexacosane,C15H32,C26H54,-2.4647,-6.3287
+1228,1237,13,CH2,6.331199999999999,Alkyl_Aliphatic,Pentadecane,Octacosane,C15H32,C28H58,-2.4647,-8.7959
+1228,1238,16,CH2,8.389199999999999,Alkyl_Aliphatic,Pentadecane,Hentriacontane,C15H32,C31H64,-2.4647,-10.8539
+1228,1239,18,CH2,7.931099999999999,Alkyl_Aliphatic,Pentadecane,Tritriacontane,C15H32,C33H68,-2.4647,-10.3958
+1228,1240,20,CH2,8.8037,Alkyl_Aliphatic,Pentadecane,Pentatriacontane,C15H32,C35H72,-2.4647,-11.2684
+1228,1252,8,CH2,2.2952999999999997,Alkyl_Aliphatic,Pentadecane,Tricosane,C15H32,C23H48,-2.4647,-4.76
+1228,2235,3,CH2,1.5950000000000002,Alkyl_Aliphatic,Pentadecane,Dodecane,C15H32,C12H26,-2.4647,-0.8697
+1228,2274,5,CH2,2.62,Alkyl_Aliphatic,Pentadecane,Decane,C15H32,C10H22,-2.4647,0.1553
+1228,2291,8,CH2,4.1275,Alkyl_Aliphatic,Pentadecane,Heptane,C15H32,C7H16,-2.4647,1.6628
+1228,2399,12,CH2,4.0863,Alkyl_Aliphatic,Pentadecane,Heptacosane,C15H32,C27H56,-2.4647,-6.551
+1228,2436,4,CH2,1.8447999999999998,Alkyl_Aliphatic,Pentadecane,Nonadecane,C15H32,C19H40,-2.4647,-4.3095
+1228,2437,7,CH2,3.4281,Alkyl_Aliphatic,Pentadecane,Docosane,C15H32,C22H46,-2.4647,-5.8928
+1228,2438,14,CH2,6.9018,Alkyl_Aliphatic,Pentadecane,Nonacosane,C15H32,C29H60,-2.4647,-9.3665
+1228,2443,15,CH2,8.0991,Alkyl_Aliphatic,Pentadecane,Triacontane,C15H32,C30H62,-2.4647,-10.5638
+1228,2445,9,CH2,2.9258,Alkyl_Aliphatic,Pentadecane,Tetracosane,C15H32,C24H50,-2.4647,-5.3905
+1228,2480,4,CH2,2.0795000000000003,Alkyl_Aliphatic,Pentadecane,Undecane,C15H32,C11H24,-2.4647,-0.3852
+1231,1233,4,CH2,0.4170999999999996,Alkyl_Aliphatic,Heptadecane,Heneicosane,C17H36,C21H44,-3.6421,-4.0592
+1231,1235,8,CH2,2.1788999999999996,Alkyl_Aliphatic,Heptadecane,Pentacosane,C17H36,C25H52,-3.6421,-5.821
+1231,1236,9,CH2,2.6866000000000003,Alkyl_Aliphatic,Heptadecane,Hexacosane,C17H36,C26H54,-3.6421,-6.3287
+1231,1237,11,CH2,5.1537999999999995,Alkyl_Aliphatic,Heptadecane,Octacosane,C17H36,C28H58,-3.6421,-8.7959
+1231,1238,14,CH2,7.211799999999999,Alkyl_Aliphatic,Heptadecane,Hentriacontane,C17H36,C31H64,-3.6421,-10.8539
+1231,1239,16,CH2,6.753699999999999,Alkyl_Aliphatic,Heptadecane,Tritriacontane,C17H36,C33H68,-3.6421,-10.3958
+1231,1240,18,CH2,7.6263,Alkyl_Aliphatic,Heptadecane,Pentatriacontane,C17H36,C35H72,-3.6421,-11.2684
+1231,1252,6,CH2,1.1178999999999997,Alkyl_Aliphatic,Heptadecane,Tricosane,C17H36,C23H48,-3.6421,-4.76
+1231,2235,5,CH2,2.7724,Alkyl_Aliphatic,Heptadecane,Dodecane,C17H36,C12H26,-3.6421,-0.8697
+1231,2274,7,CH2,3.7974,Alkyl_Aliphatic,Heptadecane,Decane,C17H36,C10H22,-3.6421,0.1553
+1231,2291,10,CH2,5.3049,Alkyl_Aliphatic,Heptadecane,Heptane,C17H36,C7H16,-3.6421,1.6628
+1231,2399,10,CH2,2.9089,Alkyl_Aliphatic,Heptadecane,Heptacosane,C17H36,C27H56,-3.6421,-6.551
+1231,2436,2,CH2,0.6673999999999998,Alkyl_Aliphatic,Heptadecane,Nonadecane,C17H36,C19H40,-3.6421,-4.3095
+1231,2437,5,CH2,2.2507,Alkyl_Aliphatic,Heptadecane,Docosane,C17H36,C22H46,-3.6421,-5.8928
+1231,2438,12,CH2,5.7244,Alkyl_Aliphatic,Heptadecane,Nonacosane,C17H36,C29H60,-3.6421,-9.3665
+1231,2443,13,CH2,6.9217,Alkyl_Aliphatic,Heptadecane,Triacontane,C17H36,C30H62,-3.6421,-10.5638
+1231,2445,7,CH2,1.7484000000000002,Alkyl_Aliphatic,Heptadecane,Tetracosane,C17H36,C24H50,-3.6421,-5.3905
+1231,2480,6,CH2,3.2569,Alkyl_Aliphatic,Heptadecane,Undecane,C17H36,C11H24,-3.6421,-0.3852
+1233,1235,4,CH2,1.7618,Alkyl_Aliphatic,Heneicosane,Pentacosane,C21H44,C25H52,-4.0592,-5.821
+1233,1236,5,CH2,2.2695000000000007,Alkyl_Aliphatic,Heneicosane,Hexacosane,C21H44,C26H54,-4.0592,-6.3287
+1233,1237,7,CH2,4.7367,Alkyl_Aliphatic,Heneicosane,Octacosane,C21H44,C28H58,-4.0592,-8.7959
+1233,1238,10,CH2,6.7947,Alkyl_Aliphatic,Heneicosane,Hentriacontane,C21H44,C31H64,-4.0592,-10.8539
+1233,1239,12,CH2,6.3366,Alkyl_Aliphatic,Heneicosane,Tritriacontane,C21H44,C33H68,-4.0592,-10.3958
+1233,1240,14,CH2,7.2092,Alkyl_Aliphatic,Heneicosane,Pentatriacontane,C21H44,C35H72,-4.0592,-11.2684
+1233,1252,2,CH2,0.7008000000000001,Alkyl_Aliphatic,Heneicosane,Tricosane,C21H44,C23H48,-4.0592,-4.76
+1233,2235,9,CH2,3.1895,Alkyl_Aliphatic,Heneicosane,Dodecane,C21H44,C12H26,-4.0592,-0.8697
+1233,2274,11,CH2,4.214499999999999,Alkyl_Aliphatic,Heneicosane,Decane,C21H44,C10H22,-4.0592,0.1553
+1233,2291,14,CH2,5.7219999999999995,Alkyl_Aliphatic,Heneicosane,Heptane,C21H44,C7H16,-4.0592,1.6628
+1233,2399,6,CH2,2.4918000000000005,Alkyl_Aliphatic,Heneicosane,Heptacosane,C21H44,C27H56,-4.0592,-6.551
+1233,2436,2,CH2,0.2503000000000002,Alkyl_Aliphatic,Heneicosane,Nonadecane,C21H44,C19H40,-4.0592,-4.3095
+1233,2438,8,CH2,5.307300000000001,Alkyl_Aliphatic,Heneicosane,Nonacosane,C21H44,C29H60,-4.0592,-9.3665
+1233,2443,9,CH2,6.504600000000001,Alkyl_Aliphatic,Heneicosane,Triacontane,C21H44,C30H62,-4.0592,-10.5638
+1233,2445,3,CH2,1.3313000000000006,Alkyl_Aliphatic,Heneicosane,Tetracosane,C21H44,C24H50,-4.0592,-5.3905
+1233,2480,10,CH2,3.6739999999999995,Alkyl_Aliphatic,Heneicosane,Undecane,C21H44,C11H24,-4.0592,-0.3852
+1235,1237,3,CH2,2.9749,Alkyl_Aliphatic,Pentacosane,Octacosane,C25H52,C28H58,-5.821,-8.7959
+1235,1238,6,CH2,5.0329,Alkyl_Aliphatic,Pentacosane,Hentriacontane,C25H52,C31H64,-5.821,-10.8539
+1235,1239,8,CH2,4.5748,Alkyl_Aliphatic,Pentacosane,Tritriacontane,C25H52,C33H68,-5.821,-10.3958
+1235,1240,10,CH2,5.4474,Alkyl_Aliphatic,Pentacosane,Pentatriacontane,C25H52,C35H72,-5.821,-11.2684
+1235,1252,2,CH2,1.061,Alkyl_Aliphatic,Pentacosane,Tricosane,C25H52,C23H48,-5.821,-4.76
+1235,2235,13,CH2,4.9513,Alkyl_Aliphatic,Pentacosane,Dodecane,C25H52,C12H26,-5.821,-0.8697
+1235,2274,15,CH2,5.9763,Alkyl_Aliphatic,Pentacosane,Decane,C25H52,C10H22,-5.821,0.1553
+1235,2291,18,CH2,7.4838,Alkyl_Aliphatic,Pentacosane,Heptane,C25H52,C7H16,-5.821,1.6628
+1235,2399,2,CH2,0.7300000000000004,Alkyl_Aliphatic,Pentacosane,Heptacosane,C25H52,C27H56,-5.821,-6.551
+1235,2436,6,CH2,1.5114999999999998,Alkyl_Aliphatic,Pentacosane,Nonadecane,C25H52,C19H40,-5.821,-4.3095
+1235,2437,3,CH2,0.07180000000000053,Alkyl_Aliphatic,Pentacosane,Docosane,C25H52,C22H46,-5.821,-5.8928
+1235,2438,4,CH2,3.5455000000000005,Alkyl_Aliphatic,Pentacosane,Nonacosane,C25H52,C29H60,-5.821,-9.3665
+1235,2443,5,CH2,4.742800000000001,Alkyl_Aliphatic,Pentacosane,Triacontane,C25H52,C30H62,-5.821,-10.5638
+1235,2480,14,CH2,5.4357999999999995,Alkyl_Aliphatic,Pentacosane,Undecane,C25H52,C11H24,-5.821,-0.3852
+1236,1237,2,CH2,2.467199999999999,Alkyl_Aliphatic,Hexacosane,Octacosane,C26H54,C28H58,-6.3287,-8.7959
+1236,1238,5,CH2,4.525199999999999,Alkyl_Aliphatic,Hexacosane,Hentriacontane,C26H54,C31H64,-6.3287,-10.8539
+1236,1239,7,CH2,4.067099999999999,Alkyl_Aliphatic,Hexacosane,Tritriacontane,C26H54,C33H68,-6.3287,-10.3958
+1236,1240,9,CH2,4.939699999999999,Alkyl_Aliphatic,Hexacosane,Pentatriacontane,C26H54,C35H72,-6.3287,-11.2684
+1236,1252,3,CH2,1.5687000000000006,Alkyl_Aliphatic,Hexacosane,Tricosane,C26H54,C23H48,-6.3287,-4.76
+1236,2235,14,CH2,5.4590000000000005,Alkyl_Aliphatic,Hexacosane,Dodecane,C26H54,C12H26,-6.3287,-0.8697
+1236,2274,16,CH2,6.484,Alkyl_Aliphatic,Hexacosane,Decane,C26H54,C10H22,-6.3287,0.1553
+1236,2291,19,CH2,7.9915,Alkyl_Aliphatic,Hexacosane,Heptane,C26H54,C7H16,-6.3287,1.6628
+1236,2436,7,CH2,2.0192000000000005,Alkyl_Aliphatic,Hexacosane,Nonadecane,C26H54,C19H40,-6.3287,-4.3095
+1236,2437,4,CH2,0.4359000000000002,Alkyl_Aliphatic,Hexacosane,Docosane,C26H54,C22H46,-6.3287,-5.8928
+1236,2438,3,CH2,3.0378,Alkyl_Aliphatic,Hexacosane,Nonacosane,C26H54,C29H60,-6.3287,-9.3665
+1236,2443,4,CH2,4.2351,Alkyl_Aliphatic,Hexacosane,Triacontane,C26H54,C30H62,-6.3287,-10.5638
+1236,2445,2,CH2,0.9382000000000001,Alkyl_Aliphatic,Hexacosane,Tetracosane,C26H54,C24H50,-6.3287,-5.3905
+1236,2480,15,CH2,5.9435,Alkyl_Aliphatic,Hexacosane,Undecane,C26H54,C11H24,-6.3287,-0.3852
+1237,1238,3,CH2,2.058,Alkyl_Aliphatic,Octacosane,Hentriacontane,C28H58,C31H64,-8.7959,-10.8539
+1237,1239,5,CH2,1.5998999999999999,Alkyl_Aliphatic,Octacosane,Tritriacontane,C28H58,C33H68,-8.7959,-10.3958
+1237,1240,7,CH2,2.4725,Alkyl_Aliphatic,Octacosane,Pentatriacontane,C28H58,C35H72,-8.7959,-11.2684
+1237,1252,5,CH2,4.0359,Alkyl_Aliphatic,Octacosane,Tricosane,C28H58,C23H48,-8.7959,-4.76
+1237,2235,16,CH2,7.9262,Alkyl_Aliphatic,Octacosane,Dodecane,C28H58,C12H26,-8.7959,-0.8697
+1237,2274,18,CH2,8.9512,Alkyl_Aliphatic,Octacosane,Decane,C28H58,C10H22,-8.7959,0.1553
+1237,2291,21,CH2,10.4587,Alkyl_Aliphatic,Octacosane,Heptane,C28H58,C7H16,-8.7959,1.6628
+1237,2436,9,CH2,4.4864,Alkyl_Aliphatic,Octacosane,Nonadecane,C28H58,C19H40,-8.7959,-4.3095
+1237,2437,6,CH2,2.9030999999999993,Alkyl_Aliphatic,Octacosane,Docosane,C28H58,C22H46,-8.7959,-5.8928
+1237,2443,2,CH2,1.767900000000001,Alkyl_Aliphatic,Octacosane,Triacontane,C28H58,C30H62,-8.7959,-10.5638
+1237,2445,4,CH2,3.4053999999999993,Alkyl_Aliphatic,Octacosane,Tetracosane,C28H58,C24H50,-8.7959,-5.3905
+1237,2480,17,CH2,8.4107,Alkyl_Aliphatic,Octacosane,Undecane,C28H58,C11H24,-8.7959,-0.3852
+1238,1239,2,CH2,0.45809999999999995,Alkyl_Aliphatic,Hentriacontane,Tritriacontane,C31H64,C33H68,-10.8539,-10.3958
+1238,1240,4,CH2,0.4145000000000003,Alkyl_Aliphatic,Hentriacontane,Pentatriacontane,C31H64,C35H72,-10.8539,-11.2684
+1238,1252,8,CH2,6.0939,Alkyl_Aliphatic,Hentriacontane,Tricosane,C31H64,C23H48,-10.8539,-4.76
+1238,2235,19,CH2,9.9842,Alkyl_Aliphatic,Hentriacontane,Dodecane,C31H64,C12H26,-10.8539,-0.8697
+1238,2274,21,CH2,11.0092,Alkyl_Aliphatic,Hentriacontane,Decane,C31H64,C10H22,-10.8539,0.1553
+1238,2291,24,CH2,12.5167,Alkyl_Aliphatic,Hentriacontane,Heptane,C31H64,C7H16,-10.8539,1.6628
+1238,2399,4,CH2,4.302899999999999,Alkyl_Aliphatic,Hentriacontane,Heptacosane,C31H64,C27H56,-10.8539,-6.551
+1238,2436,12,CH2,6.5443999999999996,Alkyl_Aliphatic,Hentriacontane,Nonadecane,C31H64,C19H40,-10.8539,-4.3095
+1238,2437,9,CH2,4.961099999999999,Alkyl_Aliphatic,Hentriacontane,Docosane,C31H64,C22H46,-10.8539,-5.8928
+1238,2438,2,CH2,1.4873999999999992,Alkyl_Aliphatic,Hentriacontane,Nonacosane,C31H64,C29H60,-10.8539,-9.3665
+1238,2445,7,CH2,5.463399999999999,Alkyl_Aliphatic,Hentriacontane,Tetracosane,C31H64,C24H50,-10.8539,-5.3905
+1238,2480,20,CH2,10.4687,Alkyl_Aliphatic,Hentriacontane,Undecane,C31H64,C11H24,-10.8539,-0.3852
+1239,1240,2,CH2,0.8726000000000003,Alkyl_Aliphatic,Tritriacontane,Pentatriacontane,C33H68,C35H72,-10.3958,-11.2684
+1239,1252,10,CH2,5.6358,Alkyl_Aliphatic,Tritriacontane,Tricosane,C33H68,C23H48,-10.3958,-4.76
+1239,2235,21,CH2,9.5261,Alkyl_Aliphatic,Tritriacontane,Dodecane,C33H68,C12H26,-10.3958,-0.8697
+1239,2274,23,CH2,10.5511,Alkyl_Aliphatic,Tritriacontane,Decane,C33H68,C10H22,-10.3958,0.1553
+1239,2291,26,CH2,12.0586,Alkyl_Aliphatic,Tritriacontane,Heptane,C33H68,C7H16,-10.3958,1.6628
+1239,2399,6,CH2,3.8447999999999993,Alkyl_Aliphatic,Tritriacontane,Heptacosane,C33H68,C27H56,-10.3958,-6.551
+1239,2436,14,CH2,6.0863,Alkyl_Aliphatic,Tritriacontane,Nonadecane,C33H68,C19H40,-10.3958,-4.3095
+1239,2437,11,CH2,4.502999999999999,Alkyl_Aliphatic,Tritriacontane,Docosane,C33H68,C22H46,-10.3958,-5.8928
+1239,2438,4,CH2,1.0292999999999992,Alkyl_Aliphatic,Tritriacontane,Nonacosane,C33H68,C29H60,-10.3958,-9.3665
+1239,2443,3,CH2,0.16800000000000104,Alkyl_Aliphatic,Tritriacontane,Triacontane,C33H68,C30H62,-10.3958,-10.5638
+1239,2445,9,CH2,5.005299999999999,Alkyl_Aliphatic,Tritriacontane,Tetracosane,C33H68,C24H50,-10.3958,-5.3905
+1239,2480,22,CH2,10.0106,Alkyl_Aliphatic,Tritriacontane,Undecane,C33H68,C11H24,-10.3958,-0.3852
+1240,1252,12,CH2,6.5084,Alkyl_Aliphatic,Pentatriacontane,Tricosane,C35H72,C23H48,-11.2684,-4.76
+1240,2235,23,CH2,10.3987,Alkyl_Aliphatic,Pentatriacontane,Dodecane,C35H72,C12H26,-11.2684,-0.8697
+1240,2274,25,CH2,11.4237,Alkyl_Aliphatic,Pentatriacontane,Decane,C35H72,C10H22,-11.2684,0.1553
+1240,2291,28,CH2,12.9312,Alkyl_Aliphatic,Pentatriacontane,Heptane,C35H72,C7H16,-11.2684,1.6628
+1240,2399,8,CH2,4.7174,Alkyl_Aliphatic,Pentatriacontane,Heptacosane,C35H72,C27H56,-11.2684,-6.551
+1240,2436,16,CH2,6.9589,Alkyl_Aliphatic,Pentatriacontane,Nonadecane,C35H72,C19H40,-11.2684,-4.3095
+1240,2437,13,CH2,5.3755999999999995,Alkyl_Aliphatic,Pentatriacontane,Docosane,C35H72,C22H46,-11.2684,-5.8928
+1240,2438,6,CH2,1.9018999999999995,Alkyl_Aliphatic,Pentatriacontane,Nonacosane,C35H72,C29H60,-11.2684,-9.3665
+1240,2443,5,CH2,0.7045999999999992,Alkyl_Aliphatic,Pentatriacontane,Triacontane,C35H72,C30H62,-11.2684,-10.5638
+1240,2445,11,CH2,5.8778999999999995,Alkyl_Aliphatic,Pentatriacontane,Tetracosane,C35H72,C24H50,-11.2684,-5.3905
+1240,2480,24,CH2,10.8832,Alkyl_Aliphatic,Pentatriacontane,Undecane,C35H72,C11H24,-11.2684,-0.3852
+1252,2235,11,CH2,3.8903,Alkyl_Aliphatic,Tricosane,Dodecane,C23H48,C12H26,-4.76,-0.8697
+1252,2274,13,CH2,4.9153,Alkyl_Aliphatic,Tricosane,Decane,C23H48,C10H22,-4.76,0.1553
+1252,2291,16,CH2,6.4228,Alkyl_Aliphatic,Tricosane,Heptane,C23H48,C7H16,-4.76,1.6628
+1252,2399,4,CH2,1.7910000000000004,Alkyl_Aliphatic,Tricosane,Heptacosane,C23H48,C27H56,-4.76,-6.551
+1252,2436,4,CH2,0.4504999999999999,Alkyl_Aliphatic,Tricosane,Nonadecane,C23H48,C19H40,-4.76,-4.3095
+1252,2438,6,CH2,4.6065000000000005,Alkyl_Aliphatic,Tricosane,Nonacosane,C23H48,C29H60,-4.76,-9.3665
+1252,2443,7,CH2,5.803800000000001,Alkyl_Aliphatic,Tricosane,Triacontane,C23H48,C30H62,-4.76,-10.5638
+1252,2480,12,CH2,4.3748,Alkyl_Aliphatic,Tricosane,Undecane,C23H48,C11H24,-4.76,-0.3852
+2235,2274,2,CH2,1.025,Alkyl_Aliphatic,Dodecane,Decane,C12H26,C10H22,-0.8697,0.1553
+2235,2291,5,CH2,2.5325,Alkyl_Aliphatic,Dodecane,Heptane,C12H26,C7H16,-0.8697,1.6628
+2235,2399,15,CH2,5.6813,Alkyl_Aliphatic,Dodecane,Heptacosane,C12H26,C27H56,-0.8697,-6.551
+2235,2436,7,CH2,3.4398,Alkyl_Aliphatic,Dodecane,Nonadecane,C12H26,C19H40,-0.8697,-4.3095
+2235,2437,10,CH2,5.0231,Alkyl_Aliphatic,Dodecane,Docosane,C12H26,C22H46,-0.8697,-5.8928
+2235,2438,17,CH2,8.4968,Alkyl_Aliphatic,Dodecane,Nonacosane,C12H26,C29H60,-0.8697,-9.3665
+2235,2443,18,CH2,9.6941,Alkyl_Aliphatic,Dodecane,Triacontane,C12H26,C30H62,-0.8697,-10.5638
+2235,2445,12,CH2,4.5208,Alkyl_Aliphatic,Dodecane,Tetracosane,C12H26,C24H50,-0.8697,-5.3905
+2274,2291,3,CH2,1.5075,Alkyl_Aliphatic,Decane,Heptane,C10H22,C7H16,0.1553,1.6628
+2274,2399,17,CH2,6.706300000000001,Alkyl_Aliphatic,Decane,Heptacosane,C10H22,C27H56,0.1553,-6.551
+2274,2436,9,CH2,4.4648,Alkyl_Aliphatic,Decane,Nonadecane,C10H22,C19H40,0.1553,-4.3095
+2274,2437,12,CH2,6.0481,Alkyl_Aliphatic,Decane,Docosane,C10H22,C22H46,0.1553,-5.8928
+2274,2438,19,CH2,9.5218,Alkyl_Aliphatic,Decane,Nonacosane,C10H22,C29H60,0.1553,-9.3665
+2274,2443,20,CH2,10.719100000000001,Alkyl_Aliphatic,Decane,Triacontane,C10H22,C30H62,0.1553,-10.5638
+2274,2445,14,CH2,5.5458,Alkyl_Aliphatic,Decane,Tetracosane,C10H22,C24H50,0.1553,-5.3905
+2291,2399,20,CH2,8.2138,Alkyl_Aliphatic,Heptane,Heptacosane,C7H16,C27H56,1.6628,-6.551
+2291,2436,12,CH2,5.9723,Alkyl_Aliphatic,Heptane,Nonadecane,C7H16,C19H40,1.6628,-4.3095
+2291,2437,15,CH2,7.5556,Alkyl_Aliphatic,Heptane,Docosane,C7H16,C22H46,1.6628,-5.8928
+2291,2438,22,CH2,11.029300000000001,Alkyl_Aliphatic,Heptane,Nonacosane,C7H16,C29H60,1.6628,-9.3665
+2291,2443,23,CH2,12.226600000000001,Alkyl_Aliphatic,Heptane,Triacontane,C7H16,C30H62,1.6628,-10.5638
+2291,2445,17,CH2,7.0533,Alkyl_Aliphatic,Heptane,Tetracosane,C7H16,C24H50,1.6628,-5.3905
+2291,2480,4,CH2,2.048,Alkyl_Aliphatic,Heptane,Undecane,C7H16,C11H24,1.6628,-0.3852
+2399,2436,8,CH2,2.2415000000000003,Alkyl_Aliphatic,Heptacosane,Nonadecane,C27H56,C19H40,-6.551,-4.3095
+2399,2437,5,CH2,0.6581999999999999,Alkyl_Aliphatic,Heptacosane,Docosane,C27H56,C22H46,-6.551,-5.8928
+2399,2438,2,CH2,2.8155,Alkyl_Aliphatic,Heptacosane,Nonacosane,C27H56,C29H60,-6.551,-9.3665
+2399,2443,3,CH2,4.0128,Alkyl_Aliphatic,Heptacosane,Triacontane,C27H56,C30H62,-6.551,-10.5638
+2399,2445,3,CH2,1.1604999999999999,Alkyl_Aliphatic,Heptacosane,Tetracosane,C27H56,C24H50,-6.551,-5.3905
+2399,2480,16,CH2,6.1658,Alkyl_Aliphatic,Heptacosane,Undecane,C27H56,C11H24,-6.551,-0.3852
+2436,2437,3,CH2,1.5833000000000004,Alkyl_Aliphatic,Nonadecane,Docosane,C19H40,C22H46,-4.3095,-5.8928
+2436,2438,10,CH2,5.057,Alkyl_Aliphatic,Nonadecane,Nonacosane,C19H40,C29H60,-4.3095,-9.3665
+2436,2443,11,CH2,6.254300000000001,Alkyl_Aliphatic,Nonadecane,Triacontane,C19H40,C30H62,-4.3095,-10.5638
+2436,2445,5,CH2,1.0810000000000004,Alkyl_Aliphatic,Nonadecane,Tetracosane,C19H40,C24H50,-4.3095,-5.3905
+2436,2480,8,CH2,3.9242999999999997,Alkyl_Aliphatic,Nonadecane,Undecane,C19H40,C11H24,-4.3095,-0.3852
+2437,2438,7,CH2,3.4737,Alkyl_Aliphatic,Docosane,Nonacosane,C22H46,C29H60,-5.8928,-9.3665
+2437,2443,8,CH2,4.671,Alkyl_Aliphatic,Docosane,Triacontane,C22H46,C30H62,-5.8928,-10.5638
+2437,2445,2,CH2,0.5023,Alkyl_Aliphatic,Docosane,Tetracosane,C22H46,C24H50,-5.8928,-5.3905
+2437,2480,11,CH2,5.5076,Alkyl_Aliphatic,Docosane,Undecane,C22H46,C11H24,-5.8928,-0.3852
+2438,2445,5,CH2,3.976,Alkyl_Aliphatic,Nonacosane,Tetracosane,C29H60,C24H50,-9.3665,-5.3905
+2438,2480,18,CH2,8.981300000000001,Alkyl_Aliphatic,Nonacosane,Undecane,C29H60,C11H24,-9.3665,-0.3852
+2443,2445,6,CH2,5.1733,Alkyl_Aliphatic,Triacontane,Tetracosane,C30H62,C24H50,-10.5638,-5.3905
+2443,2480,19,CH2,10.178600000000001,Alkyl_Aliphatic,Triacontane,Undecane,C30H62,C11H24,-10.5638,-0.3852
+2445,2480,13,CH2,5.0053,Alkyl_Aliphatic,Tetracosane,Undecane,C24H50,C11H24,-5.3905,-0.3852
+609,638,4,CH2,2.0385,Alkyl_Aliphatic,1-Octene,1-Dodecene,C8H16,C12H24,1.241,-0.7975
+609,1229,8,CH2,3.8194,Alkyl_Aliphatic,1-Octene,1-Hexadecene,C8H16,C16H32,1.241,-2.5784
+609,1304,3,CH2,1.5481,Alkyl_Aliphatic,1-Octene,1-Undecene,C8H16,C11H22,1.241,-0.3071
+609,1364,6,CH2,3.0658000000000003,Alkyl_Aliphatic,1-Octene,1-Tetradecene,C8H16,C14H28,1.241,-1.8248
+609,1497,5,CH2,2.4365,Alkyl_Aliphatic,1-Octene,1-Tridecene,C8H16,C13H26,1.241,-1.1955
+609,1630,9,CH2,4.5839,Alkyl_Aliphatic,1-Octene,"Alkenes, C>10 .alpha.-",C8H16,C17H34,1.241,-3.3429
+609,2241,10,CH2,5.4117,Alkyl_Aliphatic,1-Octene,1-Octadecene,C8H16,C18H36,1.241,-4.1707
+609,2463,2,CH2,1.0183,Alkyl_Aliphatic,1-Octene,1-Decene,C8H16,C10H20,1.241,0.2227
+609,2547,12,CH2,6.216100000000001,Alkyl_Aliphatic,1-Octene,1-Eicosene,C8H16,C20H40,1.241,-4.9751
+609,2580,7,CH2,3.5839000000000003,Alkyl_Aliphatic,1-Octene,1-Pentadecene,C8H16,C15H30,1.241,-2.3429
+609,2590,11,CH2,5.66,Alkyl_Aliphatic,1-Octene,1-Nonadecene,C8H16,C19H38,1.241,-4.419
+638,1229,4,CH2,1.7809,Alkyl_Aliphatic,1-Dodecene,1-Hexadecene,C12H24,C16H32,-0.7975,-2.5784
+638,1364,2,CH2,1.0272999999999999,Alkyl_Aliphatic,1-Dodecene,1-Tetradecene,C12H24,C14H28,-0.7975,-1.8248
+638,1630,5,CH2,2.5454000000000003,Alkyl_Aliphatic,1-Dodecene,"Alkenes, C>10 .alpha.-",C12H24,C17H34,-0.7975,-3.3429
+638,2241,6,CH2,3.3732,Alkyl_Aliphatic,1-Dodecene,1-Octadecene,C12H24,C18H36,-0.7975,-4.1707
+638,2273,3,CH2,1.5299,Alkyl_Aliphatic,1-Dodecene,1-Nonene,C12H24,C9H18,-0.7975,0.7324
+638,2463,2,CH2,1.0202,Alkyl_Aliphatic,1-Dodecene,1-Decene,C12H24,C10H20,-0.7975,0.2227
+638,2547,8,CH2,4.1776,Alkyl_Aliphatic,1-Dodecene,1-Eicosene,C12H24,C20H40,-0.7975,-4.9751
+638,2580,3,CH2,1.5454000000000003,Alkyl_Aliphatic,1-Dodecene,1-Pentadecene,C12H24,C15H30,-0.7975,-2.3429
+638,2590,7,CH2,3.6214999999999997,Alkyl_Aliphatic,1-Dodecene,1-Nonadecene,C12H24,C19H38,-0.7975,-4.419
+1229,1304,5,CH2,2.2712999999999997,Alkyl_Aliphatic,1-Hexadecene,1-Undecene,C16H32,C11H22,-2.5784,-0.3071
+1229,1364,2,CH2,0.7535999999999998,Alkyl_Aliphatic,1-Hexadecene,1-Tetradecene,C16H32,C14H28,-2.5784,-1.8248
+1229,1497,3,CH2,1.3828999999999998,Alkyl_Aliphatic,1-Hexadecene,1-Tridecene,C16H32,C13H26,-2.5784,-1.1955
+1229,2241,2,CH2,1.5923000000000003,Alkyl_Aliphatic,1-Hexadecene,1-Octadecene,C16H32,C18H36,-2.5784,-4.1707
+1229,2273,7,CH2,3.3108,Alkyl_Aliphatic,1-Hexadecene,1-Nonene,C16H32,C9H18,-2.5784,0.7324
+1229,2463,6,CH2,2.8011,Alkyl_Aliphatic,1-Hexadecene,1-Decene,C16H32,C10H20,-2.5784,0.2227
+1229,2547,4,CH2,2.3967000000000005,Alkyl_Aliphatic,1-Hexadecene,1-Eicosene,C16H32,C20H40,-2.5784,-4.9751
+1229,2590,3,CH2,1.8405999999999998,Alkyl_Aliphatic,1-Hexadecene,1-Nonadecene,C16H32,C19H38,-2.5784,-4.419
+1304,1364,3,CH2,1.5177,Alkyl_Aliphatic,1-Undecene,1-Tetradecene,C11H22,C14H28,-0.3071,-1.8248
+1304,1497,2,CH2,0.8884000000000001,Alkyl_Aliphatic,1-Undecene,1-Tridecene,C11H22,C13H26,-0.3071,-1.1955
+1304,1630,6,CH2,3.0358,Alkyl_Aliphatic,1-Undecene,"Alkenes, C>10 .alpha.-",C11H22,C17H34,-0.3071,-3.3429
+1304,2241,7,CH2,3.8636,Alkyl_Aliphatic,1-Undecene,1-Octadecene,C11H22,C18H36,-0.3071,-4.1707
+1304,2273,2,CH2,1.0395,Alkyl_Aliphatic,1-Undecene,1-Nonene,C11H22,C9H18,-0.3071,0.7324
+1304,2547,9,CH2,4.668,Alkyl_Aliphatic,1-Undecene,1-Eicosene,C11H22,C20H40,-0.3071,-4.9751
+1304,2580,4,CH2,2.0358,Alkyl_Aliphatic,1-Undecene,1-Pentadecene,C11H22,C15H30,-0.3071,-2.3429
+1304,2590,8,CH2,4.1118999999999994,Alkyl_Aliphatic,1-Undecene,1-Nonadecene,C11H22,C19H38,-0.3071,-4.419
+1364,1630,3,CH2,1.5181000000000002,Alkyl_Aliphatic,1-Tetradecene,"Alkenes, C>10 .alpha.-",C14H28,C17H34,-1.8248,-3.3429
+1364,2241,4,CH2,2.3459000000000003,Alkyl_Aliphatic,1-Tetradecene,1-Octadecene,C14H28,C18H36,-1.8248,-4.1707
+1364,2273,5,CH2,2.5572,Alkyl_Aliphatic,1-Tetradecene,1-Nonene,C14H28,C9H18,-1.8248,0.7324
+1364,2463,4,CH2,2.0475,Alkyl_Aliphatic,1-Tetradecene,1-Decene,C14H28,C10H20,-1.8248,0.2227
+1364,2547,6,CH2,3.1503000000000005,Alkyl_Aliphatic,1-Tetradecene,1-Eicosene,C14H28,C20H40,-1.8248,-4.9751
+1364,2590,5,CH2,2.5942,Alkyl_Aliphatic,1-Tetradecene,1-Nonadecene,C14H28,C19H38,-1.8248,-4.419
+1497,1630,4,CH2,2.1474,Alkyl_Aliphatic,1-Tridecene,"Alkenes, C>10 .alpha.-",C13H26,C17H34,-1.1955,-3.3429
+1497,2241,5,CH2,2.9752,Alkyl_Aliphatic,1-Tridecene,1-Octadecene,C13H26,C18H36,-1.1955,-4.1707
+1497,2273,4,CH2,1.9279000000000002,Alkyl_Aliphatic,1-Tridecene,1-Nonene,C13H26,C9H18,-1.1955,0.7324
+1497,2463,3,CH2,1.4182000000000001,Alkyl_Aliphatic,1-Tridecene,1-Decene,C13H26,C10H20,-1.1955,0.2227
+1497,2547,7,CH2,3.7796000000000003,Alkyl_Aliphatic,1-Tridecene,1-Eicosene,C13H26,C20H40,-1.1955,-4.9751
+1497,2580,2,CH2,1.1474000000000002,Alkyl_Aliphatic,1-Tridecene,1-Pentadecene,C13H26,C15H30,-1.1955,-2.3429
+1497,2590,6,CH2,3.2234999999999996,Alkyl_Aliphatic,1-Tridecene,1-Nonadecene,C13H26,C19H38,-1.1955,-4.419
+1630,2273,8,CH2,4.0753,Alkyl_Aliphatic,"Alkenes, C>10 .alpha.-",1-Nonene,C17H34,C9H18,-3.3429,0.7324
+1630,2463,7,CH2,3.5656000000000003,Alkyl_Aliphatic,"Alkenes, C>10 .alpha.-",1-Decene,C17H34,C10H20,-3.3429,0.2227
+1630,2547,3,CH2,1.6322,Alkyl_Aliphatic,"Alkenes, C>10 .alpha.-",1-Eicosene,C17H34,C20H40,-3.3429,-4.9751
+1630,2580,2,CH2,1.0,Alkyl_Aliphatic,"Alkenes, C>10 .alpha.-",1-Pentadecene,C17H34,C15H30,-3.3429,-2.3429
+1630,2590,2,CH2,1.0760999999999994,Alkyl_Aliphatic,"Alkenes, C>10 .alpha.-",1-Nonadecene,C17H34,C19H38,-3.3429,-4.419
+2241,2273,9,CH2,4.9031,Alkyl_Aliphatic,1-Octadecene,1-Nonene,C18H36,C9H18,-4.1707,0.7324
+2241,2463,8,CH2,4.3934,Alkyl_Aliphatic,1-Octadecene,1-Decene,C18H36,C10H20,-4.1707,0.2227
+2241,2547,2,CH2,0.8044000000000002,Alkyl_Aliphatic,1-Octadecene,1-Eicosene,C18H36,C20H40,-4.1707,-4.9751
+2241,2580,3,CH2,1.8277999999999999,Alkyl_Aliphatic,1-Octadecene,1-Pentadecene,C18H36,C15H30,-4.1707,-2.3429
+2273,2547,11,CH2,5.7075000000000005,Alkyl_Aliphatic,1-Nonene,1-Eicosene,C9H18,C20H40,0.7324,-4.9751
+2273,2580,6,CH2,3.0753000000000004,Alkyl_Aliphatic,1-Nonene,1-Pentadecene,C9H18,C15H30,0.7324,-2.3429
+2273,2590,10,CH2,5.1514,Alkyl_Aliphatic,1-Nonene,1-Nonadecene,C9H18,C19H38,0.7324,-4.419
+2463,2547,10,CH2,5.1978,Alkyl_Aliphatic,1-Decene,1-Eicosene,C10H20,C20H40,0.2227,-4.9751
+2463,2580,5,CH2,2.5656000000000003,Alkyl_Aliphatic,1-Decene,1-Pentadecene,C10H20,C15H30,0.2227,-2.3429
+2463,2590,9,CH2,4.641699999999999,Alkyl_Aliphatic,1-Decene,1-Nonadecene,C10H20,C19H38,0.2227,-4.419
+2547,2580,5,CH2,2.6322,Alkyl_Aliphatic,1-Eicosene,1-Pentadecene,C20H40,C15H30,-4.9751,-2.3429
+2580,2590,4,CH2,2.0760999999999994,Alkyl_Aliphatic,1-Pentadecene,1-Nonadecene,C15H30,C19H38,-2.3429,-4.419
+612,632,3,CH2,1.405,Alkyl_Aliphatic,1-Heptanol,1-Decanol,C7H16O,C10H22O,-0.6651,-2.0701
+612,639,4,CH2,1.8623999999999998,Alkyl_Aliphatic,1-Heptanol,1-Undecanol,C7H16O,C11H24O,-0.6651,-2.5275
+612,651,6,CH2,2.6954000000000002,Alkyl_Aliphatic,1-Heptanol,1-Tridecanol,C7H16O,C13H28O,-0.6651,-3.3605
+612,657,11,CH2,4.9035,Alkyl_Aliphatic,1-Heptanol,1-Octadecanol,C7H16O,C18H38O,-0.6651,-5.5686
+612,807,2,CH2,0.9788999999999999,Alkyl_Aliphatic,1-Heptanol,1-Nonanol,C7H16O,C9H20O,-0.6651,-1.644
+612,1230,8,CH2,3.7491000000000003,Alkyl_Aliphatic,1-Heptanol,1-Pentadecanol,C7H16O,C15H32O,-0.6651,-4.4142
+612,1234,13,CH2,6.6796,Alkyl_Aliphatic,1-Heptanol,1-Eicosanol,C7H16O,C20H42O,-0.6651,-7.3447
+612,1780,9,CH2,4.5567,Alkyl_Aliphatic,1-Heptanol,1-Hexadecanol,C7H16O,C16H34O,-0.6651,-5.2218
+612,2237,5,CH2,2.4065000000000003,Alkyl_Aliphatic,1-Heptanol,1-Dodecanol,C7H16O,C12H26O,-0.6651,-3.0716
+612,2240,7,CH2,3.2935,Alkyl_Aliphatic,1-Heptanol,1-Tetradecanol,C7H16O,C14H30O,-0.6651,-3.9586
+632,651,3,CH2,1.2904,Alkyl_Aliphatic,1-Decanol,1-Tridecanol,C10H22O,C13H28O,-2.0701,-3.3605
+632,657,8,CH2,3.4985,Alkyl_Aliphatic,1-Decanol,1-Octadecanol,C10H22O,C18H38O,-2.0701,-5.5686
+632,1230,5,CH2,2.3441,Alkyl_Aliphatic,1-Decanol,1-Pentadecanol,C10H22O,C15H32O,-2.0701,-4.4142
+632,1234,10,CH2,5.2745999999999995,Alkyl_Aliphatic,1-Decanol,1-Eicosanol,C10H22O,C20H42O,-2.0701,-7.3447
+632,1780,6,CH2,3.1517,Alkyl_Aliphatic,1-Decanol,1-Hexadecanol,C10H22O,C16H34O,-2.0701,-5.2218
+632,2221,4,CH2,2.0376,Alkyl_Aliphatic,1-Decanol,1-Hexanol,C10H22O,C6H14O,-2.0701,-0.0325
+632,2229,2,CH2,0.9699,Alkyl_Aliphatic,1-Decanol,1-Octanol,C10H22O,C8H18O,-2.0701,-1.1002
+632,2237,2,CH2,1.0015,Alkyl_Aliphatic,1-Decanol,1-Dodecanol,C10H22O,C12H26O,-2.0701,-3.0716
+632,2240,4,CH2,1.8885,Alkyl_Aliphatic,1-Decanol,1-Tetradecanol,C10H22O,C14H30O,-2.0701,-3.9586
+639,651,2,CH2,0.8330000000000002,Alkyl_Aliphatic,1-Undecanol,1-Tridecanol,C11H24O,C13H28O,-2.5275,-3.3605
+639,657,7,CH2,3.0411,Alkyl_Aliphatic,1-Undecanol,1-Octadecanol,C11H24O,C18H38O,-2.5275,-5.5686
+639,807,2,CH2,0.8835,Alkyl_Aliphatic,1-Undecanol,1-Nonanol,C11H24O,C9H20O,-2.5275,-1.644
+639,1230,4,CH2,1.8867000000000003,Alkyl_Aliphatic,1-Undecanol,1-Pentadecanol,C11H24O,C15H32O,-2.5275,-4.4142
+639,1234,9,CH2,4.8172,Alkyl_Aliphatic,1-Undecanol,1-Eicosanol,C11H24O,C20H42O,-2.5275,-7.3447
+639,1780,5,CH2,2.6943,Alkyl_Aliphatic,1-Undecanol,1-Hexadecanol,C11H24O,C16H34O,-2.5275,-5.2218
+639,2221,5,CH2,2.4949999999999997,Alkyl_Aliphatic,1-Undecanol,1-Hexanol,C11H24O,C6H14O,-2.5275,-0.0325
+639,2229,3,CH2,1.4272999999999998,Alkyl_Aliphatic,1-Undecanol,1-Octanol,C11H24O,C8H18O,-2.5275,-1.1002
+639,2240,3,CH2,1.4311000000000003,Alkyl_Aliphatic,1-Undecanol,1-Tetradecanol,C11H24O,C14H30O,-2.5275,-3.9586
+651,657,5,CH2,2.2081,Alkyl_Aliphatic,1-Tridecanol,1-Octadecanol,C13H28O,C18H38O,-3.3605,-5.5686
+651,807,4,CH2,1.7165000000000001,Alkyl_Aliphatic,1-Tridecanol,1-Nonanol,C13H28O,C9H20O,-3.3605,-1.644
+651,1230,2,CH2,1.0537,Alkyl_Aliphatic,1-Tridecanol,1-Pentadecanol,C13H28O,C15H32O,-3.3605,-4.4142
+651,1234,7,CH2,3.9841999999999995,Alkyl_Aliphatic,1-Tridecanol,1-Eicosanol,C13H28O,C20H42O,-3.3605,-7.3447
+651,1780,3,CH2,1.8613,Alkyl_Aliphatic,1-Tridecanol,1-Hexadecanol,C13H28O,C16H34O,-3.3605,-5.2218
+651,2221,7,CH2,3.328,Alkyl_Aliphatic,1-Tridecanol,1-Hexanol,C13H28O,C6H14O,-3.3605,-0.0325
+651,2229,5,CH2,2.2603,Alkyl_Aliphatic,1-Tridecanol,1-Octanol,C13H28O,C8H18O,-3.3605,-1.1002
+657,807,9,CH2,3.9246,Alkyl_Aliphatic,1-Octadecanol,1-Nonanol,C18H38O,C9H20O,-5.5686,-1.644
+657,1230,3,CH2,1.1543999999999999,Alkyl_Aliphatic,1-Octadecanol,1-Pentadecanol,C18H38O,C15H32O,-5.5686,-4.4142
+657,1234,2,CH2,1.7760999999999996,Alkyl_Aliphatic,1-Octadecanol,1-Eicosanol,C18H38O,C20H42O,-5.5686,-7.3447
+657,1780,2,CH2,0.3468,Alkyl_Aliphatic,1-Octadecanol,1-Hexadecanol,C18H38O,C16H34O,-5.5686,-5.2218
+657,2221,12,CH2,5.5361,Alkyl_Aliphatic,1-Octadecanol,1-Hexanol,C18H38O,C6H14O,-5.5686,-0.0325
+657,2229,10,CH2,4.4684,Alkyl_Aliphatic,1-Octadecanol,1-Octanol,C18H38O,C8H18O,-5.5686,-1.1002
+657,2237,6,CH2,2.497,Alkyl_Aliphatic,1-Octadecanol,1-Dodecanol,C18H38O,C12H26O,-5.5686,-3.0716
+657,2240,4,CH2,1.6099999999999999,Alkyl_Aliphatic,1-Octadecanol,1-Tetradecanol,C18H38O,C14H30O,-5.5686,-3.9586
+807,1230,6,CH2,2.7702,Alkyl_Aliphatic,1-Nonanol,1-Pentadecanol,C9H20O,C15H32O,-1.644,-4.4142
+807,1234,11,CH2,5.700699999999999,Alkyl_Aliphatic,1-Nonanol,1-Eicosanol,C9H20O,C20H42O,-1.644,-7.3447
+807,1780,7,CH2,3.5778,Alkyl_Aliphatic,1-Nonanol,1-Hexadecanol,C9H20O,C16H34O,-1.644,-5.2218
+807,2221,3,CH2,1.6115,Alkyl_Aliphatic,1-Nonanol,1-Hexanol,C9H20O,C6H14O,-1.644,-0.0325
+807,2237,3,CH2,1.4276000000000002,Alkyl_Aliphatic,1-Nonanol,1-Dodecanol,C9H20O,C12H26O,-1.644,-3.0716
+807,2240,5,CH2,2.3146000000000004,Alkyl_Aliphatic,1-Nonanol,1-Tetradecanol,C9H20O,C14H30O,-1.644,-3.9586
+1230,1234,5,CH2,2.9304999999999994,Alkyl_Aliphatic,1-Pentadecanol,1-Eicosanol,C15H32O,C20H42O,-4.4142,-7.3447
+1230,2221,9,CH2,4.3817,Alkyl_Aliphatic,1-Pentadecanol,1-Hexanol,C15H32O,C6H14O,-4.4142,-0.0325
+1230,2229,7,CH2,3.314,Alkyl_Aliphatic,1-Pentadecanol,1-Octanol,C15H32O,C8H18O,-4.4142,-1.1002
+1230,2237,3,CH2,1.3426,Alkyl_Aliphatic,1-Pentadecanol,1-Dodecanol,C15H32O,C12H26O,-4.4142,-3.0716
+1234,1780,4,CH2,2.1228999999999996,Alkyl_Aliphatic,1-Eicosanol,1-Hexadecanol,C20H42O,C16H34O,-7.3447,-5.2218
+1234,2221,14,CH2,7.3122,Alkyl_Aliphatic,1-Eicosanol,1-Hexanol,C20H42O,C6H14O,-7.3447,-0.0325
+1234,2229,12,CH2,6.2444999999999995,Alkyl_Aliphatic,1-Eicosanol,1-Octanol,C20H42O,C8H18O,-7.3447,-1.1002
+1234,2237,8,CH2,4.2730999999999995,Alkyl_Aliphatic,1-Eicosanol,1-Dodecanol,C20H42O,C12H26O,-7.3447,-3.0716
+1234,2240,6,CH2,3.3860999999999994,Alkyl_Aliphatic,1-Eicosanol,1-Tetradecanol,C20H42O,C14H30O,-7.3447,-3.9586
+1780,2221,10,CH2,5.1893,Alkyl_Aliphatic,1-Hexadecanol,1-Hexanol,C16H34O,C6H14O,-5.2218,-0.0325
+1780,2229,8,CH2,4.1216,Alkyl_Aliphatic,1-Hexadecanol,1-Octanol,C16H34O,C8H18O,-5.2218,-1.1002
+1780,2237,4,CH2,2.1502,Alkyl_Aliphatic,1-Hexadecanol,1-Dodecanol,C16H34O,C12H26O,-5.2218,-3.0716
+1780,2240,2,CH2,1.2631999999999999,Alkyl_Aliphatic,1-Hexadecanol,1-Tetradecanol,C16H34O,C14H30O,-5.2218,-3.9586
+2221,2229,2,CH2,1.0677,Alkyl_Aliphatic,1-Hexanol,1-Octanol,C6H14O,C8H18O,-0.0325,-1.1002
+2221,2237,6,CH2,3.0391,Alkyl_Aliphatic,1-Hexanol,1-Dodecanol,C6H14O,C12H26O,-0.0325,-3.0716
+2221,2240,8,CH2,3.9261,Alkyl_Aliphatic,1-Hexanol,1-Tetradecanol,C6H14O,C14H30O,-0.0325,-3.9586
+2229,2237,4,CH2,1.9714,Alkyl_Aliphatic,1-Octanol,1-Dodecanol,C8H18O,C12H26O,-1.1002,-3.0716
+2229,2240,6,CH2,2.8584,Alkyl_Aliphatic,1-Octanol,1-Tetradecanol,C8H18O,C14H30O,-1.1002,-3.9586
+2237,2240,2,CH2,0.887,Alkyl_Aliphatic,1-Dodecanol,1-Tetradecanol,C12H26O,C14H30O,-3.0716,-3.9586
+613,633,3,CH2,1.5337,Alkyl_Aliphatic,Heptanal,Decanal,C7H14O,C10H20O,0.5465,-0.9872
+613,644,5,CH2,2.3617999999999997,Alkyl_Aliphatic,Heptanal,Dodecanal,C7H14O,C12H24O,0.5465,-1.8153
+613,752,2,CH2,0.9783,Alkyl_Aliphatic,Heptanal,Nonanal,C7H14O,C9H18O,0.5465,-0.4318
+633,644,2,CH2,0.8281,Alkyl_Aliphatic,Decanal,Dodecanal,C10H20O,C12H24O,-0.9872,-1.8153
+633,750,2,CH2,1.0591,Alkyl_Aliphatic,Decanal,Octanal,C10H20O,C8H16O,-0.9872,0.0719
+644,750,4,CH2,1.8872,Alkyl_Aliphatic,Dodecanal,Octanal,C12H24O,C8H16O,-1.8153,0.0719
+644,752,3,CH2,1.3835,Alkyl_Aliphatic,Dodecanal,Nonanal,C12H24O,C9H18O,-1.8153,-0.4318
+618,643,4,CH2,2.1784,Halogenated_Aliph,1-Chlorooctane,1-Chlorododecane,C8H17Cl,C12H25Cl,-0.0223,-2.2007
+618,1013,2,CH2,0.9939,Halogenated_Aliph,1-Chlorooctane,1-Chlorohexane,C8H17Cl,C6H13Cl,-0.0223,0.9716
+618,1343,2,CH2,1.9847000000000001,Halogenated_Aliph,1-Chlorooctane,1-Chlorodecane,C8H17Cl,C10H21Cl,-0.0223,-2.007
+618,1555,10,CH2,4.745699999999999,Halogenated_Aliph,1-Chlorooctane,Octadecyl chloride,C8H17Cl,C18H37Cl,-0.0223,-4.768
+618,1874,9,CH2,4.3149,Halogenated_Aliph,1-Chlorooctane,"Heptadecane, 1-chloro-",C8H17Cl,C17H35Cl,-0.0223,-4.3372
+618,2523,6,CH2,3.1168,Halogenated_Aliph,1-Chlorooctane,1-Chlorotetradecane,C8H17Cl,C14H29Cl,-0.0223,-3.1391
+618,2560,8,CH2,4.1853,Halogenated_Aliph,1-Chlorooctane,1-Chlorohexadecane,C8H17Cl,C16H33Cl,-0.0223,-4.2076
+618,2630,12,CH2,5.597499999999999,Halogenated_Aliph,1-Chlorooctane,Chloroicosane,C8H17Cl,C20H41Cl,-0.0223,-5.6198
+643,1013,6,CH2,3.1723,Halogenated_Aliph,1-Chlorododecane,1-Chlorohexane,C12H25Cl,C6H13Cl,-2.2007,0.9716
+643,1221,5,CH2,2.6515999999999997,Halogenated_Aliph,1-Chlorododecane,"Heptane, 1-chloro-",C12H25Cl,C7H15Cl,-2.2007,0.4509
+643,1343,2,CH2,0.19369999999999976,Halogenated_Aliph,1-Chlorododecane,1-Chlorodecane,C12H25Cl,C10H21Cl,-2.2007,-2.007
+643,1504,3,CH2,1.6271999999999998,Halogenated_Aliph,1-Chlorododecane,"Nonane,1-chloro-",C12H25Cl,C9H19Cl,-2.2007,-0.5735
+643,1555,6,CH2,2.5673,Halogenated_Aliph,1-Chlorododecane,Octadecyl chloride,C12H25Cl,C18H37Cl,-2.2007,-4.768
+643,1874,5,CH2,2.1365000000000003,Halogenated_Aliph,1-Chlorododecane,"Heptadecane, 1-chloro-",C12H25Cl,C17H35Cl,-2.2007,-4.3372
+643,2523,2,CH2,0.9384000000000001,Halogenated_Aliph,1-Chlorododecane,1-Chlorotetradecane,C12H25Cl,C14H29Cl,-2.2007,-3.1391
+643,2560,4,CH2,2.0069000000000004,Halogenated_Aliph,1-Chlorododecane,1-Chlorohexadecane,C12H25Cl,C16H33Cl,-2.2007,-4.2076
+643,2630,8,CH2,3.4191,Halogenated_Aliph,1-Chlorododecane,Chloroicosane,C12H25Cl,C20H41Cl,-2.2007,-5.6198
+1013,1343,4,CH2,2.9786,Halogenated_Aliph,1-Chlorohexane,1-Chlorodecane,C6H13Cl,C10H21Cl,0.9716,-2.007
+1013,1504,3,CH2,1.5451000000000001,Halogenated_Aliph,1-Chlorohexane,"Nonane,1-chloro-",C6H13Cl,C9H19Cl,0.9716,-0.5735
+1013,1555,12,CH2,5.739599999999999,Halogenated_Aliph,1-Chlorohexane,Octadecyl chloride,C6H13Cl,C18H37Cl,0.9716,-4.768
+1013,1874,11,CH2,5.3088,Halogenated_Aliph,1-Chlorohexane,"Heptadecane, 1-chloro-",C6H13Cl,C17H35Cl,0.9716,-4.3372
+1013,2523,8,CH2,4.1107,Halogenated_Aliph,1-Chlorohexane,1-Chlorotetradecane,C6H13Cl,C14H29Cl,0.9716,-3.1391
+1013,2560,10,CH2,5.1792,Halogenated_Aliph,1-Chlorohexane,1-Chlorohexadecane,C6H13Cl,C16H33Cl,0.9716,-4.2076
+1013,2630,14,CH2,6.5914,Halogenated_Aliph,1-Chlorohexane,Chloroicosane,C6H13Cl,C20H41Cl,0.9716,-5.6198
+1221,1343,3,CH2,2.4579,Halogenated_Aliph,"Heptane, 1-chloro-",1-Chlorodecane,C7H15Cl,C10H21Cl,0.4509,-2.007
+1221,1504,2,CH2,1.0244,Halogenated_Aliph,"Heptane, 1-chloro-","Nonane,1-chloro-",C7H15Cl,C9H19Cl,0.4509,-0.5735
+1221,1555,11,CH2,5.2189,Halogenated_Aliph,"Heptane, 1-chloro-",Octadecyl chloride,C7H15Cl,C18H37Cl,0.4509,-4.768
+1221,1874,10,CH2,4.7881,Halogenated_Aliph,"Heptane, 1-chloro-","Heptadecane, 1-chloro-",C7H15Cl,C17H35Cl,0.4509,-4.3372
+1221,2523,7,CH2,3.59,Halogenated_Aliph,"Heptane, 1-chloro-",1-Chlorotetradecane,C7H15Cl,C14H29Cl,0.4509,-3.1391
+1221,2560,9,CH2,4.6585,Halogenated_Aliph,"Heptane, 1-chloro-",1-Chlorohexadecane,C7H15Cl,C16H33Cl,0.4509,-4.2076
+1221,2630,13,CH2,6.0706999999999995,Halogenated_Aliph,"Heptane, 1-chloro-",Chloroicosane,C7H15Cl,C20H41Cl,0.4509,-5.6198
+1343,1555,8,CH2,2.7609999999999997,Halogenated_Aliph,1-Chlorodecane,Octadecyl chloride,C10H21Cl,C18H37Cl,-2.007,-4.768
+1343,1874,7,CH2,2.3302,Halogenated_Aliph,1-Chlorodecane,"Heptadecane, 1-chloro-",C10H21Cl,C17H35Cl,-2.007,-4.3372
+1343,2523,4,CH2,1.1320999999999999,Halogenated_Aliph,1-Chlorodecane,1-Chlorotetradecane,C10H21Cl,C14H29Cl,-2.007,-3.1391
+1343,2560,6,CH2,2.2006,Halogenated_Aliph,1-Chlorodecane,1-Chlorohexadecane,C10H21Cl,C16H33Cl,-2.007,-4.2076
+1343,2630,10,CH2,3.6127999999999996,Halogenated_Aliph,1-Chlorodecane,Chloroicosane,C10H21Cl,C20H41Cl,-2.007,-5.6198
+1504,1555,9,CH2,4.1945,Halogenated_Aliph,"Nonane,1-chloro-",Octadecyl chloride,C9H19Cl,C18H37Cl,-0.5735,-4.768
+1504,1874,8,CH2,3.7637,Halogenated_Aliph,"Nonane,1-chloro-","Heptadecane, 1-chloro-",C9H19Cl,C17H35Cl,-0.5735,-4.3372
+1504,2523,5,CH2,2.5656,Halogenated_Aliph,"Nonane,1-chloro-",1-Chlorotetradecane,C9H19Cl,C14H29Cl,-0.5735,-3.1391
+1504,2560,7,CH2,3.6341,Halogenated_Aliph,"Nonane,1-chloro-",1-Chlorohexadecane,C9H19Cl,C16H33Cl,-0.5735,-4.2076
+1504,2630,11,CH2,5.0463,Halogenated_Aliph,"Nonane,1-chloro-",Chloroicosane,C9H19Cl,C20H41Cl,-0.5735,-5.6198
+1555,2523,4,CH2,1.6288999999999998,Halogenated_Aliph,Octadecyl chloride,1-Chlorotetradecane,C18H37Cl,C14H29Cl,-4.768,-3.1391
+1555,2560,2,CH2,0.5603999999999996,Halogenated_Aliph,Octadecyl chloride,1-Chlorohexadecane,C18H37Cl,C16H33Cl,-4.768,-4.2076
+1555,2630,2,CH2,0.8517999999999999,Halogenated_Aliph,Octadecyl chloride,Chloroicosane,C18H37Cl,C20H41Cl,-4.768,-5.6198
+1874,2523,3,CH2,1.1981000000000002,Halogenated_Aliph,"Heptadecane, 1-chloro-",1-Chlorotetradecane,C17H35Cl,C14H29Cl,-4.3372,-3.1391
+1874,2630,3,CH2,1.2825999999999995,Halogenated_Aliph,"Heptadecane, 1-chloro-",Chloroicosane,C17H35Cl,C20H41Cl,-4.3372,-5.6198
+2523,2560,2,CH2,1.0685000000000002,Halogenated_Aliph,1-Chlorotetradecane,1-Chlorohexadecane,C14H29Cl,C16H33Cl,-3.1391,-4.2076
+2523,2630,6,CH2,2.4806999999999997,Halogenated_Aliph,1-Chlorotetradecane,Chloroicosane,C14H29Cl,C20H41Cl,-3.1391,-5.6198
+2560,2630,4,CH2,1.4121999999999995,Halogenated_Aliph,1-Chlorohexadecane,Chloroicosane,C16H33Cl,C20H41Cl,-4.2076,-5.6198
+666,2319,2,CF2,1.1361999999999997,PFAS,"Cyclobutane, octafluoro-","Cyclohexane, dodecafluoro-",C4F8,C6F12,3.3701,2.2339
+749,1496,4,CH2,2.2187,Alkyl_Aliphatic,Octanenitrile,Dodecanenitrile,C8H15N,C12H23N,-0.4089,-2.6276
+872,895,6,CH2,2.444,Alkyl_Aliphatic,"Dodecane, 1-fluoro-","Hexane, 1-fluoro-",C12H25F,C6H13F,-0.6819,1.7621
+872,919,4,CH2,1.4544,Alkyl_Aliphatic,"Dodecane, 1-fluoro-","Octane, 1-fluoro-",C12H25F,C8H17F,-0.6819,0.7725
+872,1260,5,CH2,1.9466999999999999,Alkyl_Aliphatic,"Dodecane, 1-fluoro-","Heptane, 1-fluoro-",C12H25F,C7H15F,-0.6819,1.2648
+872,2314,2,CH2,0.4784999999999999,Alkyl_Aliphatic,"Dodecane, 1-fluoro-","Decane, 1-fluoro-",C12H25F,C10H21F,-0.6819,-0.2034
+895,919,2,CH2,0.9896,Alkyl_Aliphatic,"Hexane, 1-fluoro-","Octane, 1-fluoro-",C6H13F,C8H17F,1.7621,0.7725
+895,948,5,CH2,2.444,Alkyl_Aliphatic,"Hexane, 1-fluoro-","Undecane, 1-fluoro-",C6H13F,C11H23F,1.7621,-0.6819
+895,2314,4,CH2,1.9655,Alkyl_Aliphatic,"Hexane, 1-fluoro-","Decane, 1-fluoro-",C6H13F,C10H21F,1.7621,-0.2034
+919,948,3,CH2,1.4544,Alkyl_Aliphatic,"Octane, 1-fluoro-","Undecane, 1-fluoro-",C8H17F,C11H23F,0.7725,-0.6819
+919,2314,2,CH2,0.9759,Alkyl_Aliphatic,"Octane, 1-fluoro-","Decane, 1-fluoro-",C8H17F,C10H21F,0.7725,-0.2034
+948,1260,4,CH2,1.9466999999999999,Alkyl_Aliphatic,"Undecane, 1-fluoro-","Heptane, 1-fluoro-",C11H23F,C7H15F,-0.6819,1.2648
+1260,2314,3,CH2,1.4682,Alkyl_Aliphatic,"Heptane, 1-fluoro-","Decane, 1-fluoro-",C7H15F,C10H21F,1.2648,-0.2034
+1219,1409,2,CH2,0.30589999999999984,Alkyl_Aliphatic,(S)-(+)-2-Nonanol,2-Undecanol,C9H20O,C11H24O,-1.1704,-1.4763
+1409,2271,3,CH2,0.8601,Alkyl_Aliphatic,2-Undecanol,2-Octanol,C11H24O,C8H18O,-1.4763,-0.6162
+1225,1232,10,CH2,5.1154,Halogenated_Aliph,"Octane, 1-iodo-","Octadecane, 1-iodo-",C8H17I,C18H37I,-0.6024,-5.7178
+1225,1250,2,CH2,0.7491000000000001,Halogenated_Aliph,"Octane, 1-iodo-","Hexane,1-iodo-",C8H17I,C6H13I,-0.6024,0.1467
+1225,1461,2,CH2,1.2515,Halogenated_Aliph,"Octane, 1-iodo-","Decane, 1-iodo-",C8H17I,C10H21I,-0.6024,-1.8539
+1225,1590,3,CH2,1.7514,Halogenated_Aliph,"Octane, 1-iodo-","Undecane, 1-iodo-",C8H17I,C11H23I,-0.6024,-2.3538
+1225,1591,4,CH2,1.2505,Halogenated_Aliph,"Octane, 1-iodo-","Dodecane,1-iodo-",C8H17I,C12H25I,-0.6024,-1.8529
+1225,1695,6,CH2,3.2468000000000004,Halogenated_Aliph,"Octane, 1-iodo-","Tetradecane, 1-iodo-",C8H17I,C14H29I,-0.6024,-3.8492
+1225,2363,8,CH2,4.1804,Halogenated_Aliph,"Octane, 1-iodo-",1-iodohexadecane,C8H17I,C16H33I,-0.6024,-4.7828
+1232,1250,12,CH2,5.8645000000000005,Halogenated_Aliph,"Octadecane, 1-iodo-","Hexane,1-iodo-",C18H37I,C6H13I,-5.7178,0.1467
+1232,1461,8,CH2,3.8639,Halogenated_Aliph,"Octadecane, 1-iodo-","Decane, 1-iodo-",C18H37I,C10H21I,-5.7178,-1.8539
+1232,1589,9,CH2,4.1539,Halogenated_Aliph,"Octadecane, 1-iodo-","Nonane,1-iodo-",C18H37I,C9H19I,-5.7178,-1.5639
+1232,1590,7,CH2,3.3640000000000003,Halogenated_Aliph,"Octadecane, 1-iodo-","Undecane, 1-iodo-",C18H37I,C11H23I,-5.7178,-2.3538
+1232,1591,6,CH2,3.8649000000000004,Halogenated_Aliph,"Octadecane, 1-iodo-","Dodecane,1-iodo-",C18H37I,C12H25I,-5.7178,-1.8529
+1232,1695,4,CH2,1.8686000000000003,Halogenated_Aliph,"Octadecane, 1-iodo-","Tetradecane, 1-iodo-",C18H37I,C14H29I,-5.7178,-3.8492
+1232,2363,2,CH2,0.9350000000000005,Halogenated_Aliph,"Octadecane, 1-iodo-",1-iodohexadecane,C18H37I,C16H33I,-5.7178,-4.7828
+1232,2556,11,CH2,5.367100000000001,Halogenated_Aliph,"Octadecane, 1-iodo-","Heptane, 1-iodo-",C18H37I,C7H15I,-5.7178,-0.3507
+1250,1461,4,CH2,2.0006,Halogenated_Aliph,"Hexane,1-iodo-","Decane, 1-iodo-",C6H13I,C10H21I,0.1467,-1.8539
+1250,1589,3,CH2,1.7106000000000001,Halogenated_Aliph,"Hexane,1-iodo-","Nonane,1-iodo-",C6H13I,C9H19I,0.1467,-1.5639
+1250,1590,5,CH2,2.5005,Halogenated_Aliph,"Hexane,1-iodo-","Undecane, 1-iodo-",C6H13I,C11H23I,0.1467,-2.3538
+1250,1591,6,CH2,1.9996,Halogenated_Aliph,"Hexane,1-iodo-","Dodecane,1-iodo-",C6H13I,C12H25I,0.1467,-1.8529
+1250,1695,8,CH2,3.9959000000000002,Halogenated_Aliph,"Hexane,1-iodo-","Tetradecane, 1-iodo-",C6H13I,C14H29I,0.1467,-3.8492
+1250,2363,10,CH2,4.9295,Halogenated_Aliph,"Hexane,1-iodo-",1-iodohexadecane,C6H13I,C16H33I,0.1467,-4.7828
+1461,1591,2,CH2,0.001000000000000112,Halogenated_Aliph,"Decane, 1-iodo-","Dodecane,1-iodo-",C10H21I,C12H25I,-1.8539,-1.8529
+1461,1695,4,CH2,1.9953,Halogenated_Aliph,"Decane, 1-iodo-","Tetradecane, 1-iodo-",C10H21I,C14H29I,-1.8539,-3.8492
+1461,2363,6,CH2,2.9288999999999996,Halogenated_Aliph,"Decane, 1-iodo-",1-iodohexadecane,C10H21I,C16H33I,-1.8539,-4.7828
+1461,2556,3,CH2,1.5032,Halogenated_Aliph,"Decane, 1-iodo-","Heptane, 1-iodo-",C10H21I,C7H15I,-1.8539,-0.3507
+1589,1590,2,CH2,0.7899,Halogenated_Aliph,"Nonane,1-iodo-","Undecane, 1-iodo-",C9H19I,C11H23I,-1.5639,-2.3538
+1589,1591,3,CH2,0.2889999999999999,Halogenated_Aliph,"Nonane,1-iodo-","Dodecane,1-iodo-",C9H19I,C12H25I,-1.5639,-1.8529
+1589,1695,5,CH2,2.2853000000000003,Halogenated_Aliph,"Nonane,1-iodo-","Tetradecane, 1-iodo-",C9H19I,C14H29I,-1.5639,-3.8492
+1589,2363,7,CH2,3.2188999999999997,Halogenated_Aliph,"Nonane,1-iodo-",1-iodohexadecane,C9H19I,C16H33I,-1.5639,-4.7828
+1589,2556,2,CH2,1.2132,Halogenated_Aliph,"Nonane,1-iodo-","Heptane, 1-iodo-",C9H19I,C7H15I,-1.5639,-0.3507
+1590,1695,3,CH2,1.4954,Halogenated_Aliph,"Undecane, 1-iodo-","Tetradecane, 1-iodo-",C11H23I,C14H29I,-2.3538,-3.8492
+1590,2363,5,CH2,2.429,Halogenated_Aliph,"Undecane, 1-iodo-",1-iodohexadecane,C11H23I,C16H33I,-2.3538,-4.7828
+1590,2556,4,CH2,2.0031,Halogenated_Aliph,"Undecane, 1-iodo-","Heptane, 1-iodo-",C11H23I,C7H15I,-2.3538,-0.3507
+1591,1695,2,CH2,1.9963000000000002,Halogenated_Aliph,"Dodecane,1-iodo-","Tetradecane, 1-iodo-",C12H25I,C14H29I,-1.8529,-3.8492
+1591,2363,4,CH2,2.9299,Halogenated_Aliph,"Dodecane,1-iodo-",1-iodohexadecane,C12H25I,C16H33I,-1.8529,-4.7828
+1591,2556,5,CH2,1.5022,Halogenated_Aliph,"Dodecane,1-iodo-","Heptane, 1-iodo-",C12H25I,C7H15I,-1.8529,-0.3507
+1695,2363,2,CH2,0.9335999999999998,Halogenated_Aliph,"Tetradecane, 1-iodo-",1-iodohexadecane,C14H29I,C16H33I,-3.8492,-4.7828
+1695,2556,7,CH2,3.4985,Halogenated_Aliph,"Tetradecane, 1-iodo-","Heptane, 1-iodo-",C14H29I,C7H15I,-3.8492,-0.3507
+2363,2556,9,CH2,4.4321,Halogenated_Aliph,1-iodohexadecane,"Heptane, 1-iodo-",C16H33I,C7H15I,-4.7828,-0.3507
+1301,2329,2,CH2,1.2181000000000002,Alkyl_Aliphatic,8-Pentadecanone,7-Tridecanone,C15H30O,C13H26O,-3.3933,-2.1752
+1550,1635,2,CH2,1.0138,Alkyl_Aliphatic,2-METHYLOCTANE,2-Methyldecane,C9H20,C11H24,0.7934,-0.2204
+1427,1428,2,CH2,0.9485999999999999,Alkyl_Aliphatic,"Cyclohexane, octyl-","Cyclohexane, decyl-",C14H28,C16H32,-2.0386,-2.9872
+1427,1618,5,CH2,2.9998,Alkyl_Aliphatic,"Cyclohexane, octyl-","Cyclohexane, tridecyl-",C14H28,C19H38,-2.0386,-5.0384
+1427,2557,2,CH2,1.0955000000000001,Alkyl_Aliphatic,"Cyclohexane, octyl-","Cyclohexane, hexyl-",C14H28,C12H24,-2.0386,-0.9431
+1427,2566,7,CH2,4.4224,Alkyl_Aliphatic,"Cyclohexane, octyl-","Cyclohexane, pentadecyl-",C14H28,C21H42,-2.0386,-6.461
+1428,1614,3,CH2,1.5893000000000002,Alkyl_Aliphatic,"Cyclohexane, decyl-",Heptylcyclohexane,C16H32,C13H26,-2.9872,-1.3979
+1428,1618,3,CH2,2.0512,Alkyl_Aliphatic,"Cyclohexane, decyl-","Cyclohexane, tridecyl-",C16H32,C19H38,-2.9872,-5.0384
+1428,2557,4,CH2,2.0441000000000003,Alkyl_Aliphatic,"Cyclohexane, decyl-","Cyclohexane, hexyl-",C16H32,C12H24,-2.9872,-0.9431
+1428,2566,5,CH2,3.4738,Alkyl_Aliphatic,"Cyclohexane, decyl-","Cyclohexane, pentadecyl-",C16H32,C21H42,-2.9872,-6.461
+1537,1614,2,CH2,1.2076000000000002,Alkyl_Aliphatic,"Cyclohexane, nonyl-",Heptylcyclohexane,C15H30,C13H26,-2.6055,-1.3979
+1537,1618,4,CH2,2.4329,Alkyl_Aliphatic,"Cyclohexane, nonyl-","Cyclohexane, tridecyl-",C15H30,C19H38,-2.6055,-5.0384
+1537,2557,3,CH2,1.6624,Alkyl_Aliphatic,"Cyclohexane, nonyl-","Cyclohexane, hexyl-",C15H30,C12H24,-2.6055,-0.9431
+1537,2566,6,CH2,3.8555,Alkyl_Aliphatic,"Cyclohexane, nonyl-","Cyclohexane, pentadecyl-",C15H30,C21H42,-2.6055,-6.461
+1614,1618,6,CH2,3.6405000000000003,Alkyl_Aliphatic,Heptylcyclohexane,"Cyclohexane, tridecyl-",C13H26,C19H38,-1.3979,-5.0384
+1614,2566,8,CH2,5.0631,Alkyl_Aliphatic,Heptylcyclohexane,"Cyclohexane, pentadecyl-",C13H26,C21H42,-1.3979,-6.461
+1618,2557,7,CH2,4.0953,Alkyl_Aliphatic,"Cyclohexane, tridecyl-","Cyclohexane, hexyl-",C19H38,C12H24,-5.0384,-0.9431
+1618,2566,2,CH2,1.4226,Alkyl_Aliphatic,"Cyclohexane, tridecyl-","Cyclohexane, pentadecyl-",C19H38,C21H42,-5.0384,-6.461
+2557,2566,9,CH2,5.5179,Alkyl_Aliphatic,"Cyclohexane, hexyl-","Cyclohexane, pentadecyl-",C12H24,C21H42,-0.9431,-6.461
+1457,2211,3,CH2,0.7854999999999999,Alkyl_Aliphatic,Diethyl pimelate,Diethyl decanedioate,C11H20O4,C14H26O4,-2.5086,-3.2941
+1735,2606,4,CH2,1.0181000000000004,Alkyl_Aliphatic,bis(8-Methylnonyl) phthalate,Diisooctyl phthalate,C28H46O4,C24H38O4,-6.2777,-5.2596
+2238,2527,6,CH2,2.943,Alkyl_Aliphatic,"Hexane, 1,1'-oxybis-",Dinonyl ether,C12H26O,C18H38O,-1.3363,-4.2793

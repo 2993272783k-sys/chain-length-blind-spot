@@ -1,0 +1,1603 @@
+smiles,name,cas,y,formula,n_heavy,mw,xlogp,chem_class
+C=O,Formaldehyde,50-00-0,1.0,CH2O,2,30.026,-0.185,Other
+O=P1(N(CCCl)CCCl)NCCCO1,Cyclophosphamide,50-18-0,0.0,C7H15Cl2N2O2P,14,261.089,1.884,Halogenated_Aliph
+CC(O)C(=O)O,Lactic acid,50-21-5,1.0,C3H6O3,6,90.078,-0.548,Other
+O=C(O)c1c(Cl)cccc1Cl,"2,6-Dichlorobenzoic acid",50-30-6,0.0,C7H4Cl2O2,11,191.013,2.692,Other
+O=C(O)c1c(Cl)ccc(Cl)c1Cl,"2,3,6-Trichlorobenzoic acid",50-31-7,0.0,C7H3Cl3O2,12,225.458,3.345,Other
+O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O,Niclosamide,50-65-7,0.0,C13H8Cl2N2O4,21,327.123,3.86,Other
+O=C(O)c1cc(Cl)ccc1Cl,"2,5-Dichlorobenzoic acid",50-79-3,0.0,C7H4Cl2O2,11,191.013,2.692,Other
+O=C(O)c1ccc(Cl)cc1Cl,"2,4-Dichlorobenzoic acid",50-84-0,0.0,C7H4Cl2O2,11,191.013,2.692,Other
+OCC1OC(O)C(O)C(O)C1O,D-Glucose,50-99-7,1.0,C6H12O6,12,180.156,-3.221,Surfactant_Ethox_Sulf
+O=C(O)c1ccc(Cl)c(Cl)c1,"3,4-Dichlorobenzoic acid",51-44-5,0.0,C7H4Cl2O2,11,191.013,2.692,Other
+COP(=O)(OC)C(O)C(Cl)(Cl)Cl,Trichlorfon,52-68-6,0.0,C4H8Cl3O4P,12,257.437,2.161,Halogenated_Aliph
+COP(=S)(OC)Oc1ccc(S(=O)(=O)N(C)C)cc1,Famphur,52-85-7,1.0,C10H16NO5PS2,19,325.348,1.833,Other
+CCN(CC)N=O,N-Nitrosodiethylamine,55-18-5,0.0,C4H10N2O,7,102.137,1.01,Other
+ClC(Cl)(Cl)Cl,Carbon tetrachloride,56-23-5,0.0,CCl4,5,153.823,2.553,Halogenated_Aliph
+Cc1ccc2cc3c(ccc4ccccc43)c3c2c1CC3,3-Methylcholanthrene,56-49-5,0.0,C21H16,21,268.359,5.553,Other
+OCC(O)CO,Glycerol,56-81-5,1.0,C3H8O3,6,92.094,-1.668,Other
+NC(CC(=O)O)C(=O)O,L-Aspartic acid,56-84-8,1.0,C4H7NO4,9,133.103,-1.127,Other
+NC(CCC(=O)O)C(=O)O,L-Glutamic acid,56-86-0,1.0,C5H9NO4,10,147.13,-0.737,Other
+CCCCCCCCCCCCCCCCCC(=O)O,Octadecanoic acid,57-11-4,1.0,C18H36O2,20,284.484,6.333,Alkyl_Aliphatic
+NC(N)=O,Urea,57-13-6,1.0,CH4N2O,4,60.056,-0.976,Other
+CN(C)N,"1,1-Dimethylhydrazine",57-14-7,0.0,C2H8N2,4,60.1,-0.578,Other
+CC(O)CO,"1,2-Propylene glycol",57-55-6,1.0,C3H8O2,5,76.095,-0.641,Other
+O=C1CCO1,beta-Propiolactone,57-57-8,1.0,C3H4O2,5,72.063,-0.067,Other
+ClC1=C(Cl)C2(Cl)C3C(Cl)C(Cl)CC3C1(Cl)C2(Cl)Cl,Chlordane,57-74-9,0.0,C10H6Cl8,18,409.782,5.683,Halogenated_Aliph
+Cc1cc(O)ccc1Cl,4-Chloro-3-methylphenol,59-50-7,1.0,C7H7ClO,9,142.585,2.354,Other
+O=C(O)c1cccnc1,Nicotinic acid,59-67-6,1.0,C6H5NO2,9,123.111,0.78,Other
+O=C(O)CN(CCN(CC(=O)O)CC(=O)O)CC(=O)O,Ethylenediaminetetraacetic acid,60-00-4,0.0,C10H16N2O8,20,292.244,-2.071,Other
+OCCc1ccccc1,2-Phenylethanol,60-12-8,1.0,C8H10O,9,122.167,1.221,Other
+CCOCC,Diethyl ether,60-29-7,0.0,C4H10O,5,74.123,1.043,Other
+CCCCCC=CCC=CCCCCCCCC(=O)O,Linoleic acid,60-33-3,1.0,C18H32O2,20,280.452,5.885,Alkyl_Aliphatic
+CC(N)=O,Acetamide,60-35-5,1.0,C2H5NO,4,59.068,-0.508,Other
+CNC(=O)CSP(=S)(OC)OC,Dimethoate,60-51-5,0.0,C5H12NO3PS2,12,229.263,0.983,Other
+ClC1=C(Cl)C2(Cl)C3C4CC(C5OC45)C3C1(Cl)C2(Cl)Cl,Dieldrin,60-57-1|72-20-8,0.0,C12H8Cl6O,19,380.913,4.481,Halogenated_Aliph
+O=C(O)c1ccc([N+](=O)[O-])cc1,4-Nitrobenzoic acid,62-23-7,1.0,C7H5NO4,12,167.12,1.293,Other
+CCOc1ccc(NC(C)=O)cc1,Phenacetin,62-44-2,0.0,C10H13NO2,13,179.219,2.044,Other
+Nc1ccccc1,Aniline,62-53-3,1.0,C6H7N,7,93.129,1.269,Other
+CN(C)N=O,N-Nitrosodimethylamine,62-75-9,0.0,C2H6N2O,5,74.083,0.229,Other
+CNC(=O)Oc1cccc2ccccc12,Carbaryl,63-25-2,1.0,C12H11NO2,15,201.225,2.558,Other
+NC(Cc1ccccc1)C(=O)O,L-Phenylalanine,63-91-2,1.0,C9H11NO2,12,165.192,0.641,Other
+CCO,Ethanol,64-17-5,1.0,C2H6O,3,46.069,-0.001,Other
+O=CO,Formic acid,64-18-6,1.0,CH2O2,3,46.025,-0.299,Other
+CC(=O)O,Acetic acid,64-19-7,1.0,C2H4O2,4,60.052,0.091,Other
+O=C(O)c1ccccc1,Benzoic acid,65-85-0,1.0,C7H6O2,9,122.123,1.385,Other
+CCCCCC=O,Hexanal,66-25-1,1.0,C6H12O,7,100.161,1.766,Alkyl_Aliphatic
+Cc1ncc(CO)c(C=O)c1O,Pyridoxal,66-72-8,1.0,C8H9NO3,12,167.164,0.4,Other
+O=C1CC(=O)NC(=O)N1,Barbituric acid,67-52-7,1.0,C4H4N2O3,9,128.087,-1.258,Other
+CO,Methanol,67-56-1,1.0,CH4O,2,32.042,-0.392,Other
+CC(C)O,Isopropanol,67-63-0,1.0,C3H8O,4,60.096,0.387,Other
+ClC(Cl)Cl,Chloroform,67-66-3,0.0,CHCl3,4,119.378,1.986,Halogenated_Aliph
+CS(C)=O,Dimethyl sulfoxide,67-68-5,0.0,C2H6OS,4,78.136,-0.005,Other
+ClC(Cl)(Cl)C(Cl)(Cl)Cl,Hexachloroethane,67-72-1,0.0,C2Cl6,8,236.74,3.727,Halogenated_Aliph
+CN(C)C=O,"N,N-Dimethylformamide",68-12-2,1.0,C3H7NO,5,73.095,-0.296,Other
+O=C(O)c1ccccc1O,Salicylic acid,69-72-7,1.0,C7H6O3,10,138.122,1.09,Other
+Oc1c(Cl)cc(Cl)c(Cl)c1Cc1c(O)c(Cl)cc(Cl)c1Cl,Hexachlorophene,70-30-4,0.0,C13H6Cl6O2,21,406.907,6.609,Other
+CCCCO,1-Butanol,71-36-3,1.0,C4H10O,5,74.123,0.779,Other
+CCCCCO,1-Pentanol,71-41-0,1.0,C5H12O,6,88.15,1.169,Alkyl_Aliphatic
+c1ccccc1,Benzene,71-43-2,1.0,C6H6,6,78.114,1.687,Other
+O=C(O)c1ccc(Cl)cc1,4-Chlorobenzoic acid,74-11-3,0.0,C7H5ClO2,10,156.568,2.038,Other
+c1ccc(Nc2ccc(Nc3ccccc3)cc2)cc1,"N,N'-Diphenyl-p-phenylenediamine",74-31-7,0.0,C18H16N2,20,260.34,5.174,Other
+N=C(N)NCCCC(N)C(=O)O,L-Arginine,74-79-3,1.0,C6H14N4O2,12,174.204,-1.338,Other
+CCl,Chloromethane,74-87-3,0.0,CH3Cl,2,50.488,0.855,Halogenated_Aliph
+CN,Methylamine,74-89-5,1.0,CH5N,2,31.058,-0.425,Other
+CS,Methanethiol,74-93-1,1.0,CH4S,2,48.11,0.546,Other
+ClCBr,Bromochloromethane,74-97-5,0.0,CH2BrCl,3,129.384,1.578,Halogenated_Aliph
+CCC,Propane,74-98-6,1.0,C3H8,3,44.097,1.416,Other
+CCCl,Chloroethane,75-00-3,0.0,C2H5Cl,3,64.515,1.245,Halogenated_Aliph
+CC=O,Acetaldehyde,75-07-0,1.0,C2H4O,3,44.053,0.205,Other
+ClCCl,Dichloromethane,75-09-2,0.0,CH2Cl2,3,84.933,1.421,Halogenated_Aliph
+NC=O,Formamide,75-12-7,1.0,CH3NO,3,45.041,-0.899,Other
+CC(C)Br,2-Bromopropane,75-26-3,1.0,C3H7Br,4,122.993,1.79,Halogenated_Aliph
+ClC(Cl)Br,Bromodichloromethane,75-27-4,1.0,CHBrCl2,4,163.829,2.143,Halogenated_Aliph
+CC(Cl)Cl,"1,1-Dichloroethane",75-34-3,0.0,C2H4Cl2,4,98.96,1.81,Halogenated_Aliph
+FC(F)Cl,Chlorodifluoromethane,75-45-6,0.0,CHClF2,4,86.468,1.448,Halogenated_Aliph
+CN(C)C,Trimethylamine,75-50-3,1.0,C3H9N,4,59.112,0.178,Other
+CC1CO1,"1,2-Propylene oxide",75-56-9,1.0,C3H6O,4,58.08,0.405,Other
+FC(F)(Cl)Cl,Dichlorodifluoromethane,75-71-8,0.0,CCl2F2,5,120.913,2.014,Halogenated_Aliph
+CCC(C)(C)O,2-Methyl-2-butanol,75-85-4,0.0,C5H12O,6,88.15,1.167,Other
+CC(C)(O)C#N,2-Hydroxy-2-methylpropanenitrile,75-86-5,1.0,C4H7NO,6,85.106,0.281,Other
+CC(C)(C)C(=O)O,"2,2-Dimethylpropanoic acid",75-98-9,0.0,C5H10O2,7,102.133,1.117,Other
+O=C(O)C(Cl)(Cl)Cl,Trichloroacetic acid,76-03-9,0.0,C2HCl3O2,7,163.387,1.441,Halogenated_Aliph
+O=[N+]([O-])C(Cl)(Cl)Cl,Chloropicrin,76-06-2,0.0,CCl3NO2,7,164.375,1.591,Halogenated_Aliph
+FC(F)(Cl)C(F)(Cl)Cl,"1,1,2-Trichloro-1,2,2-trifluoroethane",76-13-1,0.0,C2Cl3F3,8,187.375,2.919,Halogenated_Aliph
+ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl,Heptachlor,76-44-8,0.0,C10H5Cl7,17,373.321,5.242,Halogenated_Aliph
+ClC(c1ccccc1)(c1ccccc1)c1ccccc1,Trityl chloride,76-83-5,0.0,C19H15Cl,20,278.782,5.217,Halogenated_Aliph
+O=C(O)C(O)(c1ccccc1)c1ccccc1,Benzilic acid,76-93-7,0.0,C14H12O3,17,228.247,2.007,Other
+O=C1OC(c2ccc(O)cc2)(c2ccc(O)cc2)c2ccccc21,Phenolphthalein,77-09-8,0.0,C20H14O4,24,318.328,3.56,Other
+ClC1=C(Cl)C(Cl)(Cl)C(Cl)=C1Cl,Hexachlorocyclopentadiene,77-47-4,0.0,C5Cl6,11,272.773,4.552,Halogenated_Aliph
+C1=CC2C3C=CC(C3)C2C1,Dicyclopentadiene,77-73-6,0.0,C10H12,10,132.206,2.385,Other
+CCCCOC(=O)CC(CC(=O)OCCCC)(OC(C)=O)C(=O)OCCCC,Acetyl tributyl citrate,77-90-7,1.0,C20H34O8,28,402.484,3.098,Other
+O=C(O)CC(O)(CC(=O)O)C(=O)O,Citric acid,77-92-9,1.0,C6H8O7,13,192.123,-1.249,Other
+Cc1ccccc1OP(=O)(Oc1ccccc1C)Oc1ccccc1C,Tri-o-cresyl phosphate,78-30-8,1.0,C21H21O4P,26,368.369,6.257,Other
+CCOP(=O)(OCC)OCC,Triethyl phosphate,78-40-0,0.0,C6H15O4P,11,182.156,2.204,Other
+CCCCC(CC)COP(=O)(OCC(CC)CCCC)OCC(CC)CCCC,Tris(2-ethylhexyl) phosphate,78-42-2,0.0,C24H51O4P,29,434.642,8.794,Other
+CCCCOCCOP(=O)(OCCOCCCC)OCCOCCCC,Tris(2-butoxyethyl) phosphate,78-51-3,0.0,C18H39O7P,26,398.477,4.594,Other
+COP(=S)(OC)SCc1nc(N)nc(N)n1,Menazon,78-57-9,0.0,C6H12N5O2PS2,16,281.303,0.786,Other
+CC1=CC(=O)CC(C)(C)C1,Isophorone,78-59-1,1.0,C9H14O,10,138.21,2.322,Other
+C=CC(=C)C,Isoprene,78-79-5,0.0,C5H8,5,68.119,1.748,Other
+CC(C)CN,Isobutylamine,78-81-9,1.0,C4H11N,5,73.139,0.601,Other
+CC(C)C#N,2-Methylpropanenitrile,78-82-0,1.0,C4H7N,5,69.107,1.166,Other
+CC(C)C=O,2-Methylpropanal,78-84-2,1.0,C4H8O,5,72.107,0.841,Other
+CC(Cl)CCl,"1,2-Dichloropropane",78-87-5,0.0,C3H6Cl2,5,112.987,1.853,Halogenated_Aliph
+CCC(C)O,2-Butanol,78-92-2,1.0,C4H10O,5,74.123,0.777,Other
+C=CC(C)=O,Methyl vinyl ketone,78-94-4,0.0,C4H6O,5,70.091,0.761,Other
+ClCC(Cl)Cl,"1,1,2-Trichloroethane",79-00-5,0.0,C2H3Cl3,5,133.405,2.029,Halogenated_Aliph
+ClC=C(Cl)Cl,Trichloroethylene,79-01-6,0.0,C2HCl3,5,131.389,2.502,Other
+CCC(=O)O,Propionic acid,79-09-4,1.0,C3H6O2,5,74.079,0.481,Other
+C=CC(=O)O,Acrylic acid,79-10-7,1.0,C3H4O2,5,72.063,0.257,Other
+O=C(O)CCl,Chloroacetic acid,79-11-8,1.0,C2H3ClO2,5,94.497,0.31,Halogenated_Aliph
+CNC(C)=O,N-Methylacetamide,79-16-3,1.0,C3H7NO,5,73.095,-0.248,Other
+NNC(N)=S,Thiosemicarbazide,79-19-6,0.0,CH5N3S,5,91.139,-1.307,Other
+BrC(Br)C(Br)Br,"1,1,2,2-Tetrabromoethane",79-27-6,0.0,C2H2Br4,6,345.654,3.218,Halogenated_Aliph
+ClC(Cl)C(Cl)Cl,"1,1,2,2-Tetrachloroethane",79-34-5,0.0,C2H2Cl4,6,167.85,2.594,Halogenated_Aliph
+C=C(C)C(=O)O,Methacrylic acid,79-41-4,1.0,C4H6O2,6,86.09,0.647,Other
+O=C(O)C(Cl)Cl,Dichloroacetic acid,79-43-6,1.0,C2H2Cl2O2,6,128.942,0.875,Halogenated_Aliph
+CC(C)(c1cc(Br)c(O)c(Br)c1)c1cc(Br)c(O)c(Br)c1,"3,3',5,5'-Tetrabromobisphenol A",79-94-7,0.0,C15H12Br4O2,21,543.875,6.474,Other
+CC(C)(c1ccc(O)cc1)c1ccc(O)cc1,Bisphenol A,80-05-7,0.0,C15H16O2,17,228.291,3.424,Other
+O=S(=O)(Oc1ccc(Cl)cc1)c1ccc(Cl)cc1,Chlorfenson,80-33-1,0.0,C12H8Cl2O3S,18,303.166,3.761,Surfactant_Ethox_Sulf
+NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1,"4,4'-Oxybis(benzenesulfonhydrazide)",80-51-3,0.0,C12H14N4O5S2,23,358.401,-0.217,Other
+CC(C=O)Cc1ccc(C(C)(C)C)cc1,3-(4-tert-Butylphenyl)-2-methylpropanal,80-54-6,0.0,C14H20O,15,204.313,3.362,Other
+C=C(C)C(=O)OC,Methyl methacrylate,80-62-6,1.0,C5H8O2,7,100.117,0.736,Other
+Cc1c([N+](=O)[O-])c(C)c([N+](=O)[O-])c(C(C)(C)C)c1[N+](=O)[O-],"2,4,6-Trinitro-1,3-dimethyl-5-tert-butylbenzene",81-15-2,0.0,C12H15N3O6,21,297.267,3.326,Other
+Nc1ccc2ccccc2c1S(=O)(=O)O,2-Amino-1-naphthalenesulfonic acid,81-16-3,0.0,C10H9NO3S,15,223.253,1.669,Surfactant_Ethox_Sulf
+O=c1c2ccccc2c(=O)c2c1ccc1[nH]c3c(ccc4c(=O)c5ccccc5c(=O)c43)[nH]c12,Vat Blue 4,81-77-6,0.0,C28H14N2O4,34,442.43,4.141,Other
+O=C1c2ccccc2C(=O)c2c(Cl)cccc21,1-Chloroanthraquinone,82-44-0,0.0,C14H7ClO2,17,242.661,3.115,Other
+Nc1cccc2c1C(=O)c1ccccc1C2=O,1-Aminoanthraquinone,82-45-1,0.0,C14H9NO2,17,223.231,2.044,Other
+O=C1c2ccccc2C(=O)c2c1cccc2S(=O)(=O)O,"1-Anthracenesulfonic acid, 9,10-dihydro-9,10-dioxo-",82-49-5,0.0,C14H8O5S,20,288.28,1.709,Surfactant_Ethox_Sulf
+Nc1cccc2cccc(S(=O)(=O)O)c12,"1-Naphthalenesulfonic acid, 8-amino-",82-75-7,0.0,C10H9NO3S,15,223.253,1.669,Surfactant_Ethox_Sulf
+c1cc2c3c(cccc3c1)CC2,Acenaphthene,83-32-9,0.0,C12H10,12,154.212,2.938,Other
+O=Cc1c(Cl)cccc1Cl,"2,6-Dichlorobenzaldehyde",83-38-5,0.0,C7H4Cl2O,10,175.014,2.806,Other
+CCc1ccc2c(c1)C(=O)c1ccccc1C2=O,"2-Ethylanthracene-9,10-dione",84-51-5,0.0,C16H12O2,18,236.27,3.024,Other
+O=C(OC1CCCCC1)c1ccccc1C(=O)OC1CCCCC1,Dicyclohexyl phthalate,84-61-7,1.0,C20H26O4,24,330.424,4.666,Alkyl_Aliphatic
+O=C1c2ccccc2C(=O)c2ccccc21,Anthraquinone,84-65-1,1.0,C14H8O2,16,208.216,2.462,Other
+CC(C)COC(=O)c1ccccc1C(=O)OCC(C)C,Diisobutyl phthalate,84-69-5,0.0,C16H22O4,20,278.348,3.312,Other
+CCCCOC(=O)c1ccccc1C(=O)OCCCC,Dibutyl phthalate,84-74-2,1.0,C16H22O4,20,278.348,3.6,Other
+c1ccc2c(c1)ccc1ccccc12,Phenanthrene,85-01-8,1.0,C14H10,14,178.234,3.993,Other
+O=C1NC(=O)C2CC=CCC12,"1,2,3,6-Tetrahydrophthalimide",85-40-5,0.0,C8H9NO2,11,151.165,0.225,Other
+O=C1OC(=O)C2CCCCC12,Hexahydrophthalic anhydride,85-42-7,0.0,C8H10O3,11,154.165,0.876,Alkyl_Aliphatic
+O=C1OC(=O)c2ccccc21,Phthalic anhydride,85-44-9,1.0,C8H4O3,11,148.117,0.997,Other
+CCCCOC(=O)c1ccccc1C(=O)OCc1ccccc1,Butyl benzyl phthalate,85-68-7,1.0,C19H20O4,23,312.365,4.001,Other
+CCCCOC(=O)COC(=O)c1ccccc1C(=O)OCCCC,Butylphthalyl butylglycolate,85-70-1,1.0,C18H24O6,24,336.384,3.144,Other
+N#CC(c1ccccc1)c1ccccc1,Diphenylacetonitrile,86-29-3,0.0,C14H11N,15,193.249,3.342,Other
+COP(=S)(OC)SCn1nnc2ccccc2c1=O,Azinphos-methyl,86-50-0,1.0,C10H12N3O3PS2,19,317.332,1.999,Other
+O=C(O)c1cccc2ccccc12,1-Naphthalenecarboxylic acid,NOCAS_861668,0.0,C11H8O2,13,172.183,2.538,Other
+c1ccc2c(c1)Cc1ccccc1-2,Fluorene,86-73-7,0.0,C13H10,13,166.223,3.258,Other
+O=C(Oc1cccc2cccnc12)c1ccccc1,Benzoxiquine,86-75-9,1.0,C16H11NO2,19,249.269,3.454,Other
+O=C(O)Cc1cccc2ccccc12,1-Naphthaleneacetic acid,86-87-3,0.0,C12H10O2,14,186.21,2.467,Other
+Nc1ccc2c(O)cc(S(=O)(=O)O)cc2c1,7-Amino-4-hydroxynaphthalene-2-sulfonic acid,87-02-5,0.0,C10H9NO4S,16,239.252,1.374,Surfactant_Ethox_Sulf
+Cc1cccc(N)c1C,"2,3-Dimethylaniline",87-59-2,0.0,C8H11N,9,121.183,1.886,Other
+Clc1cccc(Cl)c1Cl,"1,2,3-Trichlorobenzene",87-61-6,0.0,C6H3Cl3,9,181.449,3.647,Other
+Cc1cccc(C)c1N,"2,6-Dimethylaniline",87-62-7,0.0,C8H11N,9,121.183,1.886,Other
+Oc1cccc(O)c1O,Pyrogallol,87-66-1,1.0,C6H6O3,9,126.111,0.803,Other
+O=C(O)C(O)C(O)C(=O)O,L-Tartaric acid,87-69-4,1.0,C4H6O6,10,150.086,-2.123,Other
+Brc1c(Br)c(Br)c(Br)c(Br)c1Br,Hexabromobenzene,87-82-1,0.0,C6Br6,12,551.49,6.262,Other
+ClC1C(Br)C(Br)C(Br)C(Br)C1Br,Pentabromochlorocyclohexane,87-84-3,0.0,C6H6Br5Cl,12,513.087,4.425,Halogenated_Aliph
+Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,Pentachlorophenol,87-86-5,0.0,C6HCl5O,12,266.338,4.659,Other
+O=c1n(Cl)c(=O)n(Cl)c(=O)n1Cl,Symclosene,87-90-1,0.0,C3Cl3N3O3,12,232.41,-0.823,Other
+Cc1ccccc1S(N)(=O)=O,o-Toluenesulfonamide,88-19-7,0.0,C7H9NO2S,11,171.221,0.642,Other
+Nc1ccccc1S(=O)(=O)O,Orthanilic acid,88-21-1,0.0,C6H7NO3S,11,173.193,0.516,Surfactant_Ethox_Sulf
+Cc1ccc(N)c(S(=O)(=O)O)c1,2-Amino-5-methylbenzenesulfonic acid,88-44-8,0.0,C7H9NO3S,12,187.22,0.824,Surfactant_Ethox_Sulf
+Cc1ccc(S(=O)(=O)O)c(C)c1,"2,4-Dimethylbenzenesulfonic acid",88-61-9,1.0,C8H10O3S,12,186.232,1.55,Surfactant_Ethox_Sulf
+O=C(O)c1ccccc1I,"Benzoic acid, 2-iodo-",88-67-5,0.0,C7H5IO2,10,248.019,1.989,Other
+Cc1ccccc1[N+](=O)[O-],2-Nitrotoluene,88-72-2,0.0,C7H7NO2,10,137.138,1.903,Other
+Nc1ccccc1[N+](=O)[O-],2-Nitroaniline,88-74-4,0.0,C6H6N2O2,10,138.126,1.177,Other
+O=[N+]([O-])c1ccccc1O,2-Nitrophenol,88-75-5,0.0,C6H5NO3,10,139.11,1.3,Other
+CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,Dinoseb,88-85-7,0.0,C10H12N2O5,17,240.215,2.722,Other
+O=C(O)c1cccnc1C(=O)O,"2,3-Pyridinedicarboxylic acid",89-00-9,1.0,C7H5NO4,12,167.12,0.478,Other
+Nc1ccc(Cl)cc1[N+](=O)[O-],4-Chloro-2-nitroaniline,89-63-4,0.0,C6H5ClN2O2,11,172.571,1.83,Other
+OCc1ccccc1O,Salicyl alcohol,90-01-7,0.0,C7H8O2,9,124.139,0.885,Other
+COc1ccccc1O,2-Methoxyphenol,90-05-1,1.0,C7H8O2,9,124.139,1.401,Other
+Ic1cccc2ccccc12,"Naphthalene, 1-iodo-",90-14-2,1.0,C10H7I,11,254.07,3.444,Other
+Oc1cccc2ccccc12,1-Naphthol,90-15-3,1.0,C10H8O,11,144.173,2.545,Other
+Nc1ccccc1-c1ccccc1,2-Biphenylamine,90-41-5,0.0,C12H11N,13,169.227,2.936,Other
+Oc1ccccc1-c1ccccc1,2-Phenylphenol,90-43-7,1.0,C12H10O,13,170.211,3.059,Other
+Nc1ccc2cc(S(=O)(=O)O)cc(O)c2c1,6-Amino-4-hydroxynaphthalene-2-sulfonic acid,90-51-7,0.0,C10H9NO4S,16,239.252,1.374,Surfactant_Ethox_Sulf
+OC(c1ccccc1)c1ccccc1,Diphenylmethanol,91-01-0,1.0,C13H12O,14,184.238,2.768,Other
+O=C(c1ccccc1)c1ccccn1,"Methanone, phenyl-2-pyridinyl-",91-02-1,1.0,C12H9NO,14,183.21,2.313,Other
+N#Cc1ccccc1C#N,"1,2-Benzenedicarbonitrile",91-15-6,0.0,C8H4N2,10,128.134,1.43,Other
+C1CCC2CCCCC2C1,Decalin,91-17-8,0.0,C10H18,10,138.254,3.367,Alkyl_Aliphatic
+c1ccc2ccccc2c1,Naphthalene,91-20-3,1.0,C10H8,10,128.174,2.84,Other
+c1ccc2ncccc2c1,Quinoline,91-22-5,1.0,C9H7N,10,129.162,2.235,Other
+Nc1ccc2ccccc2c1,2-Naphthylamine,91-59-8,1.0,C10H9N,11,143.189,2.422,Other
+Sc1ccc2ccccc2c1,2-Naphthalenethiol,91-60-1,0.0,C10H8S,11,160.241,3.129,Other
+O=c1ccc2ccccc2o1,Coumarin,91-64-5,1.0,C9H6O2,11,146.145,1.793,Other
+Nc1ccc(-c2ccc(N)c(Cl)c2)cc1Cl,"3,3'-Dichlorobenzidine",91-94-1,0.0,C12H10Cl2N2,16,253.132,3.825,Other
+c1ccc(-c2ccccc2)cc1,Biphenyl,92-52-4,1.0,C12H10,12,154.212,3.354,Other
+Oc1ccc(-c2ccccc2)cc1,4-Phenylphenol,92-69-3,0.0,C12H10O,13,170.211,3.059,Other
+O=C(Nc1ccccc1)c1cc2ccccc2cc1O,3-Hydroxy-2-naphthanilide,92-77-3,0.0,C17H13NO2,20,263.296,3.798,Other
+c1ccc2c(c1)Nc1ccccc1S2,Phenothiazine,92-84-2,0.0,C12H9NS,14,199.278,3.895,Other
+c1ccc2c(c1)Sc1ccccc1S2,Thianthrene,92-85-3,0.0,C12H8S2,14,216.33,4.302,Other
+c1ccc(-c2ccc(-c3ccccc3)cc2)cc1,"1,1':4',1''-Terphenyl",92-94-4,0.0,C18H14,18,230.31,5.021,Other
+O=C(O)c1ccc2ccccc2c1,2-Naphthalenecarboxylic acid,93-09-4,1.0,C11H8O2,13,172.183,2.538,Other
+O=C(O)c1ccc2ccccc2n1,2-Quinolinecarboxylic acid,93-10-7,1.0,C10H7NO2,13,173.171,1.933,Other
+CC(=O)CC(=O)Nc1ccccc1C,N-(2-Methylphenyl)-3-oxobutanamide,93-68-5,1.0,C11H13NO2,14,191.23,1.913,Other
+CC(Oc1cc(Cl)c(Cl)cc1Cl)C(=O)O,"2-(2,4,5-Trichlorophenoxy)propionic acid",93-72-1,0.0,C9H7Cl3O3,15,269.511,3.499,Other
+CCCCCCCCCCCCCCCCCC(=O)N(CCO)CCO,"Octadecanamide, N,N-bis(2-hydroxyethyl)-",93-82-3,1.0,C22H45NO3,26,371.606,5.061,Alkyl_Aliphatic
+O=C(OOC(=O)c1ccccc1)c1ccccc1,Benzoyl peroxide,94-36-0,1.0,C14H10O4,18,242.23,2.615,Other
+O=[N+]([O-])c1ccc2[nH]cnc2c1,6-Nitrobenzimidazole,94-52-0,0.0,C7H5N3O2,12,163.136,1.471,Other
+O=C(O)COc1ccc(Cl)cc1Cl,"2,4-Dichlorophenoxyacetic acid",94-75-7,0.0,C8H6Cl2O3,13,221.039,2.457,Other
+c1ccc2sc(SNC3CCCCC3)nc2c1,N-Cyclohexyl-2-benzothiazolesulfenamide,95-33-0,0.0,C13H16N2S2,17,264.419,4.226,Alkyl_Aliphatic
+Cc1ccccc1C,o-Xylene,95-47-6,1.0,C8H10,8,106.168,2.303,Other
+Cc1ccccc1O,o-Cresol,95-48-7,1.0,C7H8O,8,108.14,1.701,Other
+Clc1ccccc1Cl,"1,2-Dichlorobenzene",95-50-1,0.0,C6H4Cl2,8,147.004,2.993,Other
+Nc1ccccc1Cl,2-Chloroaniline,95-51-2,0.0,C6H6ClN,8,127.574,1.922,Other
+Cc1ccccc1N,2-Methylaniline,95-53-4,1.0,C7H9N,8,107.156,1.577,Other
+Nc1ccccc1O,2-Aminophenol,95-55-6,0.0,C6H7NO,8,109.128,0.974,Other
+Oc1ccccc1Br,2-Bromophenol,95-56-7,0.0,C6H5BrO,8,173.009,2.155,Other
+Oc1ccccc1Cl,2-Chlorophenol,95-57-8,0.0,C6H5ClO,8,128.558,2.046,Other
+Cc1ccc(N)cc1C,"3,4-Dimethylaniline",95-64-7,1.0,C8H11N,9,121.183,1.886,Other
+Cc1ccc(O)cc1C,"3,4-Dimethylphenol",95-65-8,1.0,C8H10O,9,122.167,2.009,Other
+Cc1ccc(N)c(C)c1,"2,4-Dimethylaniline",95-68-1,0.0,C8H11N,9,121.183,1.886,Other
+Cc1ccc(C)c(Cl)c1,"Benzene, 2-chloro-1,4-dimethyl-",95-72-7,0.0,C8H9Cl,9,140.613,2.957,Other
+Nc1ccc(Cl)c(Cl)c1,"3,4-Dichloroaniline",95-76-1,0.0,C6H5Cl2N,9,162.019,2.576,Other
+Oc1ccc(Cl)c(Cl)c1,"3,4-Dichlorophenol",95-77-2,0.0,C6H4Cl2O,9,163.003,2.699,Other
+Cc1ccc(N)cc1N,"2,4-Diaminotoluene",95-80-7,0.0,C7H10N2,9,122.171,1.159,Other
+Nc1cc(Cl)ccc1Cl,"2,5-Dichloroaniline",95-82-9,0.0,C6H5Cl2N,9,162.019,2.576,Other
+Oc1ccc(Cl)c(O)c1,4-Chlororesorcinol,95-88-5,0.0,C6H5ClO2,9,144.557,1.751,Other
+Oc1cc(Cl)c(Cl)cc1Cl,"2,4,5-Trichlorophenol",95-95-4,0.0,C6H3Cl3O,10,197.448,3.352,Other
+c1ccc(C2CO2)cc1,Styrene oxide,96-09-3,1.0,C8H8O,9,120.151,1.758,Other
+ClCC(Br)CBr,"1,2-Dibromo-3-chloropropane",96-12-8,0.0,C3H5Br2Cl,6,236.334,2.384,Halogenated_Aliph
+CCC(=O)CC,3-Pentanone,96-22-0,1.0,C5H10O,6,86.134,1.375,Other
+OC(CCl)CCl,"1,3-Dichloro-2-propanol",96-23-1,1.0,C3H6Cl2O,6,128.986,0.825,Halogenated_Aliph
+OCC(O)CCl,"3-Chloro-1,2-propanediol",96-24-2,1.0,C3H7ClO2,6,110.54,-0.422,Halogenated_Aliph
+C=CC(=O)OC,Methyl acrylate,96-33-3,1.0,C4H6O2,6,86.09,0.345,Other
+COC(=O)CCl,Methyl chloroacetate,96-34-4,1.0,C3H5ClO2,6,108.524,0.398,Halogenated_Aliph
+O=C1CCCO1,4-Butyrolactone,96-48-0,1.0,C4H6O2,6,86.09,0.323,Other
+Cn1cccc1,1-Methylpyrrole,96-54-8,1.0,C5H7N,6,81.118,1.025,Other
+Cc1cc(O)c(C(C)(C)C)cc1Sc1cc(C(C)(C)C)c(O)cc1C,"4,4'-Thiobis(6-tert-butyl-m-cresol)",96-69-5,0.0,C22H30O2S,25,358.547,6.461,Other
+CC(C)(C)c1ccc(O)c(C(C)(C)C)c1,"2,4-Di-tert-butylphenol",96-76-4,0.0,C14H22O,15,206.329,3.987,Other
+O=[N+]([O-])c1ccc(Cl)c([N+](=O)[O-])c1,"1-Chloro-2,4-dinitrobenzene",97-00-7,0.0,C6H3ClN2O4,13,202.553,2.156,Other
+Oc1ccc(Cl)cc1Cc1cc(Cl)ccc1O,Dichlorophen,97-23-4,0.0,C13H10Cl2O2,17,269.127,3.995,Other
+COc1cc([N+](=O)[O-])ccc1N,2-Methoxy-4-nitroaniline,97-52-9,0.0,C7H8N2O3,12,168.152,1.186,Other
+O=Cc1ccco1,Furfural,98-01-1,1.0,C5H4O2,7,96.085,1.092,Other
+CC(C)(C)c1ccccc1,tert-Butylbenzene,98-06-6,1.0,C10H14,10,134.222,2.984,Other
+ClC(Cl)(Cl)c1ccccc1,Benzotrichloride,98-07-7,1.0,C7H5Cl3,10,195.476,3.513,Halogenated_Aliph
+NS(=O)(=O)c1ccccc1,Benzenesulfonamide,98-10-2,0.0,C6H7NO2S,10,157.194,0.334,Other
+O=S(=O)(O)c1ccccc1,Benzenesulfonic acid,98-11-3,1.0,C6H6O3S,10,158.178,0.933,Surfactant_Ethox_Sulf
+FC(F)(F)c1cccc(Cl)c1,3-Chlorobenzotrifluoride,98-15-7,0.0,C7H4ClF3,11,180.556,3.359,Other
+O=S(=O)(O)c1cccc(S(=O)(=O)O)c1,"Benzene-1,3-disulfonic acid",98-48-6,0.0,C6H6O6S2,14,238.242,0.18,Surfactant_Ethox_Sulf
+Cc1ccc(C(C)(C)C)cc1,4-tert-Butyltoluene,98-51-1,1.0,C11H16,11,148.249,3.293,Other
+CC(C)(C)c1ccc(O)cc1,4-tert-Butylphenol,98-54-4,0.0,C10H14O,11,150.221,2.69,Other
+Cc1ccc(S(=O)(=O)Cl)cc1,p-Toluenesulfonyl chloride,98-59-9,1.0,C7H7ClO2S,11,190.651,1.923,Other
+O=S(=O)(O)c1ccc(Cl)cc1,4-Chlorobenzenesulfonic acid,98-66-8,1.0,C6H5ClO3S,11,192.623,1.587,Surfactant_Ethox_Sulf
+O=S(=O)(O)c1ccc(O)cc1,4-Phenolsulfonic acid,98-67-9,1.0,C6H6O4S,11,174.177,0.639,Surfactant_Ethox_Sulf
+CC(C)c1ccccc1,Cumene,98-82-8,1.0,C9H12,9,120.195,2.81,Other
+C=C(C)c1ccccc1,alpha-Methylstyrene,98-83-9,0.0,C9H10,9,118.179,2.72,Other
+CC(O)c1ccccc1,alpha-Methylbenzyl alcohol,98-85-1,1.0,C8H10O,9,122.167,1.74,Other
+ClC(Cl)c1ccccc1,Benzal chloride,98-87-3,1.0,C7H6Cl2,9,161.031,3.163,Halogenated_Aliph
+O=[N+]([O-])c1ccccc1,Nitrobenzene,98-95-3,0.0,C6H5NO2,9,123.111,1.595,Other
+O=C(O)c1cnccn1,Pyrazinoic acid,98-97-5,1.0,C5H4N2O2,9,124.099,0.175,Other
+Cc1cccc(C(=O)O)c1,3-Methylbenzoic acid,99-04-7,1.0,C8H8O2,10,136.15,1.693,Other
+Nc1cccc(C(=O)O)c1,"Benzoic acid, 3-amino-",99-05-8,0.0,C7H7NO2,10,137.138,0.967,Other
+O=C(O)c1cccc(O)c1,3-Hydroxybenzoic acid,99-06-9,1.0,C7H6O3,10,138.122,1.09,Other
+Nc1cccc([N+](=O)[O-])c1,3-Nitroaniline,99-09-2,0.0,C6H6N2O2,10,138.126,1.177,Other
+Nc1c(Cl)cc([N+](=O)[O-])cc1Cl,Dicloran,99-30-9,0.0,C6H4Cl2N2O2,12,207.016,2.484,Other
+O=C(O)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,"3,5-Dinitrobenzoic acid",99-34-3,0.0,C7H4N2O6,15,212.117,1.201,Other
+O=[N+]([O-])c1ccc(Cl)c(Cl)c1,"3,4-Dichloronitrobenzene",99-54-7,0.0,C6H3Cl2NO2,11,192.001,2.902,Other
+O=[N+]([O-])c1cccc([N+](=O)[O-])c1,"1,3-Dinitrobenzene",99-65-0,0.0,C6H4N2O4,12,168.108,1.503,Other
+CCCC(CCC)C(=O)O,Valproic acid,99-66-1,1.0,C8H16O2,10,144.214,2.287,Other
+CC1CCC(C(C)C)CC1,p-Menthane,99-82-1,1.0,C10H20,10,140.27,3.469,Other
+CC1=CCC(C(C)C)=CC1,gamma-Terpinene,99-85-4,1.0,C10H16,10,136.238,3.309,Other
+Cc1ccc(C(C)C)cc1,p-Cymene,99-87-6,1.0,C10H14,10,134.222,3.118,Other
+CC(=O)c1ccc(O)cc1,4-Hydroxyacetophenone,99-93-4,1.0,C8H8O2,10,136.15,1.595,Other
+Cc1ccc(C(=O)O)cc1,4-Methylbenzoic acid,99-94-5,1.0,C8H8O2,10,136.15,1.693,Other
+O=C(O)c1ccc(O)cc1,4-Hydroxybenzoic acid,99-96-7,1.0,C7H6O3,10,138.122,1.09,Other
+O=[N+]([O-])c1ccc(Cl)cc1,1-Chloro-4-nitrobenzene,100-00-5,0.0,C6H4ClNO2,10,157.556,2.248,Other
+Nc1ccc([N+](=O)[O-])cc1,4-Nitroaniline,100-01-6,0.0,C6H6N2O2,10,138.126,1.177,Other
+O=[N+]([O-])c1ccc(O)cc1,4-Nitrophenol,100-02-7,0.0,C6H5NO3,10,139.11,1.3,Other
+COc1ccc([N+](=O)[O-])cc1,p-Nitroanisole,100-17-4,0.0,C7H7NO3,11,153.137,1.603,Other
+CC(C)c1ccc(C(C)C)cc1,"1,4-Diisopropylbenzene",100-18-5,0.0,C12H18,12,162.276,3.933,Other
+O=C(O)c1ccc(C(=O)O)cc1,Terephthalic acid,100-21-0,1.0,C8H6O4,12,166.132,1.083,Other
+C=CC1CC=CCC1,4-Vinylcyclohexene,100-40-3,0.0,C8H12,8,108.184,2.529,Other
+C=Cc1ccccc1,Styrene,100-42-5,1.0,C8H8,8,104.152,2.33,Other
+C=Cc1ccncc1,4-Vinylpyridine,100-43-6,0.0,C7H7N,8,105.14,1.725,Other
+NCc1ccccc1,Benzylamine,100-46-9,1.0,C7H9N,8,107.156,1.145,Other
+N#Cc1ccccc1,Benzonitrile,100-47-0,1.0,C7H5N,8,103.124,1.558,Other
+OCc1ccccc1,Benzyl alcohol,100-51-6,1.0,C7H8O,8,108.14,1.179,Other
+CNc1ccccc1,N-Methylaniline,100-61-8,0.0,C7H9N,8,107.156,1.728,Other
+COc1ccccc1,Anisole,100-66-3,1.0,C7H8O,8,108.14,1.695,Other
+C=Cc1ccccn1,2-Vinylpyridine,100-69-6,0.0,C7H7N,8,105.14,1.725,Other
+Nc1ccc(Cc2ccc(N)c(Cl)c2)cc1Cl,"4,4'-Methylenebis(2-chloroaniline)",101-14-4,0.0,C13H12Cl2N2,17,267.159,3.749,Other
+CC(C)OC(=O)Nc1cccc(Cl)c1,Chlorpropham,101-21-3,1.0,C10H12ClNO2,14,213.664,3.297,Other
+O=NN1CN2CN(C1)CN(N=O)C2,"N,N-Dinitrosopentamethylenetetramine",101-25-7,1.0,C5H10N6O2,13,186.175,-0.628,Other
+CN(C)C(=O)Nc1ccccc1,Fenuron,101-42-8,1.0,C9H12N2O,12,164.208,1.78,Other
+Oc1ccc(Cc2ccccc2)cc1,4-Benzylphenol,101-53-1,0.0,C13H12O,14,184.238,2.983,Other
+COc1ccc(Nc2ccc(OC)cc2)cc1,"4,4'-Dimethoxydiphenylamine",101-70-2,0.0,C14H15NO2,17,229.279,3.447,Other
+Nc1ccc(Cc2ccc(N)cc2)cc1,"4,4'-Methylenedianiline",101-77-9,0.0,C13H14N2,15,198.269,2.442,Other
+Nc1ccc(Oc2ccc(N)cc2)cc1,"4,4'-Oxydianiline",101-80-4,0.0,C12H12N2O,15,200.241,2.643,Other
+c1ccc(Cc2ccccc2)cc1,Diphenylmethane,101-81-5,0.0,C13H12,13,168.239,3.277,Other
+c1ccc(Oc2ccccc2)cc1,Diphenyl oxide,101-84-8,1.0,C12H10O,13,170.211,3.479,Other
+N=C(Nc1ccccc1)Nc1ccccc1,"1,3-Diphenylguanidine",102-06-7,0.0,C13H13N3,16,211.268,3.145,Other
+ClCc1ccc(Cl)c(Cl)c1,"Benzene, 1,2-dichloro-4-(chloromethyl)-",102-47-6,0.0,C7H5Cl3,10,195.476,3.732,Halogenated_Aliph
+OCCN(CCO)CCO,Triethanolamine,102-71-6,0.0,C6H15NO3,10,149.19,-1.735,Other
+CC(=O)OCC(COC(C)=O)OC(C)=O,Triacetin,102-76-1,1.0,C9H14O6,15,218.205,0.044,Other
+c1ccc2sc(SN3CCOCC3)nc2c1,N-Oxydiethylenebenzothiazole-2-sulfenamide,102-77-2,0.0,C11H12N2OS2,16,252.364,2.636,Other
+CCCCC(CC)COC(=O)CCCCC(=O)OCC(CC)CCCC,Di(2-ethylhexyl) adipate,103-23-1,1.0,C22H42O4,26,370.574,6.066,Alkyl_Aliphatic
+c1ccc(CCc2ccccc2)cc1,Bibenzyl,103-29-7,1.0,C14H14,14,182.266,3.472,Other
+C(=Cc1ccncc1)c1ccccc1,4-Styrylpyridine,103-31-1,1.0,C13H11N,14,181.238,3.252,Other
+C=COCC(CC)CCCC,Vinyl 2-ethylhexyl ether,103-44-6,0.0,C10H20O,11,156.269,3.363,Other
+c1ccc(COCc2ccccc2)cc1,Dibenzyl ether,103-50-4,0.0,C14H14O,15,198.265,3.403,Other
+BrC=Cc1ccccc1,"Benzene, bromoethenyl-",1335-06-4,0.0,C8H7Br,9,183.048,3.052,Other
+CCNc1ccccc1,N-Ethylaniline,103-69-5,0.0,C8H11N,9,121.183,2.118,Other
+CCOc1ccccc1,"Benzene, ethoxy-",103-73-1,1.0,C8H10O,9,122.167,2.085,Other
+O=C(O)Cc1ccccc1,Phenylacetic acid,103-82-2,1.0,C8H8O2,10,136.15,1.314,Other
+CC(=O)Nc1ccccc1,Acetanilide,103-84-4,1.0,C8H9NO,10,135.166,1.645,Other
+CC(=O)Nc1ccc(O)cc1,Acetaminophen,103-90-2,1.0,C8H9NO2,11,151.165,1.351,Other
+Cc1ccc(S(=O)(=O)O)cc1,4-Methylbenzenesulfonic acid,104-15-4,1.0,C7H8O3S,11,172.205,1.242,Surfactant_Ethox_Sulf
+CCCCc1ccccc1,Butylbenzene,104-51-8,0.0,C10H14,10,134.222,3.029,Other
+OCC=Cc1ccccc1,3-Phenyl-2-propen-1-ol,104-54-1,1.0,C9H10O,10,134.178,1.692,Other
+CCCCC(CC)CO,2-Ethyl-1-hexanol,104-76-7,1.0,C8H18O,9,130.231,2.195,Other
+CCc1ccc(CC)cc1,"1,4-Diethylbenzene",105-05-5,0.0,C10H14,10,134.222,2.811,Other
+C=Cc1ccc(C=C)cc1,"1,4-Divinylbenzene",105-06-6,0.0,C10H10,10,130.19,2.973,Other
+O=C1CCCCCN1,Caprolactam,105-60-2,1.0,C6H11NO,8,113.16,0.677,Alkyl_Aliphatic
+CCCCCCC(O)CCCCCCCCCCC(=O)O,12-Hydroxyoctadecanoic acid,106-14-9,1.0,C18H36O3,21,300.483,5.303,Alkyl_Aliphatic
+CC(C)=CCCC(C)=CCO,Geraniol,106-24-1|624-15-7,1.0,C10H18O,11,154.253,2.671,Other
+Brc1ccc(Br)cc1,"1,4-Dibromobenzene",106-37-6,0.0,C6H4Br2,8,235.906,3.212,Other
+Cc1ccc(C)cc1,p-Xylene,106-42-3,1.0,C8H10,8,106.168,2.303,Other
+Cc1ccc(Cl)cc1,4-Chlorotoluene,106-43-4,0.0,C7H7Cl,8,126.586,2.648,Other
+Cc1ccc(O)cc1,p-Cresol,106-44-5,1.0,C7H8O,8,108.14,1.701,Other
+Oc1ccc(Cl)cc1,4-Chlorophenol,106-48-9,0.0,C6H5ClO,8,128.558,2.046,Other
+Cc1ccc(N)cc1,4-Methylaniline,106-49-0,1.0,C7H9N,8,107.156,1.577,Other
+Nc1ccc(N)cc1,"1,4-Benzenediamine",106-50-3,0.0,C6H8N2,8,108.144,0.851,Other
+ClCC1CO1,Epichlorohydrin,106-89-8,0.0,C3H5ClO,5,92.525,0.624,Halogenated_Aliph
+C=C(C)C(=O)OCC1CO1,Glycidyl methacrylate,106-91-2,1.0,C7H10O3,10,142.154,0.505,Other
+BrCCBr,"1,2-Dibromoethane",106-93-4,0.0,C2H4Br2,4,187.862,1.776,Halogenated_Aliph
+C=CC=O,Acrolein,107-02-8,0.0,C3H4O,4,56.064,0.371,Other
+C=CCCl,Allyl chloride,107-05-1,1.0,C3H5Cl,4,76.526,1.411,Halogenated_Aliph
+ClCCCl,"1,2-Dichloroethane",107-06-2,0.0,C2H4Cl2,4,98.96,1.464,Halogenated_Aliph
+C=CC#N,Acrylonitrile,107-13-1,1.0,C3H3N,4,53.064,0.696,Other
+NCCN,Ethylenediamine,107-15-3,1.0,C2H8N2,4,60.1,-1.096,Other
+C=CCO,Allyl alcohol,107-18-6,1.0,C3H6O,4,58.08,0.165,Other
+OCCO,Ethylene glycol,107-21-1,1.0,C2H6O2,4,62.068,-1.029,Other
+O=CC=O,Glyoxal,107-22-2,1.0,C2H2O2,4,58.036,-0.616,Other
+COCCl,Chloromethyl methyl ether,107-30-2,1.0,C2H5ClO,4,80.514,0.829,Halogenated_Aliph
+CCCC(=O)O,Butanoic acid,107-92-6,1.0,C4H8O2,6,88.106,0.871,Other
+COCC(C)O,1-Methoxy-2-propanol,107-98-2,1.0,C4H10O2,6,90.122,0.014,Other
+CN(C)CCO,Dimethylaminoethanol,108-01-0,1.0,C4H11NO,6,89.138,-0.46,Other
+CC(=O)CC(C)C,4-Methyl-2-pentanone,108-10-1,1.0,C6H12O,7,100.161,1.621,Other
+CC(C)CC(C)O,4-Methyl-2-pentanol,108-11-2,1.0,C6H14O,7,102.177,1.413,Other
+CC(C)OC(C)C,Isopropyl ether,108-20-3,0.0,C6H14O,7,102.177,1.82,Other
+O=C1C=CC(=O)O1,"2,5-Furandione",108-31-6,1.0,C4H2O3,7,98.057,-0.374,Other
+Cc1cccc(C)c1,m-Xylene,108-38-3,1.0,C8H10,8,106.168,2.303,Other
+Cc1cccc(O)c1,m-Cresol,108-39-4,1.0,C7H8O,8,108.14,1.701,Other
+Oc1cccc(Cl)c1,3-Chlorophenol,108-43-0,0.0,C6H5ClO,8,128.558,2.046,Other
+Cc1cccc(N)c1,3-Methylaniline,108-44-1,0.0,C7H9N,8,107.156,1.577,Other
+Nc1cccc(N)c1,"1,3-Benzenediamine",108-45-2,0.0,C6H8N2,8,108.144,0.851,Other
+Cc1ccnc(C)c1,"2,4-Dimethylpyridine",108-47-4,1.0,C7H9N,8,107.156,1.698,Other
+C=Cc1cccc(C=C)c1,"1,3-Diethenylbenzene",108-57-6,0.0,C10H10,10,130.19,2.973,Other
+CC(CCl)OC(C)CCl,bis(2-Chloro-1-methylethyl) ether,108-60-1,0.0,C6H12Cl2O,9,171.067,2.258,Halogenated_Aliph
+Cc1cc(C)cc(N)c1,"3,5-Dimethylaniline",108-69-0,0.0,C8H11N,9,121.183,1.886,Other
+Clc1cc(Cl)cc(Cl)c1,"1,3,5-Trichlorobenzene",108-70-3,0.0,C6H3Cl3,9,181.449,3.647,Other
+Oc1cc(O)cc(O)c1,"1,3,5-Trihydroxybenzene",108-73-6,1.0,C6H6O3,9,126.111,0.803,Other
+Oc1nc(O)nc(O)n1,Cyanuric acid,108-80-5,1.0,C3H3N3O3,9,129.075,-1.012,Other
+CC(=O)OC(C)CC(C)C,"1,3-Dimethylbutyl acetate",108-84-9,1.0,C8H16O2,10,144.214,1.984,Other
+Brc1ccccc1,Bromobenzene,108-86-1,0.0,C6H5Br,7,157.01,2.449,Other
+Clc1ccccc1,Chlorobenzene,108-90-7,0.0,C6H5Cl,7,112.559,2.34,Other
+NC1CCCCC1,Cyclohexylamine,108-91-8,1.0,C6H13N,7,99.177,1.278,Alkyl_Aliphatic
+OC1CCCCC1,Cyclohexanol,108-93-0,1.0,C6H12O,7,100.161,1.311,Alkyl_Aliphatic
+Oc1ccccc1,Phenol,108-95-2,1.0,C6H6O,7,94.113,1.392,Other
+Oc1ccncc1,4-Pyridinol,626-64-2,1.0,C5H5NO,7,95.101,0.787,Other
+Sc1ccccc1,Benzenethiol,108-98-5,0.0,C6H6S,7,110.181,1.975,Other
+Cc1ccccn1,2-Methylpyridine,109-06-8,1.0,C6H7N,7,93.129,1.39,Other
+Clc1ccccn1,2-Chloropyridine,109-09-1,0.0,C5H4ClN,7,113.547,1.735,Other
+CCCCC(=O)O,Pentanoic acid,109-52-4,1.0,C5H10O2,7,102.133,1.261,Other
+CCCCC,Pentane,109-66-0,1.0,C5H12,5,72.151,2.197,Other
+CCCCCl,1-Chlorobutane,109-69-3,0.0,C4H9Cl,5,92.569,2.025,Halogenated_Aliph
+CCCCN,Butylamine,109-73-9,1.0,C4H11N,5,73.139,0.745,Other
+CCNCC,Diethylamine,109-89-7,1.0,C4H11N,5,73.139,0.616,Other
+c1cc[nH]c1,Pyrrole,109-97-7,1.0,C4H5N,5,67.091,1.015,Other
+C1CCOC1,Tetrahydrofuran,109-99-9,1.0,C4H8O,5,72.107,0.797,Alkyl_Aliphatic
+c1ccsc1,Thiophene,110-02-1,0.0,C4H4S,5,84.143,1.748,Other
+O=C(O)CCC(=O)O,Butanedioic acid,110-15-6,1.0,C4H6O4,8,118.088,-0.064,Other
+O=C(O)C=CC(=O)O,Maleic acid,110-16-7|110-17-8,1.0,C4H4O4,8,116.072,-0.288,Other
+CCCCCCCCCCCCCCCCCC(=O)NCCNC(=O)CCCCCCCCCCCCCCCCC,"N,N'-Ethylene distearylamide",110-30-5,0.0,C38H76N2O2,42,593.038,11.742,Alkyl_Aliphatic
+CC=CC=CC(=O)O,Sorbic acid,110-44-1,1.0,C6H8O2,8,112.128,1.203,Other
+COCCOC(C)=O,2-Methoxyethyl acetate,110-49-6,1.0,C5H10O3,8,118.132,0.196,Other
+CCCCCN,Pentan-1-amine,110-58-7,1.0,C5H13N,6,87.166,1.135,Alkyl_Aliphatic
+OCCCCO,"1,4-Butanediol",110-63-4,1.0,C4H10O2,6,90.122,-0.249,Alkyl_Aliphatic
+C=COCCCl,2-Chloroethyl vinyl ether,110-75-8,1.0,C4H7ClO,6,106.552,1.385,Halogenated_Aliph
+C1CCCCC1,Cyclohexane,110-82-7,0.0,C6H12,6,84.162,2.341,Alkyl_Aliphatic
+C1CNCCN1,Piperazine,110-85-0,0.0,C4H10N2,6,86.138,-0.821,Other
+c1ccncc1,Pyridine,110-86-1,1.0,C5H5N,6,79.102,1.082,Other
+C1COCCN1,Morpholine,110-91-8,0.0,C4H9NO,6,87.122,-0.394,Other
+CC(C)CNCC(C)C,Diisobutylamine,110-96-3,1.0,C8H19N,9,129.247,1.888,Other
+CC(O)COCC(C)O,"1,1'-Oxybis-2-propanol",110-98-5,0.0,C6H14O3,9,134.175,-0.235,Surfactant_Ethox_Sulf
+CCCCCCC(=O)O,Heptanoic acid,111-14-8,1.0,C7H14O2,9,130.187,2.041,Alkyl_Aliphatic
+CCOCCOC(C)=O,2-Ethoxyethyl acetate,111-15-9,1.0,C6H12O3,9,132.159,0.586,Other
+CCCCCCN,Hexylamine,111-26-2,1.0,C6H15N,7,101.193,1.525,Alkyl_Aliphatic
+OCCCCCO,"1,5-Pentanediol",111-29-5,1.0,C5H12O2,7,104.149,0.141,Alkyl_Aliphatic
+NCCNCCN,Diethylenetriamine,111-40-0,0.0,C4H13N3,7,103.169,-1.507,Other
+NCCNCCO,N-(Hydroxyethyl)ethylenediamine,111-41-1,0.0,C4H12N2O,7,104.153,-1.473,Other
+ClCCOCCCl,Bis(2-chloroethyl) ether,111-44-4,0.0,C4H8Cl2O,7,143.013,1.481,Halogenated_Aliph
+OCCOCCO,Diethylene glycol,111-46-6,1.0,C4H10O3,7,106.121,-1.012,Surfactant_Ethox_Sulf
+OCCSCCO,"2,2'-Thiobisethanol",111-48-8,0.0,C4H10O2S,7,122.189,-0.296,Other
+CCCCCCCC,Octane,111-65-9,1.0,C8H18,8,114.232,3.367,Alkyl_Aliphatic
+N#CCCCCC#N,Hexanedinitrile,111-69-3,1.0,C6H8N2,8,108.144,1.594,Alkyl_Aliphatic
+CCCCCCCO,1-Heptanol,111-70-6,1.0,C7H16O,8,116.204,1.949,Alkyl_Aliphatic
+CCCCCCCCC,Nonane,111-84-2,1.0,C9H20,9,128.259,3.757,Alkyl_Aliphatic
+CCCCCCCCCl,1-Chlorooctane,111-85-3,1.0,C8H17Cl,9,148.677,3.586,Halogenated_Aliph
+CCCCCCCCO,1-Octanol,111-87-5,1.0,C8H18O,9,130.231,2.339,Alkyl_Aliphatic
+N#CCCNCCC#N,"3,3'-Iminobispropanenitrile",111-94-4,0.0,C6H9N3,9,123.159,0.403,Other
+CCCCCCCCC(=O)O,Nonanoic acid,112-05-0,1.0,C9H18O2,11,158.241,2.822,Alkyl_Aliphatic
+CCOCCOCCOC(C)=O,2-(2-Ethoxyethoxy)ethyl acetate,112-15-2,1.0,C8H16O4,12,176.212,0.603,Surfactant_Ethox_Sulf
+OCCOCCOCCO,Triethylene glycol,112-27-6,1.0,C6H14O4,10,150.174,-0.996,Surfactant_Ethox_Sulf
+CCCCCCCCCCO,1-Decanol,112-30-1,1.0,C10H22O,11,158.285,3.119,Alkyl_Aliphatic
+CCCCCCCCCC=O,Decanal,112-31-2,1.0,C10H20O,11,156.269,3.326,Alkyl_Aliphatic
+CCCCCCCCCCC(=O)O,Undecanoic acid,112-37-8,1.0,C11H22O2,13,186.295,3.602,Alkyl_Aliphatic
+CCCCCCCCCCCC,Dodecane,112-40-3,1.0,C12H26,12,170.34,4.927,Alkyl_Aliphatic
+CCCCCCCCCCCO,1-Undecanol,112-42-5,1.0,C11H24O,12,172.312,3.51,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCC(=O)OC,Methyl (9Z)-octadec-9-enoate,112-62-9,1.0,C19H36O2,21,296.495,6.197,Alkyl_Aliphatic
+CCCCCCCCCCCCCO,1-Tridecanol,112-70-9,1.0,C13H28O,14,200.366,4.29,Alkyl_Aliphatic
+CCCCCCCCCCCCCCO,1-Tetradecanol,112-72-1,1.0,C14H30O,15,214.393,4.68,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCCCCCC(N)=O,Erucamide,112-84-5,1.0,C22H43NO,24,337.592,7.07,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCO,1-Octadecanol,112-92-5,1.0,C18H38O,19,270.501,6.24,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCC,Eicosane,112-95-8,1.0,C20H42,20,282.556,8.048,Alkyl_Aliphatic
+CNC(=O)Oc1ccccc1OC(C)C,Propoxur,114-26-1,1.0,C11H15NO3,15,209.245,2.192,Other
+COC,Dimethyl ether,115-10-6,0.0,C2H6O,3,46.069,0.263,Other
+O=C(O)C1C(C(=O)O)C2(Cl)C(Cl)=C(Cl)C1(Cl)C2(Cl)Cl,Chlorendic acid,115-28-6,0.0,C9H4Cl6O4,19,388.845,3.234,Halogenated_Aliph
+OCC(CO)(CO)CO,Pentaerythritol,115-77-5,1.0,C5H12O4,9,136.147,-2.058,Other
+O=P(Oc1ccccc1)(Oc1ccccc1)Oc1ccccc1,Triphenyl phosphate,115-86-6,1.0,C18H15O4P,23,326.288,5.332,Other
+O=P(OCCCl)(OCCCl)OCCCl,Tris(2-chloroethyl) phosphate,115-96-8,0.0,C6H12Cl3O4P,14,285.491,2.861,Halogenated_Aliph
+O=S(=O)(c1ccc(Cl)cc1)c1cc(Cl)c(Cl)cc1Cl,Tetradifon,116-29-0,0.0,C12H6Cl4O2S,19,356.057,5.133,Other
+Nc1ccc2c(c1)C(=O)c1ccccc1C2=O,2-Aminoanthraquinone,117-79-3,0.0,C14H9NO2,17,223.231,2.044,Other
+O=C1C(Cl)=C(Cl)C(=O)c2ccccc21,Dichlone,117-80-6,0.0,C10H4Cl2O2,14,227.046,2.755,Other
+CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,Dioctyl phthalate,117-84-0,1.0,C24H38O4,28,390.564,6.721,Alkyl_Aliphatic
+CCNc1cccc2ccccc12,"1-Naphthalenamine, N-ethyl-",118-44-5,0.0,C12H13N,13,171.243,3.272,Other
+CCOC(=O)c1ccccc1O,Ethyl salicylate,118-61-6,1.0,C9H10O3,12,166.176,1.569,Other
+Oc1c(Br)cc(Br)cc1Br,"2,4,6-Tribromophenol",118-79-6,1.0,C6H3Br3O,10,330.801,3.68,Other
+CC(C)(C)c1cc(Cc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)cc(C(C)(C)C)c1O,"4,4'-Methylenebis(2,6-di-t-butylphenol)",118-82-1,0.0,C29H44O2,31,424.669,7.879,Other
+O=[N+]([O-])c1ccc(Cl)cc1C(F)(F)F,"5-Chloro-alpha,alpha,alpha-trifluoro-2-nitrotoluene",118-83-2,0.0,C7H3ClF3NO2,14,225.553,3.267,Other
+O=C(O)c1ccccc1Cl,2-Chlorobenzoic acid,118-91-2,0.0,C7H5ClO2,10,156.568,2.038,Other
+Nc1ccccc1C(=O)O,Anthranilic acid,118-92-3,1.0,C7H7NO2,10,137.138,0.967,Other
+Cc1ccc(O)c([N+](=O)[O-])c1,4-Methyl-2-nitrophenol,119-33-5,0.0,C7H7NO3,11,153.137,1.609,Other
+O=C(c1ccccc1)C(O)c1ccccc1,Benzoin,119-53-9,1.0,C14H12O2,16,212.248,2.603,Other
+O=C(c1ccccc1)c1ccccc1,Benzophenone,119-61-9,0.0,C13H10O,14,182.222,2.918,Other
+c1ccc2c(c1)CCCC2,Tetralin,119-64-2,0.0,C10H12,10,132.206,2.565,Alkyl_Aliphatic
+COc1cc(-c2ccc(N)c(OC)c2)ccc1N,"3,3'-Dimethoxybenzidine",119-90-4,0.0,C14H16N2O2,18,244.294,2.535,Other
+Cc1cc(-c2ccc(N)c(C)c2)ccc1N,"3,3'-Dimethylbenzidine",119-93-7,0.0,C14H16N2,16,212.296,3.135,Other
+c1ccc2cc3ccccc3cc2c1,Anthracene,120-12-7,0.0,C14H10,14,178.234,3.993,Other
+CCCCCCCCCCCC(=O)N(CCO)CCO,"N,N-Bis(2-hydroxyethyl)dodecanamide",120-40-1,1.0,C16H33NO3,20,287.444,2.721,Alkyl_Aliphatic
+O=C(CC(=O)c1ccccc1)c1ccccc1,"1,3-Diphenyl-1,3-propanedione",120-46-7,1.0,C15H12O2,17,224.259,3.142,Other
+CCOC(=O)c1ccc(O)cc1,Ethylparaben,120-47-8,1.0,C9H10O3,12,166.176,1.569,Other
+O=Cc1ccc2c(c1)OCO2,Piperonal,120-57-0,1.0,C8H6O3,11,150.133,1.228,Other
+COC(=O)c1ccc(C(=O)OC)cc1,Dimethyl terephthalate,120-61-6,1.0,C10H10O4,14,194.186,1.26,Other
+COc1ccc(C)cc1N,2-Methoxy-5-methylaniline,120-71-8,0.0,C8H11NO,10,137.182,1.586,Other
+c1ccc2sc(SSc3nc4ccccc4s3)nc2c1,"2,2'-Dithiobisbenzothiazole",120-78-5,0.0,C14H8N2S4,20,332.5,5.705,Other
+Oc1ccccc1O,Catechol,120-80-9,1.0,C6H6O2,8,110.112,1.098,Other
+Clc1ccc(Cl)c(Cl)c1,"1,2,4-Trichlorobenzene",120-82-1,0.0,C6H3Cl3,9,181.449,3.647,Other
+COc1cc(C=O)ccc1O,4-Hydroxy-3-methoxybenzaldehyde,121-33-5,1.0,C8H8O3,11,152.149,1.213,Other
+COc1cc(C(=O)O)ccc1O,Vanillic acid,121-34-6,1.0,C8H8O4,12,168.148,1.099,Other
+CCN(CC)CC,Triethylamine,121-44-8,0.0,C6H15N,7,101.193,1.348,Other
+O=C(O)c1cccc(S(=O)(=O)O)c1,3-Sulfobenzoic acid,121-53-9,0.0,C7H6O5S,13,202.187,0.632,Surfactant_Ethox_Sulf
+CC(C)(C)CC(C)(C)c1ccc(OCCOCC[N+](C)(C)Cc2ccccc2)cc1,Benzethonium chloride,121-54-0,0.0,C27H42NO2+,30,412.638,6.072,Surfactant_Ethox_Sulf
+CC(=O)Nc1ccc(S(=O)(=O)O)cc1,4-(Acetylamino)benzenesulfonic acid,121-62-0,0.0,C8H9NO4S,14,215.23,0.892,Surfactant_Ethox_Sulf
+CN(C)c1ccccc1,"N,N-Dimethylaniline",121-69-7,0.0,C8H11N,9,121.183,1.753,Other
+CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,Malathion,121-75-5,0.0,C10H19O6PS2,19,330.364,2.122,Other
+O=C(O)c1cccc(C(=O)O)c1,"1,3-Benzenedicarboxylic acid",121-91-5,1.0,C8H6O4,12,166.132,1.083,Other
+O=C(O)c1cccc([N+](=O)[O-])c1,3-Nitrobenzoic acid,121-92-6,0.0,C7H5NO4,12,167.12,1.293,Other
+CC(O)CN(CC(C)O)CC(C)O,Triisopropanolamine,122-20-3,0.0,C9H21NO3,13,191.271,-0.569,Other
+CCCCCCCCC=CCCCCCCCC(=O)OCC(COC(=O)CCCCCCCC=CCCCCCCCC)OC(=O)CCCCCCCC=CCCCCCCCC,Glyceryl trioleate,122-32-7,1.0,C57H104O6,63,885.453,18.097,Alkyl_Aliphatic
+CCNc1nc(Cl)nc(NCC)n1,Simazine,122-34-9,0.0,C7H12ClN5,13,201.661,1.389,Other
+CCCCCC(C=O)=Cc1ccccc1,Pentylcinnamaldehyde,NOCAS_859230,1.0,C14H18O,15,202.297,3.849,Alkyl_Aliphatic
+CC(=O)C=Cc1ccccc1,Methyl styryl ketone,122-57-6,0.0,C10H10O,11,146.189,2.289,Other
+c1ccc(OCC2CO2)cc1,Phenyl glycidyl ether,122-60-1,0.0,C9H10O2,11,150.177,1.464,Other
+CCCCCCCCCCCCc1ccccc1,Dodecylbenzene,123-01-3,1.0,C18H30,18,246.438,6.15,Alkyl_Aliphatic
+CCCCCCCCCCCCOC(=O)CCSCCC(=O)OCCCCCCCCCCCC,"Propanoic acid, 3,3'-thiobis-, didodecyl ester",123-28-4,1.0,C30H58O4S,35,514.857,9.428,Alkyl_Aliphatic
+Nc1ccc(O)cc1,4-Aminophenol,123-30-8,1.0,C6H7NO,8,109.128,0.974,Other
+O=c1ccc(=O)[nH][nH]1,Maleic hydrazide,123-33-1,1.0,C4H4N2O2,8,112.088,-0.937,Other
+C=CC(=C)CCC=C(C)C,Myrcene,123-35-3,1.0,C10H16,10,136.238,3.475,Other
+CCC=O,Propanal,123-38-6,1.0,C3H6O,4,58.08,0.595,Other
+CC(C)CCO,Isopentyl alcohol,123-51-3,1.0,C5H12O,6,88.15,1.025,Other
+CC(=O)CC(C)=O,"2,4-Pentanedione",123-54-6,1.0,C5H8O2,7,100.117,0.554,Other
+CC1OC(C)OC(C)O1,Paraldehyde,123-63-7,0.0,C6H12O3,9,132.159,1.088,Other
+CCCCOC(C)=O,Butyl acetate,123-86-4,1.0,C6H12O2,8,116.16,1.35,Other
+C1COCCO1,"1,4-Dioxane",123-91-1,0.0,C4H8O2,6,88.106,0.033,Other
+CCCCCCCCCCCCCCCCCC(=O)OCC(O)CO,1-Stearoyl-rac-glycerol,123-94-4,1.0,C21H42O4,25,358.563,5.144,Alkyl_Aliphatic
+CCCCCCCC(=O)O,Octanoic acid,124-07-2,1.0,C8H16O2,10,144.214,2.432,Alkyl_Aliphatic
+NCCCCCCN,"1,6-Hexanediamine",124-09-4,1.0,C6H16N2,8,116.208,0.464,Alkyl_Aliphatic
+C=CCCCCCCC,1-Nonene,124-11-8,0.0,C9H18,9,126.243,3.533,Alkyl_Aliphatic
+CCCCCCCCCC,Decane,124-18-5,1.0,C10H22,10,142.286,4.147,Alkyl_Aliphatic
+CNC,Dimethylamine,124-40-3,1.0,C2H7N,3,45.085,-0.164,Other
+ClC(Br)Br,Chlorodibromomethane,124-48-1,0.0,CHBr2Cl,4,208.28,2.299,Halogenated_Aliph
+CC(C)(CO)CO,"2,2-Dimethylpropane-1,3-diol",126-30-7,0.0,C5H12O2,7,104.149,-0.003,Other
+O=S1(=O)CCCC1,Sulfolane,126-33-0,0.0,C4H8O2S,7,120.173,0.195,Alkyl_Aliphatic
+C#CC1(OC(N)=O)CCCCC1,Ethinamate,126-52-3,1.0,C9H13NO2,12,167.208,1.418,Alkyl_Aliphatic
+CCCCOP(=O)(OCCCC)OCCCC,Tributyl phosphate,126-73-8,0.0,C12H27O4P,17,266.318,4.545,Other
+ClC(Cl)=C(Cl)Cl,Tetrachloroethylene,127-18-4,0.0,C2Cl4,6,165.834,3.068,Other
+CC(=O)N(C)C,"N,N-Dimethylacetamide",127-19-5,1.0,C4H9NO,6,87.122,0.095,Other
+Cc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1,Butylated hydroxytoluene,128-37-0,1.0,C15H24O,16,220.356,4.296,Other
+CC(C)(C)c1cccc(C(C)(C)C)c1O,"2,6-Di-tert-butylphenol",128-39-2,0.0,C14H22O,15,206.329,3.987,Other
+O=C1c2ccccc2C(=O)c2c(O)cccc21,1-Hydroxyanthraquinone,129-43-1,0.0,C14H8O3,17,224.215,2.168,Other
+O=C1c2ccccc2C(=O)c2c1cc(S(=O)(=O)O)c(O)c2O,Aluminium hydroxide oxide,24623-77-6,0.0,C14H8O7S,22,320.278,1.12,Surfactant_Ethox_Sulf
+COC(=O)c1ccccc1C(=O)OC,Dimethyl phthalate,131-11-3,1.0,C10H10O4,14,194.186,1.26,Other
+C=CCOC(=O)c1ccccc1C(=O)OCC=C,Diallyl phthalate,131-17-9,1.0,C14H14O4,18,246.262,2.372,Other
+COc1ccc(C(=O)c2ccccc2)c(O)c1,2-Hydroxy-4-methoxybenzophenone,131-57-7,0.0,C14H12O3,17,228.247,2.632,Other
+c1ccc2c(c1)sc1ccccc12,Dibenzothiophene,132-65-0,0.0,C12H8S,13,184.263,4.055,Other
+O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)Cl,Captan,133-06-2,0.0,C9H8Cl3NO2S,16,300.594,2.914,Halogenated_Aliph
+O=C(OOC(=O)c1ccc(Cl)cc1Cl)c1ccc(Cl)cc1Cl,"Bis(2,4-dichlorophenyl)peroxyanhydride",133-14-2,0.0,C14H6Cl4O4,22,380.01,5.229,Other
+Nc1cccc2ccccc12,1-Naphthylamine,134-32-7,0.0,C10H9N,11,143.189,2.422,Other
+CCN(CC)C(=O)c1cccc(C)c1,DEET,134-62-3,0.0,C12H17NO,14,191.274,2.477,Other
+Clc1ccc(C(Cl)c2ccccc2)cc1,"Benzene, 1-chloro-4-(chlorophenylmethyl)-",134-83-8,0.0,C13H10Cl2,15,237.129,4.668,Halogenated_Aliph
+CCc1ccccc1CC,o-Diethylbenzene,135-01-3,0.0,C10H14,10,134.222,2.811,Other
+Oc1ccc2ccccc2c1,2-Naphthalenol,135-19-3,1.0,C10H8O,11,144.173,2.545,Other
+c1ccc2cc3cc4cc5ccccc5cc4cc3cc2c1,Pentacene,135-48-8,0.0,C22H14,22,278.354,6.299,Other
+CCCCCCCCCC(=O)N(CCO)CCO,"N,N-Bis(2-hydroxyethyl)decanamide",136-26-5,1.0,C14H29NO3,18,259.39,1.94,Alkyl_Aliphatic
+CCCOC(=O)c1ccc(C(=O)OCCC)nc1,"Dipropyl 2,5-pyridinedicarboxylate",136-45-8,0.0,C13H17NO4,18,251.282,2.215,Other
+CN(C)C(=S)SSC(=S)N(C)C,Thiram,137-26-8,1.0,C6H12N2S4,12,240.444,2.061,Other
+C=C(C)C1CC=C(C)CC1,Limonene,138-86-3,1.0,C10H16,10,136.238,3.309,Other
+CCCCCCCCCCCC[N+](C)(C)Cc1ccccc1,Benzyldimethyldodecylammonium chloride,139-07-1,0.0,C21H38N+,22,304.542,6.184,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCCC[N+](C)(C)Cc1ccccc1,Tetradecyldimethylbenzylammonium chloride,139-08-2,0.0,C23H42N+,24,332.596,6.964,Surfactant_Ethox_Sulf
+O=C(O)CN(CC(=O)O)CC(=O)O,Nitrilotriacetic acid,139-13-9,0.0,C6H9NO6,13,191.139,-1.458,Other
+CC(C)Nc1nc(Cl)nc(NC(C)C)n1,Propazine,139-40-2,0.0,C9H16ClN5,15,229.715,2.166,Other
+N#CCc1ccccc1,Benzyl cyanide,140-29-4,1.0,C8H7N,9,117.151,1.753,Other
+C=CC(=O)OCC,Ethyl acrylate,140-88-5,1.0,C5H8O2,7,100.117,0.736,Other
+CCCCC(CC)COC(=O)C=CC(=O)OCC(CC)CCCC,Di(2-ethylhexyl) fumarate,141-02-6|142-16-5,1.0,C20H36O4,24,340.504,5.062,Other
+C=CC(=O)OCCCC,Butyl acrylate,141-32-2,1.0,C7H12O2,9,128.171,1.516,Other
+NCCO,Ethanolamine,141-43-5,1.0,C2H7NO,4,61.084,-1.063,Other
+CCOC(C)=O,Ethyl acetate,141-78-6,1.0,C4H8O2,6,88.106,0.569,Other
+Nc1cccc(N)n1,"2,6-Diaminopyridine",141-86-6,0.0,C5H7N3,8,109.132,0.246,Other
+CCc1cccc(CC)c1,"1,3-Diethylbenzene",141-93-5,0.0,C10H14,10,134.222,2.811,Other
+O=c1cccc[nH]1,2-Pyridone,142-08-5,1.0,C5H5NO,7,95.101,0.375,Other
+CCCCCCCCC=CCCCCCCCC(=O)OCCS(=O)(=O)O,2-Sulfoethyl oleate sodium salt,142-15-4,1.0,C20H38O5S,26,390.586,5.455,Surfactant_Ethox_Sulf
+CCCCCC(=O)O,Hexanoic acid,142-62-1,1.0,C6H12O2,8,116.16,1.651,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCC(=O)OCCCC,"9-Octadecenoic acid (9Z)-, butyl ester",142-77-8,1.0,C22H42O2,24,338.576,7.367,Alkyl_Aliphatic
+CCCCCCC,Heptane,142-82-5,1.0,C7H16,7,100.205,2.977,Alkyl_Aliphatic
+CCCCOCCCC,Butyl ether,142-96-1,0.0,C8H18O,9,130.231,2.603,Other
+CCCCCCCCCO,1-Nonanol,143-08-8,1.0,C9H20O,10,144.258,2.729,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCCO,(9Z)-Octadec-9-en-1-ol,143-28-2,1.0,C18H36O,19,268.485,6.016,Alkyl_Aliphatic
+O=C(O)C(=O)O,Oxalic acid,144-62-7,1.0,C2H2O4,6,90.034,-0.844,Other
+Sc1nc2ccccc2s1,2-Mercaptobenzothiazole,149-30-4,1.0,C7H5NS2,10,167.258,2.585,Other
+Nc1ccc(C(=O)O)cc1,4-Aminobenzoic acid,150-13-0,1.0,C7H7NO2,10,137.138,0.967,Other
+COc1ccc(O)cc1,4-Methoxyphenol,150-76-5,1.0,C7H8O2,9,124.139,1.401,Other
+COc1ccc(OC)cc1,Hydroquinone dimethyl ether,150-78-7,1.0,C8H10O2,10,138.166,1.704,Other
+COc1cccc(OC)c1,"1,3-Dimethoxybenzene",151-10-0,1.0,C8H10O2,10,138.166,1.704,Other
+O=Nc1ccc(Nc2ccccc2)cc1,4-Nitrosodiphenylamine,156-10-5,0.0,C12H10N2O,15,198.225,3.828,Other
+CCOc1ccc(N)cc1,4-Ethoxyaniline,156-43-4,0.0,C8H11NO,10,137.182,1.667,Other
+ClC=CCl,"(E)-1,2-Dichloroethylene",156-60-5,0.0,C2H2Cl2,4,96.944,1.935,Other
+c1ccc2c(c1)-c1cccc3cccc-2c13,Fluoranthene,206-44-0,0.0,C16H10,16,202.256,4.487,Other
+c1ccc2cc3c(cc2c1)-c1cccc2cccc-3c12,Benzo(k)fluoranthene,207-08-9,0.0,C20H12,20,252.316,5.64,Other
+C1=Cc2cccc3cccc1c23,Acenaphthylene,208-96-8,1.0,C12H8,12,152.196,3.324,Other
+c1cncnc1,Pyrimidine,289-95-2,0.0,C4H4N2,6,80.09,0.477,Other
+c1cnccn1,Pyrazine,290-37-9,1.0,C4H4N2,6,80.09,0.477,Other
+C1CCCCCCCCCCC1,Cyclododecane,294-62-2,0.0,C12H24,12,168.324,4.681,Alkyl_Aliphatic
+CCCCC(CC)COP(=O)(O)OCC(CC)CCCC,Bis(2-ethylhexyl) phosphate,298-07-7,0.0,C16H35O4P,21,322.426,5.553,Other
+FC(F)(F)C(F)(F)C(F)(F)C(F)(F)N(C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,Perfluorotributylamine,311-89-7,0.0,C12F27N,40,671.085,8.566,PFAS
+ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,delta-Hexachlorocyclohexane,319-86-8,0.0,C6H6Cl6,12,290.832,3.644,Halogenated_Aliph
+CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,Linuron,330-55-2,0.0,C9H10Cl2N2O2,15,249.097,3.019,Other
+CCOP(=S)(OCC)Oc1cc(C)nc(C(C)C)n1,Diazinon,333-41-5,0.0,C12H21N2O3PS,19,304.352,3.585,Other
+CCCCCCCCCC(=O)O,Decanoic acid,334-48-5,1.0,C10H20O2,12,172.268,3.212,Alkyl_Aliphatic
+Oc1ccccc1F,2-Fluorophenol,367-12-4,0.0,C6H5FO,8,112.103,1.531,Other
+NCCCCCCCCN,"1,8-Octanediamine",373-44-4,1.0,C8H20N2,10,144.262,1.244,Alkyl_Aliphatic
+Cc1ccc(O)c(O)c1,4-Methylcatechol,452-86-8,0.0,C7H8O2,9,124.139,1.406,Other
+Nc1cccnc1,3-Pyridinamine,462-08-8,0.0,C5H6N2,7,94.117,0.664,Other
+CCC=CCC=CCC=CCCCCCCCC(=O)O,Linolenic acid,463-40-1,1.0,C18H30O2,20,278.436,5.661,Alkyl_Aliphatic
+CC1(C)C2CCC1(C)C(O)C2,[(1S)-endo]-(-)-Borneol,464-45-9|507-70-0,1.0,C10H18O,11,154.253,2.194,Other
+Nc1cccc2cccc(N)c12,"1,8-Naphthalenediamine",479-27-6,0.0,C10H10N2,12,158.204,2.004,Other
+O=C(O)c1ccccc1-c1ccccc1C(=O)O,"[1,1'-Biphenyl]-2,2'-dicarboxylic acid",482-05-3,1.0,C14H10O4,18,242.23,2.75,Other
+O=C1C(=C2Nc3ccccc3C2=O)Nc2ccccc21,Indigo,482-89-3,0.0,C16H10N2O2,20,262.268,2.815,Other
+C=C(C(=O)O)c1ccccc1,"Benzeneacetic acid, .alpha.-methylene-",492-38-6,1.0,C9H8O2,11,148.161,1.784,Other
+c1cncc(C2CCCN2)c1,"Pyridine, 3-(2S)-2-pyrrolidinyl-",494-97-3,0.0,C9H12N2,11,148.209,1.506,Other
+O=C(O)CNC(=O)c1ccccc1,Hippuric acid,495-69-2,1.0,C9H9NO3,13,179.175,0.501,Other
+O=C(O)c1cccc(C(=O)O)n1,"2,6-Pyridinedicarboxylic acid",499-83-2,1.0,C7H5NO4,12,167.12,0.478,Other
+O=C1CCCCCO1,2-Oxepanone,502-44-3,1.0,C6H10O2,8,114.144,1.104,Alkyl_Aliphatic
+CC#CC,2-Butyne,503-17-3,0.0,C4H6,4,54.092,1.03,Other
+CC1CCCC(C)N1,cis-Nanophine,504-03-0,0.0,C7H15N,8,113.204,1.537,Other
+Cc1cc(O)cc(O)c1,"1,3-Benzenediol, 5-methyl-",504-15-4,0.0,C7H8O2,9,124.139,1.406,Other
+Nc1ccncc1,4-Aminopyridine,504-24-5,0.0,C5H6N2,7,94.117,0.664,Other
+O=C(O)CCCCCCCCCCCCCCC(=O)O,Hexadecanedioic acid,505-54-4,1.0,C16H30O4,20,286.412,4.617,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCO,1-Hexacosanol,506-52-5,1.0,C26H54O,27,382.717,9.361,Alkyl_Aliphatic
+CC(C)(C)Cl,t-Butylchloride,507-20-0,0.0,C4H9Cl,5,92.569,2.024,Halogenated_Aliph
+COP(=O)(OC)OC,Trimethyl phosphate,512-56-1,0.0,C3H9O4P,8,140.075,1.034,Other
+CC(O)C(C)O,"2,3-Butanediol",513-85-9,1.0,C4H10O2,6,90.122,-0.252,Other
+CC(C)C1=CC2=CCC3C(C)(C(=O)O)CCCC3(C)C2CC1,Abietic acid,514-10-3,0.0,C20H30O2,22,302.458,5.206,Other
+CC(=O)C1C(=O)C=C(C)OC1=O,Dehydroacetic acid,520-45-6,1.0,C8H8O4,12,168.148,0.221,Other
+CCCCCc1cc(O)c2c(c1)OC(C)(C)c1ccc(C)cc1-2,Cannabinol,521-35-7,1.0,C21H26O2,23,310.437,5.728,Alkyl_Aliphatic
+Cc1cccc(C)c1C,"1,2,3-Trimethylbenzene",526-73-8,0.0,C9H12,9,120.195,2.612,Other
+Nc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,Pentachloroaniline,527-20-8,0.0,C6H2Cl5N,12,265.354,4.536,Other
+Cc1cc(C)c(O)c(C)c1,"2,4,6-Trimethylphenol",527-60-6,0.0,C9H12O,10,136.194,2.317,Other
+Cc1ccccc1C(C)C,1-Methyl-2-(propan-2-yl)benzene,527-84-4,0.0,C10H14,10,134.222,3.118,Other
+Sc1cccc2ccccc12,1-Naphthalenethiol,529-36-2,0.0,C10H8S,11,160.241,3.129,Other
+COc1cc(C(=O)O)cc(OC)c1O,Syringic acid,530-57-4,1.0,C9H10O5,14,198.174,1.108,Other
+COc1ccccc1OCC(O)COC(N)=O,Methocarbamol,532-03-6,0.0,C11H15NO5,17,241.243,0.53,Other
+Cc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,"2-Methyl-4,6-dinitrophenol",534-52-1,0.0,C7H6N2O5,14,198.134,1.517,Other
+Cc1cccc(C(C)C)c1,m-Cymene,535-77-3,0.0,C10H14,10,134.222,3.118,Other
+O=C(O)c1cccc(Cl)c1,3-Chlorobenzoic acid,535-80-8,1.0,C7H5ClO2,10,156.568,2.038,Other
+CC(C)c1ccc(C(=O)O)cc1,4-Isopropylbenzoic acid,536-66-3,1.0,C10H12O2,12,164.204,2.508,Other
+COc1cccc(N)c1,3-Methoxyaniline,536-90-3,0.0,C7H9NO,9,123.155,1.277,Other
+C(=NC1CCCCC1)=NC1CCCCC1,Dicyclohexylcarbodiimide,538-75-0,0.0,C13H22N2,15,206.333,3.826,Alkyl_Aliphatic
+BrC=CBr,"1,2-Dibromoethylene",540-49-8,0.0,C2H2Br2,4,185.846,2.247,Other
+CCOC(=O)Cl,Ethyl chloroformate,541-41-3,1.0,C3H5ClO2,6,108.524,1.382,Other
+CCC(=O)CC(C)CC,5-Methyl-3-heptanone,541-85-5,1.0,C8H16O,9,128.215,2.402,Other
+ClC1CCCCC1,Chlorocyclohexane,542-18-7,0.0,C6H11Cl,7,118.607,2.558,Halogenated_Aliph
+ClC=CCCl,"1,3-Dichloropropene",542-75-6,0.0,C3H4Cl2,5,110.971,1.978,Halogenated_Aliph
+CCCCCCCCCCCCCCCC,Hexadecane,544-76-3,0.0,C16H34,16,226.448,6.488,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Dotriacontane,544-85-4,1.0,C32H66,32,450.88,12.729,Alkyl_Aliphatic
+O=C(O)c1ccccc1[N+](=O)[O-],2-Nitrobenzoic acid,552-16-9,1.0,C7H5NO4,12,167.12,1.293,Other
+O=C(O)c1ccc2c(c1)C(=O)OC2=O,Trimellitic anhydride,552-30-7,1.0,C9H4O5,14,192.126,0.695,Other
+Nc1ccc(Cl)cc1Cl,"2,4-Dichloroaniline",554-00-7,0.0,C6H5Cl2N,9,162.019,2.576,Other
+COc1cccc([N+](=O)[O-])c1,"Benzene, 1-methoxy-3-nitro-",555-03-3,0.0,C7H7NO3,11,153.137,1.603,Other
+CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,Neburon,555-37-3,0.0,C12H16Cl2N2O,17,275.179,4.257,Other
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCO,1-Octacosanol,557-61-9,1.0,C28H58O,29,410.771,10.141,Alkyl_Aliphatic
+CCN,Ethylamine hydrochloride,557-66-4,1.0,C2H7N,3,45.085,-0.035,Other
+C=C(C)CCl,3-Chloro-2-methylpropene,563-47-3,1.0,C4H7Cl,5,90.553,1.801,Halogenated_Aliph
+Oc1cccc(Cl)c1Cl,"2,3-Dichlorophenol",576-24-9,0.0,C6H4Cl2O,9,163.003,2.699,Other
+CC(C)c1ccccc1C(C)C,"Benzene, 1,2-bis(1-methylethyl)-",NOCAS_860336,0.0,C12H18,12,162.276,3.933,Other
+CC(=O)N(C)c1ccccc1,"Acetamide, N-methyl-N-phenyl-",579-10-2,0.0,C9H11NO,11,149.193,1.669,Other
+COc1ccccc1C(=O)O,"Benzoic acid, 2-methoxy-",579-75-9,1.0,C8H8O3,11,152.149,1.393,Other
+Cc1cc2ccccc2cc1C,"2,3-Dimethylnaphthalene",581-40-8,1.0,C12H12,12,156.228,3.457,Other
+Oc1cc(Cl)ccc1Cl,"2,5-Dichlorophenol",583-78-8,0.0,C6H4Cl2O,9,163.003,2.699,Other
+Cc1ccc(N=C=O)cc1N=C=O,"Toluene-2,4-diisocyanate",584-84-9,0.0,C9H6N2O2,13,174.159,1.93,Other
+COc1cccc(C(=O)O)c1,"Benzoic acid, 3-methoxy-",586-38-9,1.0,C8H8O3,11,152.149,1.393,Other
+CC(=O)NCc1ccccc1,N-Benzylacetamide,588-46-5,1.0,C9H11NO,11,149.193,1.323,Other
+CCCC(=O)CC,3-Hexanone,589-38-8,0.0,C6H12O,7,100.161,1.766,Other
+CC1(C)CCCCC1,"1,1-Dimethylcyclohexane",590-66-9,0.0,C8H16,8,112.216,2.977,Alkyl_Aliphatic
+Nc1cccc(O)c1,3-Aminophenol,591-27-5,0.0,C6H7NO,8,109.128,0.974,Other
+Oc1cc(Cl)cc(Cl)c1,"3,5-Dichlorophenol",591-35-5,0.0,C6H4Cl2O,9,163.003,2.699,Other
+CCCCOC(=O)CC(C)=O,"Butanoic acid, 3-oxo-, butyl ester",591-60-6,1.0,C8H14O3,11,158.197,1.309,Other
+C=CCCCC,1-Hexene,592-41-6,1.0,C6H12,6,84.162,2.363,Other
+CC=CCCC,Hexene,592-43-8,0.0,C6H12,6,84.162,2.363,Other
+CCCCCCCCCCCCCCCCCC,Octadecane,593-45-3,1.0,C18H38,18,254.502,7.268,Alkyl_Aliphatic
+CC1(C)COC(=O)C1O,Pantolactone,NOCAS_861637,1.0,C6H10O3,9,130.143,-0.07,Other
+O=[N+]([O-])c1c(O)cccc1O,"1,3-Benzenediol, 2-nitro-",601-89-8,1.0,C6H5NO4,11,155.109,1.006,Other
+O=C(O)c1cccc([N+](=O)[O-])c1C(=O)O,3-Nitrophthalic acid,603-11-2,0.0,C8H5NO6,15,211.129,0.991,Other
+Cc1c(O)cccc1O,"2-Methyl-1,3-benzenediol",608-25-3,0.0,C7H8O2,9,124.139,1.406,Other
+Clc1cc(Cl)c(Cl)c(Cl)c1Cl,Pentachlorobenzene,608-93-5,0.0,C6HCl5,11,250.339,4.954,Other
+O=[N+]([O-])c1cc(Cl)cc(Cl)c1O,"Phenol, 2,4-dichloro-6-nitro-",609-89-2,0.0,C6H3Cl2NO3,12,208.0,2.607,Other
+CNc1ccccc1C,"Benzenamine, N,2-dimethyl-",611-21-2,0.0,C8H11N,9,121.183,2.037,Other
+CC(=O)Nc1ccccc1O,2-Acetamidophenol,614-80-2,1.0,C8H9NO2,11,151.165,1.351,Other
+Oc1ccc(Br)cc1Br,"2,4-Dibromophenol",615-58-7,0.0,C6H4Br2O,9,251.905,2.917,Other
+Cc1ccc(Cl)c(O)c1,2-Chloro-5-methylphenol,615-74-7,0.0,C7H7ClO,9,142.585,2.354,Other
+O=S(O)c1ccccc1,Benzenesulfinic acid,NOCAS_862453,0.0,C6H6O2S,9,142.179,1.267,Other
+CCC(=O)Nc1ccccc1,N-Phenylpropanamide,620-71-3,0.0,C9H11NO,11,149.193,2.035,Other
+O=C(O)C=Cc1ccccc1,Cinnamic acid,621-82-9,1.0,C9H8O2,11,148.161,1.784,Other
+OCCN1CCOCC1,4-(2-Hydroxyethyl)morpholine,622-40-2,1.0,C6H13NO2,9,131.175,-0.689,Other
+CCNc1ccc(C)cc1,"Benzenamine, N-ethyl-4-methyl-",622-57-1,0.0,C9H13N,10,135.21,2.427,Other
+O=Cc1ccc(C=O)cc1,"1,4-Benzenedicarboxaldehyde",623-27-8,1.0,C8H6O2,10,134.134,1.312,Other
+CCCC(O)CC,(3S)-hexan-3-ol,NOCAS_862314,0.0,C6H14O,7,102.177,1.557,Other
+COC(=O)C=CC(=O)OC,Dimethyl maleate,624-48-6|624-49-7,1.0,C6H8O4,10,144.126,-0.111,Other
+CC(O)CC(C)O,"2,4-Pentanediol",625-69-4,1.0,C5H12O2,7,104.149,0.138,Other
+N#Cc1cccc(C#N)c1,"1,3-Benzenedicarbonitrile",626-17-5,0.0,C8H4N2,10,128.134,1.43,Other
+Nc1cc(Cl)cc(Cl)c1,"3,5-Dichloroaniline",626-43-7,0.0,C6H5Cl2N,9,162.019,2.576,Other
+CCOC(=O)CCCCC(=O)O,"Hexanedioic acid, monoethyl ester",NOCAS_862319,1.0,C8H14O4,12,174.196,1.195,Alkyl_Aliphatic
+CCCCC(C)O,2-Hexanol,NOCAS_862320,0.0,C6H14O,7,102.177,1.557,Other
+CCCCCCCCCCCC(=O)O,Sodium dodecanoate,629-25-4,1.0,C12H24O2,14,200.322,3.992,Alkyl_Aliphatic
+CCCCCCCCCCCCC,Tridecane,629-50-5,1.0,C13H28,13,184.367,5.317,Alkyl_Aliphatic
+CCCCCCCCCCCCCCC,Pentadecane,629-62-9,1.0,C15H32,15,212.421,6.098,Alkyl_Aliphatic
+C=CCCCCCCCCCCCCCC,1-Hexadecene,629-73-2,1.0,C16H32,16,224.432,6.264,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCO,1-Pentadecanol,629-76-5,1.0,C15H32O,16,228.42,5.07,Alkyl_Aliphatic
+CCCCCCCCOCCCCCCCC,Di-octyl ether,NOCAS_862324,1.0,C16H34O,17,242.447,5.724,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCC,Nonadecane,629-92-5,1.0,C19H40,19,268.529,7.658,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCC,Heneicosane,629-94-7,1.0,C21H44,21,296.583,8.438,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCC,Pentacosane,629-99-2,1.0,C25H52,25,352.691,9.998,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCC,Hexacosane,630-01-3,1.0,C26H54,26,366.718,10.389,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCC,Octacosane,630-02-4,1.0,C28H58,28,394.772,11.169,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Hexatriacontane,630-06-8,1.0,C36H74,36,506.988,14.29,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Pentatriacontane,630-07-9,1.0,C35H72,35,492.961,13.899,Alkyl_Aliphatic
+CC(C)(C)C=O,"Propanal, 2,2-dimethyl-",630-19-3,1.0,C5H10O,6,86.134,1.231,Other
+Clc1ccc(Cl)c(Cl)c1Cl,"1,2,3,4-Tetrachlorobenzene",634-66-2,0.0,C6H2Cl4,10,215.894,4.3,Other
+Nc1c(Cl)cc(Cl)cc1Cl,"2,4,6-Trichloroaniline",634-93-5,0.0,C6H4Cl3N,10,196.464,3.229,Other
+Nc1ccc(Cl)cc1C(=O)O,"Benzoic acid, 2-amino-5-chloro-",635-21-2,0.0,C7H6ClNO2,11,171.583,1.62,Other
+CCCCCCI,"Hexane,1-iodo-",638-45-9,1.0,C6H13I,7,212.074,3.002,Halogenated_Aliph
+CCCCCCCCCCCCCCCCCCCCCCC,Tricosane,638-67-5,1.0,C23H48,23,324.637,9.218,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Triacontane,638-68-6,1.0,C30H62,30,422.826,11.949,Alkyl_Aliphatic
+CCCC=C(C=O)CC,2-Ethyl-2-hexenal,645-62-5,1.0,C8H14O,9,126.199,2.322,Other
+CCCCCCCCCCCCCCCCCCCCCCCC,Tetracosane,646-31-1,1.0,C24H50,24,338.664,9.608,Alkyl_Aliphatic
+C=C1CC(=O)O1,Diketene,674-82-8,1.0,C4H4O2,6,84.074,0.447,Other
+CCCCCCCCCCCCCCCCCCOC(=O)CCSCCC(=O)OCCCCCCCCCCCCCCCCCC,Distearyl thiodipropionate,693-36-7,1.0,C42H82O4S,47,683.181,14.109,Alkyl_Aliphatic
+CCCCCCCCC(C)=O,2-Decanone,693-54-9,1.0,C10H20O,11,156.269,3.326,Alkyl_Aliphatic
+CNc1cccc(C)c1,"Benzenamine, N,3-dimethyl-",696-44-6,0.0,C8H11N,9,121.183,2.037,Other
+Cc1ccc([N+](=O)[O-])c(O)c1,6-Nitro-m-cresol,700-38-9,0.0,C7H7NO3,11,153.137,1.609,Other
+O=Cc1c(O)ccc2ccccc12,"1-Naphthalenecarboxaldehyde, 2-hydroxy-",708-06-5,1.0,C11H8O2,13,172.183,2.358,Other
+CCC(=O)Nc1ccc(Cl)c(Cl)c1,Propanil,709-98-8,1.0,C9H9Cl2NO,13,218.083,3.342,Other
+C=CC(Cl)CCl,"3,4-Dichloro-1-butene",760-23-6,0.0,C4H6Cl2,6,124.998,2.019,Halogenated_Aliph
+N#Cc1ccc(O)cc1,4-Hydroxybenzonitrile,767-00-0,0.0,C7H5NO,9,119.123,1.264,Other
+CCCCN1CCCC1,"Pyrrolidine, 1-butyl-",767-10-2,1.0,C8H17N,9,127.231,1.882,Alkyl_Aliphatic
+C=CC(=O)OCCO,2-Hydroxyethyl acrylate,818-61-1,1.0,C5H8O3,8,116.116,-0.292,Other
+O=C(O)CCCCCCCCCCCCC(=O)O,Tetradecanedioic acid,821-38-5,1.0,C14H26O4,18,258.358,3.837,Alkyl_Aliphatic
+C=CCCCCO,5-Hexen-1-ol,821-41-0,1.0,C6H12O,7,100.161,1.335,Alkyl_Aliphatic
+O=c1n(CCO)c(=O)n(CCO)c(=O)n1CCO,Tris(2-hydroxyethyl) isocyanurate,839-90-7,0.0,C9H15N3O6,18,261.234,-3.851,Other
+C=C(C)C(=O)OCCO,2-Hydroxyethyl methacrylate,868-77-9,1.0,C6H10O3,9,130.143,0.098,Other
+C=CC(OC(C)=O)OC(C)=O,"2-Propene-1,1-diol diacetate",869-29-4,1.0,C7H10O4,11,158.153,0.625,Other
+CCNc1nc(NC(C)(C)C)nc(SC)n1,Terbutryn,886-50-0,0.0,C10H19N5S,16,241.364,2.236,Other
+OC(C(F)(F)F)C(F)(F)F,"1,1,1,3,3,3-Hexafluoro-2-propanol",920-66-1,0.0,C3H2F6O,10,168.036,1.472,Other
+CCCCCC(=O)CCCCC,6-Undecanone,927-49-1,1.0,C11H22O,12,170.296,3.716,Alkyl_Aliphatic
+O=C1CCCCCCCCCCCN1,Azacyclotridecan-2-one,947-04-6,0.0,C12H23NO,14,197.322,3.017,Alkyl_Aliphatic
+COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,Tetrachlorovinphos,961-11-5,0.0,C10H9Cl4O4P,19,365.964,5.602,Other
+CCC#CCCO,3-Hexyn-1-ol,1002-28-4,1.0,C6H10O,7,98.145,0.782,Other
+CCCCCCc1ccccc1,"Benzene, hexyl-",1077-16-3,1.0,C12H18,12,162.276,3.809,Alkyl_Aliphatic
+CCCCN(CC)C(=O)SCCC,Pebulate,1114-71-2,1.0,C10H21NOS,13,203.351,3.372,Other
+O=NN(CCO)CCO,N-Nitrosodiethanolamine,1116-54-7,1.0,C4H10N2O3,9,134.135,-1.046,Other
+CCCCCCCCCCCCCCCCCCOS(=O)(=O)O,Octadecyl sulfate sodium salt,1120-04-3,1.0,C18H38O4S,23,350.565,6.067,Surfactant_Ethox_Sulf
+CCCCCCCCCCC,Undecane,1120-21-4,1.0,C11H24,11,156.313,4.537,Alkyl_Aliphatic
+CN=C(O)Oc1cccc(C)c1,Metolcarb,1129-41-5,0.0,C9H11NO2,12,165.192,1.918,Other
+CCSC(=O)N(CC)C1CCCCC1,Cycloate,1134-23-2,0.0,C11H21NOS,14,215.362,3.514,Alkyl_Aliphatic
+O=C(O)c1ccc2cc(C(=O)O)ccc2c1,"2,6-Naphthalenedicarboxylic acid",1141-38-4,0.0,C12H8O4,16,216.192,2.236,Other
+Brc1c(Br)c(Br)c(Oc2c(Br)c(Br)c(Br)c(Br)c2Br)c(Br)c1Br,Decabromodiphenyl oxide,1163-19-5,0.0,C12Br10O,23,959.171,11.104,Other
+S=C(NC1CCCCC1)NC1CCCCC1,"N,N'-Dicyclohexylthiourea",1212-29-9,0.0,C13H24N2S,16,240.416,3.116,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCC(=O)OCC(O)C1OCC(O)C1O,"Sorbitan, mono-(9Z)-9-octadecenoate",1338-43-8,1.0,C24H44O6,30,428.61,4.049,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCCCCCCO,Heptadecan-1-ol,1454-85-9,1.0,C17H36O,18,256.474,5.85,Alkyl_Aliphatic
+COC(=O)c1cccc(C(=O)OC)c1,Dimethyl isophthalate,1459-93-4,1.0,C10H10O4,14,194.186,1.26,Other
+NCc1cccc(CN)c1,"1,3-Benzenedimethanamine",1477-55-0,0.0,C8H12N2,10,136.198,0.604,Other
+CC1CCC(C(C)C)C(O)C1,Menthol,1490-04-6|2216-51-5,0.0,C10H20O,11,156.269,2.44,Other
+O=C1CCCCC1C1=CCCCC1,"Cyclohexanone, 2-(1-cyclohexen-1-yl)-",NOCAS_870879,0.0,C12H18O,13,178.275,3.246,Alkyl_Aliphatic
+Cc1cc(Cl)ccc1O,4-Chloro-2-methylphenol,1570-64-5,0.0,C7H7ClO,9,142.585,2.354,Other
+O=C1NC(=O)c2c(Cl)c(Cl)c(Cl)c(Cl)c21,"1H-Isoindole-1,3(2H)-dione, 4,5,6,7-tetrachloro-",1571-13-7,0.0,C8HCl4NO2,15,284.913,3.184,Other
+FC(F)=C(F)OC(F)(F)C(F)(F)C(F)(F)F,"Propane, 1,1,1,2,2,3,3-heptafluoro-3-[(trifluoroethenyl)oxy]-",1623-05-8,0.0,C5F10O,16,266.034,3.828,PFAS
+CCCCCCCCCCCC[N+](C)(C)[O-],"N,N-Dimethyldodecylamine-N-oxide",1643-20-5,1.0,C14H31NO,16,229.408,4.482,Surfactant_Ethox_Sulf
+N#CCCOCCC#N,"3,3'-Oxydipropionitrile",1656-48-0,1.0,C6H8N2O,9,124.143,0.83,Other
+CCCCCCCCCCCCSP(SCCCCCCCCCCCC)SCCCCCCCCCCCC,"Phosphorotrithious acid, tridodecyl ester",1656-63-9,0.0,C36H75PS3,40,635.171,16.176,Alkyl_Aliphatic
+N#Cc1cc(Br)c(O)c(Br)c1,Bromoxynil,1689-84-5,1.0,C7H3Br2NO,11,276.915,2.789,Other
+CCCCCCCC(=O)Oc1c(Br)cc(C#N)cc1Br,Bromoxynil octanoate,1689-99-2,1.0,C15H17Br2NO2,20,403.114,5.349,Alkyl_Aliphatic
+C=C(C)c1ccc(Cl)cc1,4-Chloro-alpha-methylstyrene,1712-70-5,0.0,C9H9Cl,10,152.624,3.373,Other
+OCc1ccc(Cl)cc1Cl,"2,4-Dichlorobenzyl alcohol",1777-82-8,1.0,C7H6Cl2O,10,177.03,2.486,Other
+CCCCCCCCc1ccc(O)cc1,4-Octylphenol,1806-26-4,0.0,C14H22O,15,206.329,4.295,Alkyl_Aliphatic
+CCN(CC)C(=O)CSc1ccc(Cl)nn1,Azintamide,1830-32-6,0.0,C10H14ClN3OS,16,259.762,2.09,Other
+O=[N+]([O-])c1ccc(Oc2c(Cl)cc(Cl)cc2Cl)cc1,Chlornitrofen,1836-77-7,0.0,C12H6Cl3NO3,19,318.543,5.347,Other
+CCCCCCCCOc1ccc(C(=O)c2ccccc2)c(O)c1,Octabenzone,1843-05-6,0.0,C21H26O3,24,326.436,5.363,Alkyl_Aliphatic
+COC(=O)c1c(Cl)c(Cl)c(C(=O)OC)c(Cl)c1Cl,Chlorthal-dimethyl,1861-32-1,0.0,C10H6Cl4O4,18,331.966,3.873,Other
+CCCCCCCCCCCCOS(=O)(=O)c1ccccc1,Dodecyl benzenesulfonate,121734-15-4,1.0,C18H30O3S,22,326.502,5.313,Surfactant_Ethox_Sulf
+N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl,Chlorothalonil,1897-45-6,1.0,C8Cl4N2,14,265.914,4.044,Other
+CCNc1nc(Cl)nc(NC(C)C)n1,Atrazine,1912-24-9,0.0,C8H14ClN5,14,215.688,1.777,Other
+CNC(=O)Oc1c(C(C)(C)C)cc(C)cc1C(C)(C)C,Terbucarb,1918-11-2,0.0,C17H27NO2,20,277.408,4.308,Other
+O=S(=O)(Cl)Cc1ccccc1,Benzenemethanesulfonyl chloride,1939-99-7,1.0,C7H7ClO2S,11,190.651,1.755,Other
+Oc1cc(Cl)c(Br)cc1Cl,"4-Bromo-2,5-dichlorophenol",1940-42-7,0.0,C6H3BrCl2O,10,241.899,3.462,Other
+CCc1nc(CC)nc(NS(=O)(=O)c2ccc(N)cc2)n1,Sulfasymazine,1984-94-7,0.0,C13H17N5O2S,21,307.379,1.379,Other
+CC(c1ccccc1)c1ccc(O)cc1,"Phenol, 4-(1-phenylethyl)-",NOCAS_862809,0.0,C14H14O,15,198.265,3.544,Other
+NC(=O)c1c(Cl)cccc1Cl,"2,6-Dichlorobenzamide",2008-58-4,0.0,C7H5Cl2NO,11,190.029,2.092,Other
+CNC(=O)Oc1ccc(N(C)C)c(C)c1,Aminocarb,2032-59-9,1.0,C11H16N2O2,15,208.261,1.779,Other
+C=Cc1cccc(Cl)c1,m-Chlorostyrene,2039-85-2,0.0,C8H7Cl,9,138.597,2.983,Other
+C=Cc1ccccc1Cl,2-Chlorostyrene,2039-87-4,0.0,C8H7Cl,9,138.597,2.983,Other
+Oc1c(Cl)cc(Cl)c2ccccc12,"1-Naphthalenol, 2,4-dichloro-",2050-76-2,0.0,C10H6Cl2O,13,213.063,3.852,Other
+CCCCCNCCCCC,N-pentylpentan-1-amine,2050-92-2,1.0,C10H23N,11,157.301,2.956,Alkyl_Aliphatic
+Clc1ccc(-c2ccccc2)cc1,4-Chlorobiphenyl,2051-62-9,1.0,C12H9Cl,13,188.657,4.007,Other
+Oc1ccc(Cl)cc1O,4-Chlorocatechol,2138-22-9,0.0,C6H5ClO2,9,144.557,1.751,Other
+CC(=O)c1ccccc1Cl,"Ethanone, 1-(2-chlorophenyl)-",2142-68-9,0.0,C8H7ClO,10,154.596,2.543,Other
+CC(C)COc1ccc2ccccc2c1,Isobutyl 2-naphthyl ether,2173-57-1,0.0,C14H16O,15,200.281,3.875,Other
+CCCCCCCCC#N,Octyl cyanide,2243-27-8,1.0,C9H17N,10,139.242,3.261,Alkyl_Aliphatic
+Nc1cccc2c(N)cccc12,"1,5-Naphthalenediamine",2243-62-1,0.0,C10H10N2,12,158.204,2.004,Other
+O=C(O)C1CC=CCC1C(=O)O,"4-Cyclohexene-1,2-dicarboxylic acid, cis-",NOCAS_861676,0.0,C8H10O4,12,170.164,0.738,Other
+CC(=O)CC(=O)Nc1ccc(C)cc1,"Butanamide, N-(4-methylphenyl)-3-oxo-",2415-85-2,1.0,C11H13NO2,14,191.23,1.913,Other
+CCCCOCC1CO1,Butyl glycidyl ether,2426-08-6,1.0,C7H14O2,9,130.187,1.202,Other
+CCCCCCCCOC(=O)CCCCCCCCC(=O)OCCCCCCCC,Dioctyl succinate,2432-87-3,1.0,C26H50O4,30,426.682,7.915,Alkyl_Aliphatic
+CCCCCCCCCCOCCCCCCCCCC,"Decane, 1,1'-oxybis-",2456-28-2,1.0,C20H42O,21,298.555,7.284,Alkyl_Aliphatic
+O=C1c2ccccc2C(=O)c2c1ccc1ccccc21,"7,12-Benz(a)anthraquinone",2498-66-0,0.0,C18H10O2,20,258.276,3.615,Other
+C=CC(=O)OCCCCCCCC,Octyl prop-2-enoate,2499-59-4,1.0,C11H20O2,13,184.279,3.076,Alkyl_Aliphatic
+COC(C)CCO,3-Methoxybutan-1-ol,2517-43-3,1.0,C5H12O2,7,104.149,0.404,Other
+C=COC(=O)CCl,"Acetic acid, 2-chloro-, ethenyl ester",2549-51-1,1.0,C4H5ClO2,7,120.535,0.912,Halogenated_Aliph
+CC(=O)CCc1ccccc1,Benzylacetone,2550-26-7,0.0,C10H12O,11,148.205,2.208,Other
+CCOC(=O)C(SP(=S)(OC)OC)c1ccccc1,Phenthoate,2597-03-7,0.0,C12H17O4PS2,19,320.372,3.541,Other
+CCCCCCCCCCCCCCCCOC(=O)CCCCCCCCCCCCC,Cetyl myristate,2599-01-1,1.0,C30H60O2,32,452.808,10.712,Alkyl_Aliphatic
+CCNc1nc(NCC)[nH]c(=O)n1,"1,3,5-Triazin-2(1H)-one, 4,6-bis(ethylamino)-",2599-11-3,0.0,C7H13N5O,13,183.215,0.028,Other
+CCCCCC1C(=O)CCC1CC(=O)OC,"Methyl dihydrojasmonate, (+-)-trans-",24851-98-7,1.0,C13H22O3,16,226.316,2.725,Alkyl_Aliphatic
+CNC(=O)Oc1ccccc1C(C)C,Isoprocarb,2631-40-5,0.0,C11H15NO2,14,193.246,2.528,Other
+CNC(=O)Oc1cc(C)cc(C)c1,XMC,2655-14-3,0.0,C10H13NO2,13,179.219,2.022,Other
+CC(O)(P(=O)(O)O)P(=O)(O)O,Etidronic acid,2809-21-4,1.0,C2H8O7P2,11,206.027,-0.992,Other
+Cc1cc(=O)nc(C(C)C)[nH]1,2-Isopropyl-6-methyl-4-pyrimidone,2814-20-2,0.0,C8H12N2O,11,152.197,1.202,Other
+CCCCCCCCCCCCCCCCCCS,1-Octadecanethiol,2885-00-9,0.0,C18H38S,19,286.569,7.178,Alkyl_Aliphatic
+COC(=O)CCS,Methyl 3-sulfanylpropanoate,2935-90-2,1.0,C4H8O2S,7,120.173,0.479,Other
+CCCCC(CCCC)c1ccncc1,4-(1-Butylpentyl)pyridine,2961-47-9,1.0,C14H23N,15,205.345,4.546,Other
+NC(=O)c1ccc([N+](=O)[O-])cc1Cl,2-Chloro-4-nitrobenzamide,3011-89-0,1.0,C7H5ClN2O3,13,200.581,1.347,Other
+CCCCCCCCC(=O)N(CCO)CCO,"Nonanamide, N,N-bis(2-hydroxyethyl)-",3077-37-0,1.0,C13H27NO3,17,245.363,1.55,Alkyl_Aliphatic
+BrC1CCC(Br)C(Br)CCC(Br)C(Br)CCC1Br,"1,2,5,6,9,10-Hexabromocyclododecane",3194-55-6,0.0,C12H18Br6,18,641.7,6.922,Halogenated_Aliph
+BrCC(CBr)(CBr)CBr,"Propane, 1,3-dibromo-2,2-bis(bromomethyl)-",3229-00-3,0.0,C5H8Br4,9,387.735,3.552,Halogenated_Aliph
+OCC(CO)(CBr)CBr,"2,2-Bis(bromomethyl)-1,3-propanediol",3296-90-0,0.0,C5H10Br2O2,9,261.941,0.747,Halogenated_Aliph
+CCCCC(CC)COC(=O)c1ccc(C(=O)OCC(CC)CCCC)c(C(=O)OCC(CC)CCCC)c1,Tris(2-ethylhexyl) trimellitate,3319-31-1,0.0,C33H54O6,39,546.789,8.806,Other
+CC(=O)Nc1ccc(-c2ccc(N)cc2)cc1,N-Acetylbenzidine,3366-61-8,0.0,C14H14N2O,17,226.279,2.894,Other
+Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,Triclosan,3380-34-5,0.0,C12H7Cl3O2,17,289.545,5.145,Other
+CC1=CCC2C(=O)OC(=O)C2C1,"3a,4,7,7a-Tetrahydro-5-methyl-1,3-isobenzofurandione",3425-89-6,0.0,C9H10O3,12,166.176,1.042,Other
+C=Cc1ccc(CC)cc1,4-Ethylstyrene,3454-07-7,0.0,C10H12,10,132.206,2.892,Other
+C#CC(C)(O)CC,3-Methyl-1-pentyn-3-ol,77-75-8,1.0,C6H10O,7,98.145,0.781,Other
+CCC(C)c1ccccc1OC(=O)NC,Fenobucarb,3766-81-2,0.0,C12H17NO2,15,207.273,2.918,Other
+CCCCCCCCCCCCCCCCCCOP1OCC2(CO1)COP(OCCCCCCCCCCCCCCCCCC)OC2,"2,4,8,10-Tetraoxa-3,9-diphosphaspiro[5.5]undecane, 3,9-bis(octadecyloxy)-",3806-34-6,1.0,C41H82O6P2,49,733.049,15.076,Alkyl_Aliphatic
+O=C(O)c1ccc(O)c(Cl)c1,3-Chloro-4-hydroxybenzoate,3964-58-7,0.0,C7H5ClO3,11,172.567,1.744,Other
+BrCCCCCCCCCCBr,"Decane, 1,10-dibromo-",4101-68-2,0.0,C10H20Br2,12,300.078,4.897,Halogenated_Aliph
+CCCCCCCCCCCCCCCCOCCCCCCCCCCCCCCCC,Dicetyl ether,4113-12-6,0.0,C32H66O,33,466.879,11.966,Alkyl_Aliphatic
+CC(C)(c1cc(Br)c(OCCO)c(Br)c1)c1cc(Br)c(OCCO)c(Br)c1,Tetrabromobisphenol A bis(2-hydroxyethyl) ether,4162-45-2,0.0,C19H20Br4O4,27,631.981,5.805,Other
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Tetracontane,4181-95-7,1.0,C40H82,40,563.096,15.85,Alkyl_Aliphatic
+CC(c1ccccc1)c1ccccc1O,"Phenol, 2-(1-phenylethyl)-",26857-99-8,0.0,C14H14O,15,198.265,3.544,Other
+CC(CC(C)(C)C)CC(C)(C)CC(C)(C)C,"2,2,4,4,6,8,8-Heptamethylnonane",4390-04-9,0.0,C16H34,16,226.448,5.911,Other
+CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C,"2,2'-Azobis(2,4-dimethylvaleronitrile)",4419-11-8,0.0,C14H24N4,18,248.374,4.095,Other
+COC(C)CCOC(C)=O,3-Methoxybutyl acetate,4435-53-4,1.0,C7H14O3,10,146.186,0.974,Other
+O=C(O)c1cccc(Cl)n1,6-Chloro-2-picolinic acid,4684-94-0,0.0,C6H4ClNO2,10,157.556,1.433,Other
+OCCN1CN(CCO)CN(CCO)C1,"1,3,5-Triazine-1,3,5(2H,4H,6H)-triethanol",4719-04-4,1.0,C9H21N3O3,15,219.285,-2.245,Other
+CCCN(CCC)c1c([N+](=O)[O-])cc(S(C)(=O)=O)cc1[N+](=O)[O-],Nitralin,4726-14-1,0.0,C13H19N3O6S,23,345.377,2.533,Other
+C1=CCCC=CCCC=CCC1,"1,5,9-Cyclododecatriene",4904-61-4,0.0,C12H18,12,162.276,4.009,Other
+C1=CCC(c2ccccc2)CC1,4-Phenyl-1-cyclohexene,4994-16-5,1.0,C12H14,12,158.244,3.51,Other
+O=[N+]([O-])c1cc(S(=O)(=O)Nc2ccccc2)ccc1Nc1ccccc1,C.I.Disperse Yellow 42,5124-25-4,0.0,C18H15N3O4S,26,369.402,4.139,Other
+CC1=C(C(=O)Nc2ccccc2)SCCO1,Carboxin,5234-68-4,1.0,C12H13NO2S,16,235.308,2.62,Other
+Cc1ccc(Cl)cc1O,5-Chloro-o-cresol,5306-98-9,0.0,C7H7ClO,9,142.585,2.354,Other
+CC1C=CCC2C(=O)OC(=O)C12,"3a,4,7,7a-Tetrahydro-4-methyl-1,3-isobenzofurandione",5333-84-6,0.0,C9H10O3,12,166.176,0.898,Other
+Cc1ccc([N+](=O)[O-])cc1O,"Phenol, 2-methyl-5-nitro-",5428-54-6,0.0,C7H7NO3,11,153.137,1.609,Other
+CCC(C)c1cccc(C(C)CC)c1O,"2,6-Di(butan-2-yl)phenol",5510-99-6,0.0,C14H22O,15,206.329,4.419,Other
+O=S(=O)(O)CCN1CCN(CCS(=O)(=O)O)CC1,"1,4-Piperazinediethanesulfonic acid",5625-37-6,0.0,C8H18N2O6S2,18,302.374,-1.62,Surfactant_Ethox_Sulf
+Cc1[nH]c(=O)n(C(C)(C)C)c(=O)c1Cl,Terbacil,5902-51-2,0.0,C9H13ClN2O2,14,216.668,1.253,Other
+C=C(Cl)CO,2-Chloro-2-propen-1-ol,5976-47-6,1.0,C3H5ClO,5,92.525,0.731,Other
+CCCC(C)O,Pentan-2-ol,6032-29-7,1.0,C5H12O,6,88.15,1.167,Other
+O=C(O)c1ccc(Sc2ccccc2)cc1,4-(Phenylthio)benzoic acid,6310-24-3,1.0,C13H10O2S,16,230.288,3.536,Other
+CC1CC(C)(C)CC(OOC(C)(C)C)(OOC(C)(C)C)C1,"1,1-Bis(tert-butylperoxy)-3,3,5-trimethylcyclohexane",6731-36-8,0.0,C17H34O4,21,302.455,5.022,Other
+O=C(O)CC(O)C(=O)O,Malic acid,6915-15-7,1.0,C4H6O5,9,134.087,-1.093,Other
+Cc1cc(N)ccc1Cl,4-Chloro-3-methylaniline,7149-75-9,0.0,C7H8ClN,9,141.601,2.231,Other
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Heptatriacontane,7194-84-5,1.0,C37H76,37,521.015,14.68,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Octatriacontane,7194-85-6,1.0,C38H78,38,535.042,15.07,Alkyl_Aliphatic
+CCC(=O)CC(=O)CC,"3,5-Heptanedione",7424-54-6,1.0,C7H12O2,9,128.171,1.335,Other
+C=Cc1cccc(CC)c1,"Benzene, 1-ethenyl-3-ethyl-",7525-62-4,0.0,C10H12,10,132.206,2.892,Other
+CCCCCCCCCCCCCC(=O)N(CCO)CCO,"N,N-Bis(2-hydroxyethyl)tetradecamide",7545-23-5,1.0,C18H37NO3,22,315.498,3.501,Alkyl_Aliphatic
+CC(O)(CCO)CCO,"1,3,5-Pentanetriol, 3-methyl-",7564-64-9,0.0,C6H14O3,9,134.175,-0.498,Other
+CCN1CN(CC)CN(CC)C1,"1,3,5-Triethylhexahydro-s-triazine",7779-27-3,1.0,C9H21N3,12,171.288,0.838,Other
+CCOC(=O)c1cccc(O)c1,Ethyl 3-hydroxybenzoate,7781-98-8,1.0,C9H10O3,12,166.176,1.569,Other
+CC(C)(N)Cc1ccccc1Cl,Clortermine,10389-73-8,0.0,C10H14ClN,12,183.682,2.62,Other
+CNc1ccc(C(=O)O)cc1,"Benzoic acid, 4-(methylamino)-",10541-83-0,0.0,C8H9NO2,11,151.165,1.426,Other
+COC(=O)Nc1nc2ccccc2[nH]1,Carbendazim,10605-21-7,0.0,C9H9N3O2,14,191.19,1.741,Other
+Clc1ccccc1-c1ccccc1Cl,"2,2'-Dichlorobiphenyl",13029-08-8,0.0,C12H8Cl2,14,223.102,4.66,Other
+ClCC(Cl)(Cl)CCl,"1,2,2,3-Tetrachloropropane",13116-53-5,0.0,C3H4Cl4,7,181.877,2.638,Halogenated_Aliph
+CCCCC(CC)CN1C(=O)C2C(C1=O)C1(C(C)C)C=CC2(C)CC1,"N-(2-Ethylhexyl)-1-isopropyl-4-methylbiclyclo[2:2:2]oct-5-ene-2,3-dicarboximide",13358-11-7,0.0,C22H35NO2,25,345.527,4.816,Other
+ClC1=C(Cl)C2(Cl)C3CCC4C(CCC3C1(Cl)C2(Cl)Cl)C1(Cl)C(Cl)=C(Cl)C4(Cl)C1(Cl)Cl,"1,4:7,10-Dimethanodibenzo[a,e]cyclooctene, 1,2,3,4,7,8,9,10,13,13,14,14-dodecachloro-1,4,4a,5,6,6a,7,10,10a,11,12,12a-dodecahydro-",13560-89-9,0.0,C18H12Cl12,30,653.73,9.716,Halogenated_Aliph
+CCC(C)OC(=O)CC(C)=O,"BUTANOIC ACID, 3-OXO-, 1-METHYLPROPYL ESTER",13562-76-0,1.0,C8H14O3,11,158.197,1.307,Other
+Brc1c(Br)c(Br)c(-c2c(Br)c(Br)c(Br)c(Br)c2Br)c(Br)c1Br,"1,1'-Biphenyl, 2,2',3,3',4,4',5,5',6,6'-decabromo-",13654-09-6,0.0,C12Br10,22,943.172,10.979,Other
+O=P(OC(CCl)CCl)(OC(CCl)CCl)OC(CCl)CCl,TDCPP,13674-87-8,0.0,C9H15Cl6O4P,20,430.907,4.683,Halogenated_Aliph
+Cc1c(Cl)cccc1Nc1ccccc1C(=O)O,Tolfenamic acid,13710-19-5,0.0,C14H12ClNO2,18,261.708,4.09,Other
+CCCCCc1ccc2c(c1)C(=O)c1ccccc1C2=O,"9,10-Anthracenedione, 2-pentyl-",13936-21-5,0.0,C19H18O2,21,278.351,4.195,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Tetratriacontane,14167-59-0,1.0,C34H70,34,478.934,13.509,Alkyl_Aliphatic
+CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,Phoxim,14816-18-3,0.0,C12H15N2O3PS,19,298.304,3.228,Other
+ClC(Cl)C(Cl)C(Cl)Cl,"Propane, 1,1,2,3,3-pentachloro-",15104-61-7,0.0,C3H3Cl5,8,216.322,3.201,Halogenated_Aliph
+CCc1cccc(CC)c1N(COC)C(=O)CCl,Alachlor,15972-60-8,0.0,C14H20ClNO2,18,269.772,2.987,Halogenated_Aliph
+Clc1cnc(Cl)c(Cl)c1,"Pyridine, 2,3,5-trichloro-",16063-70-0,0.0,C5H2Cl3N,9,182.437,3.042,Other
+CC(=O)Oc1cccc2cc3cccc(OC(C)=O)c3c(OC(C)=O)c12,Anthralin triacetate,16203-97-7,0.0,C20H16O6,26,352.342,3.769,Other
+CCCCCCCCc1ccc(N)cc1,4-Octylaniline,16245-79-7,1.0,C14H23N,15,205.345,4.172,Alkyl_Aliphatic
+O=c1[nH]cccc1O,3-Hydroxy-2-pyridone,16867-04-2,0.0,C5H5NO2,8,111.1,0.08,Other
+COC(=O)C(C)Cl,"Propanoic acid, 2-chloro-, methyl ester",NOCAS_864786,1.0,C4H7ClO2,7,122.551,0.787,Halogenated_Aliph
+CCCN(CCC)c1c([N+](=O)[O-])cc(S(N)(=O)=O)cc1[N+](=O)[O-],Oryzalin,19044-88-3,0.0,C12H18N4O6S,23,346.365,1.777,Other
+CC1CCC2C(=O)OC(=O)C2C1,"4-Methyl-1,2-cyclohexanedicarboxylic anhydride",19438-60-9,0.0,C9H12O3,12,168.192,1.122,Other
+O=C1c2c(O)ccc(Nc3ccccc3)c2C(=O)c2c([N+](=O)[O-])ccc(O)c21,"1-Anilino-4,5-dihydroxy-8-nitroanthraquinone",20241-76-3,0.0,C20H12N2O6,28,376.324,3.525,Other
+O=C(CBr)OCC=CCOC(=O)CBr,"1,4-Bis(bromoacetoxy)-2-butene",20679-58-7,1.0,C8H10Br2O4,14,329.972,1.419,Halogenated_Aliph
+N#CSCSc1nc2ccccc2s1,2-(Thiocyanomethylthio)benzothiazole,21564-17-0,0.0,C9H6N2S3,14,238.362,3.56,Other
+CC(C)(C)OC(=O)OC(=O)OC(C)(C)C,Di-tert-butyl dicarbonate,24424-99-5,1.0,C10H18O5,15,218.249,2.873,Other
+CC(C)CCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC(C)C,bis(8-Methylnonyl) phthalate,26761-40-0,1.0,C28H46O4,32,446.672,7.993,Alkyl_Aliphatic
+CCC(=O)Nc1cc(N(CCOC(C)=O)CCOC(C)=O)ccc1N=Nc1ccc([N+](=O)[O-])cc1Cl,Disperse Red 167,26850-12-4,0.0,C23H26ClN5O7,36,519.942,4.945,Other
+CCCCCCCCCCCCCCCCCCC#N,"Nitriles, C16-22",28623-46-3,1.0,C19H37N,20,279.512,7.162,Alkyl_Aliphatic
+COP(=O)(NC(C)=O)SC,Acephate,30560-19-1,1.0,C4H10NO3PS,10,183.169,1.24,Other
+CC(C)(O)CCCC1=CCC(C=O)CC1,4-(4-Hydroxy-4-methylpentyl)cyclohex-3-ene-1-carbaldehyde,31906-04-4,1.0,C13H22O2,15,210.317,2.853,Other
+C=C(C)C(=O)OCCCCCCCCCCCCCCCCCC,Stearyl methacrylate,32360-05-7,1.0,C22H42O2,24,338.576,7.367,Alkyl_Aliphatic
+CN(O)CCO,2-(Hydroxymethylamino)ethanol,34375-28-5,1.0,C3H9NO2,6,91.11,-0.7,Other
+CP(=O)(O)CCC(N)C(=O)O,Glufosinate,51276-47-2,1.0,C5H12NO4P,11,181.128,-0.311,Other
+Clc1ccc(Cl)c(-c2cc(Cl)ccc2Cl)c1,"2,2',5,5'-Tetrachlorobiphenyl",35693-99-3,0.0,C12H6Cl4,16,291.992,5.967,Other
+COC(=O)Nc1cccc(C)c1,"Carbamic acid, (3-methylphenyl)-, methyl ester",39076-18-1,1.0,C9H11NO2,12,165.192,2.173,Other
+O=Cc1cccc(Oc2ccccc2)c1,3-Phenoxybenzaldehyde,39515-51-0,0.0,C13H10O2,15,198.221,3.291,Other
+N#CCCN(CCOC(=O)c1ccccc1)c1ccc(N=Nc2ccc([N+](=O)[O-])cc2)cc1,"Propanenitrile, 3-[[2-(benzoyloxy)ethyl][4-[(4-nitrophenyl)azo]phenyl]amino]-",40690-89-9,0.0,C24H21N5O4,33,443.463,5.587,Other
+O=C(Nc1cccc(N(CCO)CCO)c1)c1ccccc1,"Benzamide, N-[3-[bis(2-hydroxyethyl)amino]phenyl]-",43051-46-3,0.0,C17H20N2O3,22,300.358,1.73,Other
+CCCCCCCCCCCCCCCCCCC1CC(=O)OC1=O,Octadecyl succinic anhydride,47458-32-2,0.0,C22H40O3,25,352.559,6.728,Alkyl_Aliphatic
+COC(=O)C(C)Oc1ccc(Oc2ccc(Cl)cc2Cl)cc1,Diclofop-methyl,51338-27-3,1.0,C16H14Cl2O4,22,341.19,4.726,Other
+CN(C)C(=O)Nc1cc(C(C)(C)C)on1,Isouron,55861-78-4,1.0,C10H17N3O2,15,211.265,2.066,Other
+COc1c(O)cc(Cl)c(Cl)c1Cl,"3,4,5-Trichloro-2-methoxyphenol",57057-83-7,0.0,C7H5Cl3O2,12,227.474,3.361,Other
+COCC(=O)N(c1c(C)cccc1C)C(C)C(=O)OC,Metalaxyl,57837-19-1,0.0,C15H21NO4,20,279.336,1.844,Other
+Cn1cc(-c2ccccc2)c(=O)c(-c2cccc(C(F)(F)F)c2)c1,Fluridone,59756-60-4,0.0,C19H14F3NO,24,329.321,4.738,Other
+CCCCCCCCCCCCCOP(Oc1ccccc1)Oc1ccccc1,Diphenyl tridecyl phosphite,60628-17-3,0.0,C25H37O3P,29,416.542,8.699,Alkyl_Aliphatic
+Cc1cc(C)c(N)c(Cl)c1,"2-Chloro-4,6-dimethylaniline",63133-82-4,0.0,C8H10ClN,10,155.628,2.539,Other
+NCCc1ccc(Br)cc1,p-Bromophenethylamine,73918-56-6,1.0,C8H10BrN,10,200.079,1.95,Other
+CC(C)C1(C)N=C(c2nc3ccccc3cc2C(=O)O)NC1=O,Imazaquin,81335-37-7,0.0,C17H17N3O3,23,311.341,2.224,Other
+O=C(O)CSc1ncccn1,(Pyrimidin-2-ylthio)acetic acid,88768-45-0,1.0,C6H6N2O2S,11,170.193,0.653,Other
+Oc1ccccc1-n1nc2ccccc2n1,2-(2H-Benzotriazol-2-yl)-phenol,NOCAS_877078,0.0,C12H9N3O,16,211.224,2.126,Other
+C#CCCOC1CCCCO1,2-(3-Butynyloxy)tetrahydro-2H-pyran,NOCAS_875820,1.0,C9H14O2,11,154.209,1.553,Alkyl_Aliphatic
+Nc1c(Br)cc2c(c1Br)Cc1ccccc1-2,"2-Amino-1,3-dibromofluorene",3405-09-2,0.0,C13H9Br2N,16,339.03,4.365,Other
+CCCCCCCCCCc1ccc(O)c(CN=O)c1,2-Hydroxy-5-decylbenzaldehyde oxime,NOCAS_878232,1.0,C17H27NO2,20,277.408,5.342,Alkyl_Aliphatic
+CCCCC1CCC(O)C(OC)C1,2-Methoxy-4-butylcyclohexanol,NOCAS_874269,1.0,C11H22O2,13,186.295,2.353,Other
+Cc1cc(C(=O)C(F)(F)F)ccc1Cl,"4'-Chloro-3'-methyl-2,2,2-trifluoroacetophenone",286017-71-8,0.0,C9H6ClF3O,14,222.593,3.393,Other
+Cc1ccc(C#N)c(O)n1,"3-Pyridinecarbonitrile, 1,2-dihydro-6-methyl-2-oxo-",4241-27-4,1.0,C7H6N2O,10,134.138,0.967,Other
+C=C1COC2(OCCCO2)OC1,"1,5,7,11-Tetraoxaspiro[5.5]undecane, 3-methylene-",57516-73-1,0.0,C8H12O4,12,172.18,0.638,Other
+CC(=O)c1ccc(-n2ccnc2)cc1,Ro 22-3581,10041-06-2,1.0,C11H10N2O,14,186.214,2.075,Other
+CC(=O)OCc1cnc(N)c(C#N)n1,5-Acetoxymethyl-2-amino-3-cyanopyrazine,NOCAS_879385,1.0,C8H8N4O2,14,192.178,-0.006,Other
+O=C(O)CCCCC[N+](=O)[O-],6-Nitrohexanoic acid,10269-96-2,1.0,C6H11NO4,11,161.157,0.908,Alkyl_Aliphatic
+CC=C(C(=O)OC)C(=O)OC,Dimethyl ethylidenemalonate,17041-60-0,1.0,C7H10O4,11,158.153,0.279,Other
+CCCCCN1C(=O)c2ccc([N+](=O)[O-])cc2C1=O,N-Pentyl-4-nitrophthalimide,NOCAS_877178,1.0,C13H14N2O4,19,262.265,2.381,Alkyl_Aliphatic
+CCCOC(=O)N1CCNCC1,PUBCHEM_22393735,37008-22-3,1.0,C8H16N2O2,12,172.228,0.438,Other
+CCOC(=O)c1ccc(-c2ccc(C(=O)OCC)c(C(=O)OCC)c2)cc1C(=O)OCC,"Tetraethyl biphenyl-3,3',4,4'-tetracarboxylate",BioUlt-30-3,1.0,C24H26O8,32,442.464,4.06,Other
+BrC(Br)c1ccccc1OCC1CO1,NOCAS_865529,NOCAS_865529,0.0,C10H10Br2O2,14,321.996,3.253,Halogenated_Aliph
+BrC1CCC(Br)C(Br)CCC1Br,Tetrabromocyclooctane,3194-57-8,0.0,C8H12Br4,12,427.8,4.614,Halogenated_Aliph
+BrCCCBr,"1,3-Dibromopropane",109-64-8,0.0,C3H6Br2,5,201.889,2.166,Halogenated_Aliph
+Brc1cc(Br)c(Br)c(Oc2ccc(Br)c(Br)c2Br)c1,Hexabromodiphenyl ether,36483-60-0,0.0,C12H4Br6O,19,643.587,8.054,Other
+Brc1ccc(-c2ccccc2)cc1,4-Bromobiphenyl,92-66-0,1.0,C12H9Br,13,233.108,4.116,Other
+C(CCOCC1CO1)COCC1CO1,"1,4-Butanediol diglycidyl ether",2425-79-8,0.0,C10H18O4,14,202.25,0.597,Alkyl_Aliphatic
+c1ccc(COP(OCc2ccccc2)OCc2ccccc2)cc1,15205-57-9,15205-57-9,1.0,C21H21O3P,25,352.37,5.864,Other
+C1CC2OC2CC1C1CO1,4-Vinyl-1-cyclohexene dioxide,106-87-6,0.0,C8H12O2,10,140.182,0.953,Other
+C1=CC(c2ccc(C3CC=CCC3)cc2)CCC1,"Terphenyl, hydrogenated",61788-32-7,0.0,C18H22,18,238.374,5.334,Other
+C1=CCCC=CCC1,"1,5-Cyclooctadiene",111-78-4,0.0,C8H12,8,108.184,2.673,Other
+C1=CCCCC1,Cyclohexene,110-83-8,0.0,C6H10,6,82.146,2.117,Alkyl_Aliphatic
+c1ccc2sc(SN(C3CCCCC3)C3CCCCC3)nc2c1,"N,N-Dicyclohexyl-2-benzothiazolesulfenamide",4979-32-2,0.0,C19H26N2S2,23,346.565,6.271,Alkyl_Aliphatic
+C1CCC2=NCCCN2CC1,"1,8-Diazabicyclo[5.4.0]undec-7-ene",6674-22-2,0.0,C9H16N2,11,152.241,1.665,Alkyl_Aliphatic
+C1CN2CCN1CC2,"1,4-Diazabicyclo[2.2.2]octane",280-57-9,0.0,C6H12N2,8,112.176,-0.382,Other
+C1CO1,Ethylene oxide,75-21-8,1.0,C2H4O,3,44.053,0.017,Other
+C1CN(SSN2CCOCC2)CCO1,"4,4'-Dithiodimorpholine",103-34-4,0.0,C8H16N2O2S2,14,236.362,0.862,Other
+C=C(CC(=O)O)C(=O)O,Methylenebutanedioic acid,97-65-4,1.0,C5H6O4,9,130.099,0.102,Other
+C=CC(=O)OCC(CO)(COC(=O)C=C)COC(=O)C=C,Pentaerythritol triacrylate,3524-68-3,0.0,C14H18O7,21,298.291,0.153,Other
+C=CC1CCC(O)C(O)C1,106-86-5,106-86-5,0.0,C8H14O2,10,142.198,0.694,Other
+C=CCCCCCCCCCCCCCCCCCCCCC(=O)O,22-Tricosenoic acid,65119-95-1,1.0,C23H44O2,25,352.603,8.059,Alkyl_Aliphatic
+C=CCn1c(=O)n(CC=C)c(=O)n(CC=C)c1=O,Triallyl isocyanurate,1025-15-6,0.0,C12H15N3O3,18,249.27,-0.27,Other
+C=CCOC1=NS(=O)(=O)c2ccccc21,Probenazole,27605-76-1,0.0,C10H9NO3S,15,223.253,1.338,Other
+C=CCc1ccccc1O,2-Allylphenol,1745-81-9,1.0,C9H10O,10,134.178,2.121,Other
+C=Cc1ccc(CCl)cc1,"Benzene, 1-(chloromethyl)-4-ethenyl-",1592-20-7,0.0,C9H9Cl,10,152.624,3.068,Halogenated_Aliph
+C=Cc1ccccc1C=C,91-14-5,91-14-5,0.0,C10H10,10,130.19,2.973,Other
+C=C(C)C#N,Methacrylonitrile,126-98-7,1.0,C4H5N,5,67.091,1.086,Other
+C=C(C)C(=O)OC(C)(C)C,tert-Butyl methacrylate,585-07-9,0.0,C8H14O2,10,142.198,1.904,Other
+C=C(C)C(=O)OCC(C)O,2-Hydroxypropyl 2-methylacrylate,923-26-2,1.0,C7H12O3,10,144.17,0.486,Other
+C=C(C)C(=O)OCC(CC)CCCC,2-Ethylhexyl methacrylate,688-84-6,1.0,C12H22O2,14,198.306,3.322,Other
+C=C(C)C(=O)OCCCC,Butyl methacrylate,97-88-1,1.0,C8H14O2,10,142.198,1.906,Other
+C=C(C)C(=O)OCCN(CC)CC,2-(Diethylamino)ethyl methacrylate,105-16-8,1.0,C10H19NO2,13,185.267,1.448,Other
+C=C(C)C(=O)OCCOCCOC(=O)C(=C)C,Di(ethylene glycol) dimethacrylate,2358-84-1,1.0,C12H18O5,17,242.271,1.242,Surfactant_Ethox_Sulf
+C=C(C)C(=O)OCc1ccccc1,Benzyl methacrylate,2495-37-6,1.0,C11H12O2,13,176.215,2.306,Other
+C=C(C)c1ccc(O)cc1,4286-23-1,4286-23-1,0.0,C9H10O,10,134.178,2.425,Other
+COc1cc(NC(=O)C(N=Nc2ccc(-c3ccc(N=NC(C(C)=O)C(=O)Nc4cc(OC)c(Cl)cc4OC)c(Cl)c3)cc2Cl)C(C)=O)c(OC)cc1Cl,C.I. Pigment Yellow 83,NOCAS_859915,0.0,C36H32Cl4N6O8,54,818.498,9.362,Other
+CC(=O)C(N=Nc1ccc(-c2ccc(N=NC(C(C)=O)C(=O)Nc3ccccc3C)c(Cl)c2)cc1Cl)C(=O)Nc1ccccc1C,"Butanamide, 2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[N-(2-methylphenyl)-3-oxo-",NOCAS_859909,0.0,C34H30Cl2N6O4,46,657.558,8.637,Other
+COc1cc(NC(=O)CC(C)=O)c(OC)cc1Cl,"N-(4-Chloro-2,5-dimethoxyphenyl)-3-oxobutanamide",4433-79-8,0.0,C12H14ClNO4,18,271.7,2.275,Other
+CC(=O)CC(=O)Nc1ccc(C)cc1C,"N-(2,4-Dimethylphenyl)-3-oxobutanamide",97-36-9,0.0,C12H15NO2,15,205.257,2.221,Other
+CC(=O)CC(=O)Nc1ccccc1,Acetoacetanilide,102-01-2,1.0,C10H11NO2,13,177.203,1.604,Other
+COC(=O)CC(C)=O,Methyl acetoacetate,105-45-3,1.0,C5H8O3,8,116.116,0.138,Other
+CC(=O)NC1C(O)OC(CO)C(O)C1O,2-Acetamido-2-deoxy-D-glucopyranose,NOCAS_859634,1.0,C8H15NO6,15,221.209,-3.078,Other
+COc1ccc(NC(C)=O)cc1N,N-(3-Amino-4-methoxyphenyl)acetamide,6375-47-9,0.0,C9H12N2O2,13,180.207,1.236,Other
+CC(=O)OCCN(CCOC(C)=O)c1ccc(N=Nc2nc3ccc(Cl)cc3s2)c(NC(=O)c2ccccc2)c1,26630-87-5,26630-87-5,0.0,C28H26ClN5O5S,40,580.066,6.55,Other
+CC(=O)OOC(C)(C)C,tert-Butyl peroxyacetate,107-71-1,0.0,C6H12O3,9,132.159,1.28,Other
+CC(Br)(CBr)COc1c(Br)cc(Br)cc1Br,36065-30-2,36065-30-2,0.0,C10H9Br5O,16,544.701,5.901,Halogenated_Aliph
+CC(C)(C)N,tert-Butylamine,75-64-9,0.0,C4H11N,5,73.139,0.744,Other
+CC(C)(C)NCCO,2-(tert-Butylamino)ethanol,4620-70-6,0.0,C6H15NO,8,117.192,0.367,Other
+CC(C)(C)OCCO,"Ethanol, 2-(1,1-dimethylethoxy)-",7580-85-0,0.0,C6H14O2,8,118.176,0.794,Other
+CC(C)(C)OOC(=O)c1ccccc1,tert-Butyl perbenzoate,614-45-9,0.0,C11H14O3,14,194.23,2.574,Other
+CC(C)(C)OOC(C)(C)CCC(C)(C)OOC(C)(C)C,"2,5-Dimethyl-2,5-di-(tert-butylperoxy)hexane",78-63-7,0.0,C16H34O4,20,290.444,4.817,Other
+CC(C)(C)OOC(C)(C)c1ccc(C(C)(C)OOC(C)(C)C)cc1,Bis(t-butyl dioxyisopropyl)benzene,25155-25-3,0.0,C20H34O4,24,338.488,5.65,Other
+CC(C)(C)c1cc(CCC(=O)OCC(COC(=O)CCc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)(COC(=O)CCC2CC(C(C)(C)C)C(O)C(C(C)(C)C)C2)COC(=O)CCC2CC(C(C)(C)C)C(O)C(C(C)(C)C)C2)cc(C(C)(C)C)c1O,Irganox 1010,6683-19-8,0.0,C73H120O12,85,1189.751,15.764,Other
+CC(C)(C)c1cc(Cn2c(=O)n(Cc3cc(C(C)(C)C)c(O)c(C(C)(C)C)c3)c(=O)n(Cc3cc(C(C)(C)C)c(O)c(C(C)(C)C)c3)c2=O)cc(C(C)(C)C)c1O,"1,3,5-Triazine-2,4,6(1H,3H,5H)-trione, 1,3,5-tris[[3,5-bis(1,1-dimethylethyl)-4-hydroxyphenyl]methyl]-",27676-62-6,0.0,C48H69N3O6,57,784.095,9.218,Other
+Cc1c(Cc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)c(C)c(CC2CC(C(C)(C)C)C(O)C(C(C)(C)C)C2)c(C)c1Cc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1,Ionox 330,1709-70-2,0.0,C54H84O3,57,781.263,14.033,Other
+CC(C)(C)c1cc(C(=O)O)c(O)c(C(C)(C)C)c1,"Benzoic acid, 3,5-bis(1,1-dimethylethyl)-2-hydroxy-",19715-19-6,0.0,C15H22O3,18,250.338,3.685,Other
+CC(C)(C)c1cc(N=Nc2ccccc2[N+](=O)[O-])c(O)c(C(C)(C)C)c1,52184-14-2,52184-14-2,0.0,C20H25N3O3,26,355.438,6.311,Other
+CC(C)(C)c1cc(-n2nc3ccccc3n2)c(O)c(C(C)(C)C)c1,"2-Benzotriazol-2-yl-4,6-di-tert-butylphenol",3846-71-7,0.0,C20H25N3O,24,323.44,4.721,Other
+CC(C)(C)c1cccc(O)c1,3-tert-Butylphenol,585-34-2,0.0,C10H14O,11,150.221,2.69,Other
+CCC(Oc1ccc(C(C)(C)CC)cc1C(C)(C)CC)C(=O)Nc1ccc(NC(=O)C(F)(F)C(F)(F)C(F)(F)F)c(O)c1,346-10-1,346-10-1,0.0,C30H37F7N2O4,43,622.622,8.335,PFAS
+CCC(C)(C)c1ccc(O)c(C(C)(C)CC)c1,"2,4-Bis(2-methylbutan-2-yl)phenol",120-95-6,0.0,C16H26O,17,234.383,4.767,Other
+CC(C)(CO)COC(=O)C(C)(C)CO,"3-Hydroxy-2,2-dimethylpropyl 3-hydroxy-2,2-dimethylpropanoate",1115-20-4,0.0,C10H20O4,14,204.266,0.567,Other
+CC(C)(OO)c1ccccc1,Cumene hydroperoxide,80-15-9,0.0,C9H12O2,11,152.193,2.411,Other
+CC(C)(c1cc(Br)c(OCC(Br)CBr)c(Br)c1)c1cc(Br)c(OCC(Br)CBr)c(Br)c1,"Tetrabromobisphenol A-bis(2,3-dibromopropyl ether)",21850-44-2,0.0,C21H20Br8O2,31,943.621,10.137,Halogenated_Aliph
+CC(C)(c1ccc(OCCO)cc1)c1ccc(OCCO)cc1,"Ethanol, 2,2'-[(1-methylethylidene)bis(4,1-phenyleneoxy)]bis-",901-44-0,0.0,C19H24O4,23,316.397,2.755,Other
+CC(C)(c1ccccc1)c1ccc(O)cc1,4-Cumylphenol,599-64-4,0.0,C15H16O,16,212.292,3.718,Other
+CC1=CCC(=C(C)C)CC1,Terpinolene,586-62-9,1.0,C10H16,10,136.238,3.453,Other
+C=CCC1=C(C)C(OC(=O)C2C(C=C(C)C)C2(C)C)CC1=O,Allethrin,584-79-2,0.0,C19H26O3,22,302.414,4.002,Other
+CC(C)=CC1C(C(=O)OCN2C(=O)C3=C(CCCC3)C2=O)C1(C)C,Tetramethrin,7696-12-0,0.0,C19H25NO4,24,331.412,2.965,Alkyl_Aliphatic
+CC(=O)CCC=C(C)C,6-Methyl-5-hepten-2-one,110-93-0,1.0,C8H14O,9,126.199,2.322,Other
+CC(C)=NNC(N)=S,Acetone thiosemicarbazide,1752-30-3,0.0,C4H9N3S,8,131.204,0.215,Other
+CC(C)C(NC(N)=O)NC(N)=O,Isobutylidene diurea,6104-30-9,1.0,C6H14N4O2,12,174.204,-0.695,Other
+CC(C)C1=CC2C(C)CC1C1C(=O)OC(=O)C21,3733-79-7,3733-79-7,0.0,C14H18O3,17,234.295,2.17,Other
+CC(C)C1CCCc2ccccc21,26916-60-9,26916-60-9,0.0,C13H18,13,174.287,3.763,Other
+CC(C)C1NC(=O)NC1=O,16935-34-5,16935-34-5,0.0,C6H10N2O2,10,142.158,-0.15,Other
+CC(C)CC(C)Nc1ccc(Nc2ccccc2)cc1,"N-(1,3-Dimethylbutyl)-N'-phenyl-p-phenylenediamine",793-24-8,0.0,C18H24N2,20,268.404,5.277,Other
+C=CCC(C)C,4-Methyl-1-pentene,691-37-2,0.0,C6H12,6,84.162,2.218,Other
+CC(C)CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCC(C)C,20548-62-3,20548-62-3,1.0,C26H42O4,30,418.618,7.213,Alkyl_Aliphatic
+CC(C)OC(=O)Cl,Isopropyl chloroformate,108-23-6,0.0,C4H7ClO2,7,122.551,1.77,Other
+CC(C)OCCO,2-Isopropoxyethanol,109-59-1,0.0,C5H12O2,7,104.149,0.404,Other
+CC(C)Oc1cc(-n2nc(C(C)(C)C)oc2=O)c(Cl)cc1Cl,Oxadiazon,19666-30-9,0.0,C15H18Cl2N2O3,22,345.226,4.217,Other
+CC(C)c1ccc(N)cc1,Cumidine,99-88-7,0.0,C9H13N,10,135.21,2.392,Other
+CC(C)c1ccc(OP(=O)(Oc2ccc(C(C)C)cc2)Oc2ccc(C(C)C)cc2)cc1,2502-15-0,2502-15-0,0.0,C27H33O4P,32,452.531,8.702,Other
+CCC(C)NC(C)CC,NOCAS_870719,NOCAS_870719,0.0,C8H19N,9,129.247,2.173,Other
+CCC(C)c1ccc(OCC2CO2)cc1,67557-76-0,67557-76-0,0.0,C13H18O2,15,206.285,2.978,Other
+CC(CCO)CC(C)(C)C,"3,5,5-Trimethyl-1-hexanol",3452-97-9,0.0,C9H20O,10,144.258,2.441,Other
+CC(CCO)CCO,"3-Methyl-1,5-pentanediol",4457-71-0,1.0,C6H14O2,8,118.176,0.387,Other
+CC(O)CN(CCN(CC(C)O)CC(C)O)CC(C)O,"N,N,N',N'-Tetrakis(2-Hydroxypropyl)ethylenediamine",102-60-3,0.0,C14H32N2O4,20,292.42,-0.886,Other
+CC(O)COC(C)COC(C)CO,NOCAS_871342,NOCAS_871342,0.0,C9H20O4,13,192.255,0.17,Surfactant_Ethox_Sulf
+CC(c1ccccc1)c1ccc(O)c(C(C)c2ccccc2)c1C(C)c1ccccc1,25640-71-5,25640-71-5,0.0,C30H30O,31,406.569,7.848,Other
+CC1(OO)CCC2CC1C2(C)C,pinanylhydroperoxide,5405-84-5,0.0,C10H18O2,12,170.252,2.691,Other
+CC1(C)CC(N)CC(C)(CN)C1,Isophorone diamine,2855-13-2,0.0,C10H22N2,12,170.3,1.489,Other
+CC1(C)CC(O)CC(C)(C)N1,"2,2,6,6-Tetramethyl- 4-piperidinol",2403-88-5,0.0,C9H19NO,11,157.257,1.288,Other
+CCOc1ccc2c(c1)C(C)=CC(C)(C)N2,Ethoxyquin,91-53-2,0.0,C14H19NO,16,217.312,3.693,Other
+CC1=CC2CC1C1C(=O)OC(=O)C21,25134-21-8,25134-21-8,0.0,C10H10O3,13,178.187,0.898,Other
+CC1=CCC2CC1C2(C)C,alpha-Pinene,80-56-8,1.0,C10H16,10,136.238,2.999,Other
+CC1CC(=O)CC(C)(C)C1,"3,3,5-Trimethylcyclohexanone",873-94-9,0.0,C9H16O,10,140.226,2.402,Other
+CC1CC(CC2CCC(N)C(C)C2)CCC1N,"4,4'-Methylenebis(2-methylcyclohexanamine)",6864-37-5,0.0,C15H30N2,17,238.419,2.904,Other
+CC(=O)OC1CCCCC1C,NOCAS_863609,NOCAS_863609,1.0,C9H16O2,11,156.225,2.128,Alkyl_Aliphatic
+CC1OC(C)OC(C)OC(C)O1,Metaldehyde acetaldehyde tetramer,108-62-3,0.0,C8H16O4,12,176.212,1.45,Other
+C=CCC=CCC=CCC=CC,"1-Propene, tetramer",6842-15-5,0.0,C12H18,12,162.276,4.031,Other
+CCC(=O)OC(=O)CC,Propanoic anhydride,123-62-6,1.0,C6H10O3,9,130.143,0.876,Other
+C=COC(=O)CC,Vinyl propionate,105-38-4,1.0,C5H8O2,7,100.117,1.083,Other
+CCC(C)(C)c1ccccc1,tert-Pentylbenzene,2049-95-8,0.0,C11H16,11,148.249,3.374,Other
+CCC(C)OC(C)=O,Butan-2-yl acetate,105-46-4,1.0,C6H12O2,8,116.16,1.348,Other
+CCC(C)c1ccccc1O,2-(Butan-2-yl)phenol,89-72-5,0.0,C10H14O,11,150.221,2.906,Other
+CCC(CC)C(=O)O,2-Ethylbutyric acid,88-09-5,1.0,C6H12O2,8,116.16,1.507,Other
+CCC(CO)(CO)COCC(CC)(CO)CO,"2,2'-(Oxydimethanediyl)bis(2-ethylpropane-1,3-diol)",23235-61-2,0.0,C12H26O5,17,250.335,-0.235,Other
+CCC(N)(CO)CO,"2-Amino-2-ethyl-1,3-propanediol",115-70-8,0.0,C5H13NO2,8,119.164,-0.922,Other
+CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,Phenobarbital,50-06-6,0.0,C12H12N2O3,17,232.239,0.7,Other
+CCC1CCCCC1,Ethylcyclohexane,1678-91-7,0.0,C8H16,8,112.216,2.977,Alkyl_Aliphatic
+CCCC(C)C,2-Methylpentane,107-83-5,1.0,C6H14,6,86.178,2.443,Other
+CCCc1cc(=O)[nH]c(=S)[nH]1,6-Propyl-2-thiouracil,51-52-5,0.0,C7H10N2OS,11,170.237,1.385,Other
+CCCCC(CC)C(=O)OCC(COC(=O)C(CC)CCCC)OC(=O)C(CC)CCCC,NOCAS_864043,NOCAS_864043,1.0,C27H50O6,33,470.691,6.634,Other
+CCCCC(CC)C(=O)OCC(COC(=O)C(CC)CCCC)(COC(=O)C(CC)CCCC)COC(=O)C(CC)CCCC,NOCAS_864037,NOCAS_864037,0.0,C37H68O8,45,640.943,9.011,Other
+CCCCC(CC)COC(=O)CCC,25415-84-3,25415-84-3,1.0,C12H24O2,14,200.322,3.546,Other
+CCCCC(CC)COC(=O)CCCCCCCC(=O)OCC(CC)CCCC,Bis(2-ethylhexyl) nonanedioate,103-24-2,1.0,C25H48O4,29,412.655,7.236,Alkyl_Aliphatic
+CCCCC(CC)COP(=O)(O)CC(CC)CCCC,NOCAS_864536,NOCAS_864536,0.0,C16H35O3P,20,306.427,5.621,Other
+C=COC(=O)CCCCC,Vinyl hexanoate,3050-69-9,1.0,C8H14O2,10,142.198,2.253,Alkyl_Aliphatic
+CCCCCCC(C)Nc1ccc(Nc2ccccc2)cc1,"N-(1-Methylheptyl)-N'-phenyl-1,4-benzenediamine",15233-47-3,0.0,C20H28N2,22,296.458,6.201,Alkyl_Aliphatic
+CCCCCCCC(=O)OC,Isoamyl ether,544-01-4,0.0,C9H18O2,11,158.241,2.52,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCC(=O)OCC(O)CO,Glyceryl cis-9-octadecenoate,111-03-5,1.0,C21H40O4,25,356.547,4.92,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCCOC(=O)CCCCC(=O)OCCCCCCCCC=CCCCCCCCC,40677-77-8,40677-77-8,1.0,C42H78O4,46,647.082,13.708,Alkyl_Aliphatic
+CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)O,"1-Propanaminium, N-(carboxymethyl)-N,N-dimethyl-3-[(1-oxododecyl)amino]-, inner salt",4292-10-8,1.0,C19H39N2O3+,24,343.532,3.575,Surfactant_Ethox_Sulf
+CCCCCCCCCCCC(=O)OC,Methyl dodecanoate,111-82-0,1.0,C13H26O2,15,214.349,4.08,Alkyl_Aliphatic
+CCCCCCCCCCCC(=O)OCC(O)C1OCC(O)C1O,16287-68-6,16287-68-6,1.0,C18H34O6,24,346.464,1.932,Surfactant_Ethox_Sulf
+CCCCCCCCCCCC(=O)Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,Pentachlorophenyl laurate,3772-94-9,0.0,C18H23Cl5O2,25,448.645,8.78,Alkyl_Aliphatic
+CCCCCCCCCCCCCCOC(=O)CCCCCCCCCCCCC,Myristyl myristate,3234-85-3,1.0,C28H56O2,30,424.754,9.932,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCC(N)=O,Palmitamide,629-54-9,0.0,C16H33NO,18,255.446,4.953,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCBr,"Hexadecane,1-bromo-",112-82-3,1.0,C16H33Br,17,305.344,6.863,Halogenated_Aliph
+CCCCCCCCCCCCCCCCC=CC1CC(=O)OC1=O,28777-98-2,28777-98-2,0.0,C22H38O3,25,350.543,6.504,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCC(=O)OCC(O)C1OCC(O)C1O,"Sorbitan, monooctadecanoate",1338-41-6,1.0,C24H46O6,30,430.626,4.273,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCCCCCCC(=O)OCCOC(=O)CCCCCCCCCCCCCCCCC,"Octadecanoic acid, 1,2-ethanediyl ester",627-83-8,1.0,C38H74O4,42,595.006,12.596,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCC(N)=O,Docosanamide,3061-75-4,0.0,C22H45NO,24,339.608,7.294,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCNC(=O)C(O)C(O)C(O)C(O)CO,18375-66-1,18375-66-1,0.0,C24H49NO6,31,447.657,2.8,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCNC(=O)N1CC1,"1-Aziridinecarboxamide, N-octadecyl-",3891-29-0,0.0,C21H42N2O,24,338.58,6.273,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCOP(OCCCCCCCCCCCCCCCCCC)OCCCCCCCCCCCCCCCCCC,2082-80-6,2082-80-6,1.0,C54H111O3P,58,839.453,21.048,Alkyl_Aliphatic
+CCCCCCCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCCCCCCC,Ditridecyl phthalate,119-06-2,0.0,C34H58O4,38,530.834,10.622,Alkyl_Aliphatic
+CCCCCCCCCCCCSCCC(=O)OCC(COC(=O)CCSCCCCCCCCCCCC)(COC(=O)CCSCCCCCCCCCCCC)COC(=O)CCSCCCCCCCCCCCC,"Propanoic acid, 3-(dodecylthio)-, 2,2-bis[[3-(dodecylthio)-1-oxopropoxy]methyl]-1,3-propanediyl ester",29598-76-3,0.0,C65H124O8S4,77,1161.967,20.322,Alkyl_Aliphatic
+CCCCCCCCCCCC[N+](C)(C)CC(=O)O,"1-Dodecanaminium, N-(carboxymethyl)-N,N-dimethyl-, inner salt",683-10-3,1.0,C16H34NO2+,19,272.453,4.068,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCc1ccccc1O,5284-29-7,5284-29-7,0.0,C18H30O,19,262.437,5.856,Alkyl_Aliphatic
+CCCCCCCCCCSSCCCCCCCCCC,Decyl disulfide,10496-18-1,0.0,C20H42S2,22,346.69,8.649,Alkyl_Aliphatic
+CCCCCCCCNCCCCCCCC,"1-Octanamine, N-octyl-",1120-48-5,1.0,C16H35N,17,241.463,5.297,Alkyl_Aliphatic
+CCCCCCCCc1ccccc1Nc1ccccc1CCCCCCCC,26603-23-6,26603-23-6,0.0,C28H43N,29,393.659,9.236,Alkyl_Aliphatic
+CCCCCOP(=O)(OCCCCC)OCCCCC,Tripentyl phosphate,2528-38-3,0.0,C15H33O4P,20,308.399,5.715,Alkyl_Aliphatic
+CCCCN(CCO)CCCC,2-(Dibutylamino)ethanol,102-81-8,0.0,C10H23NO,12,173.3,1.881,Other
+CCCCNS(=O)(=O)c1ccccc1,N-Butylbenzenesulfonamide,3622-84-2,0.0,C10H15NO2S,14,213.302,1.765,Other
+CCCCOC(=O)CCCCC(=O)OCCCC,Dibutyl hexanedioate,105-99-7,1.0,C14H26O4,18,258.358,3.233,Alkyl_Aliphatic
+CCCCOC(=O)c1ccc(C(=O)OCCCC)c(C(=O)OCCCC)c1,"Tributyl benzene-1,2,4-tricarboxylate",1726-23-4,1.0,C21H30O6,27,378.465,4.557,Other
+C=CC(=O)NCOCCCC,N-(Butoxymethyl)acrylamide,1852-16-0,1.0,C8H15NO2,11,157.213,1.063,Other
+CCCCOP(=O)(O)OCCCC,"Phosphoric acid, dibutyl ester",107-66-4,0.0,C8H19O4P,13,210.21,2.72,Other
+CCCCOc1ccccc1OCCCC,20367-35-5,20367-35-5,0.0,C14H22O2,16,222.328,4.044,Other
+CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],Trifluralin,1582-09-8,0.0,C13H16F3N3O4,23,335.282,4.148,Other
+CCN(CC)c1ccc(C(=O)c2ccccc2C(=O)O)c(O)c1,2-[4-(Diethylamino)-2-hydroxybenzoyl]benzoic acid,5809-23-4,0.0,C18H19NO4,23,313.353,3.168,Other
+CCN(CC)CCO,"N,N-Diethylethanolamine",100-37-8,0.0,C6H15NO,8,117.192,0.321,Other
+CCN(CCO)CCO,Ethyl diethanolamine,139-87-7,0.0,C6H15NO2,9,133.191,-0.707,Other
+CCN1CCOCC1,N-Ethylmorpholine,100-74-3,0.0,C6H13NO,8,115.176,0.339,Other
+CCNc1nc(NC(C)C)nc(SC)n1,Ametryn,834-12-8,0.0,C9H17N5S,15,227.337,1.846,Other
+CCOC(=O)C(=O)OCC,Diethyl oxalate,95-92-1,1.0,C6H10O4,10,146.142,0.113,Other
+CCOC(=O)C=CC(=O)OCC,Diethyl (2E)-but-2-enedioate,623-91-6,1.0,C8H12O4,12,172.18,0.669,Other
+CCOC(=O)CC#N,Ethyl cyanoacetate,105-56-6,1.0,C5H7NO2,8,113.116,0.463,Other
+CCOC(=O)c1ccc(NC(=O)CCl)cc1,ethyl 4-[(chloroacetyl)amino]benzoate,26226-72-2,1.0,C11H12ClNO3,16,241.674,2.041,Halogenated_Aliph
+CCOC(N)=O,Urethane,51-79-6,0.0,C3H7NO2,6,89.094,0.102,Other
+CCOCCOCCOCCO,2-[2-(2-Ethoxyethoxy)ethoxy]ethanol,112-50-5,1.0,C8H18O4,12,178.228,0.048,Surfactant_Ethox_Sulf
+CCOP(=S)(Oc1ccc(Cl)cc1Cl)c1ccccc1,"O-(2,4-Dichlorophenyl) O-ethyl phenylphosphonothioate",3792-59-4,0.0,C14H13Cl2O2PS,20,347.203,5.044,Other
+CCO[Si](CCCN)(OCC)OCC,3-Aminopropyltriethoxysilane,919-30-2,0.0,C9H23NO3Si,14,221.373,1.384,Other
+CCOc1cc(C=O)ccc1O,3-Ethoxy-4-hydroxybenzaldehyde,121-32-4,1.0,C9H10O3,12,166.176,1.603,Other
+CCc1ccc(O)cc1,4-Ethylphenol,123-07-9,1.0,C8H10O,9,122.167,1.955,Other
+CCc1cccc(O)c1,3-Ethylphenol,620-17-7,1.0,C8H10O,9,122.167,1.955,Other
+CCc1ccccc1-c1ccccc1CC,13049-35-9,13049-35-9,0.0,C16H18,16,210.32,4.478,Other
+C=Cc1ccccc1CC,Ethylstyrene,28106-30-1,0.0,C10H12,10,132.206,2.892,Other
+CO[Si](CCCN=C(N(C)C)N(C)C)(OC)OC,"N,N,N',N'-Tetramethyl-N''-(3-(trimethoxysilyl)propyl)guanidine",69709-01-9,0.0,C11H27N3O3Si,18,277.441,0.734,Other
+C=CC(=O)N(C)C,"N,N-Dimethylacrylamide",2680-03-7,0.0,C5H9NO,7,99.133,0.261,Other
+CN(C)C(CSC(N)=O)CSC(N)=O,Cartap,15263-53-3,0.0,C7H15N3O2S2,14,237.35,0.54,Other
+CN(C)CCN,"1,2-Ethanediamine, N,N-dimethyl-",108-00-9,0.0,C4H12N2,6,88.154,-0.493,Other
+CN(C)CCOCCN(C)C,Bis[2-(dimethylamino)ethyl]ether,3033-62-3,0.0,C8H20N2O,11,160.261,0.126,Other
+CN(C)S(=O)(=O)N(SC(F)(Cl)Cl)c1ccccc1,Dichlofluanid,1085-98-9,0.0,C9H11Cl2FN2O2S2,18,333.237,3.006,Halogenated_Aliph
+CN(C)c1ccc(C2(c3ccc(N(C)C)cc3)OC(=O)c3cc(N(C)C)ccc32)cc1,Crystal Violet lactone,1552-42-7,0.0,C26H29N3O2,31,415.537,4.347,Other
+CN(C)c1ccc(Cc2ccc(N(C)C)cc2)cc1,"4,4'-Methylenebis(N,N-dimethylaniline)",101-61-1,0.0,C17H22N2,19,254.377,3.409,Other
+CN(C)c1ccc(C(=N)c2ccc(N(C)C)cc2)cc1,Auramine hydrochloride,492-80-8,0.0,C17H21N3,20,267.376,3.235,Other
+CN(C)CCN(C)CCN(C)C,"1,1,4,7,7-Pentamethyldiethylenetriamine",3030-47-5,0.0,C9H23N3,12,173.304,0.041,Other
+CN(CCO)CCO,N-Methyldiethanolamine,105-59-9,0.0,C5H13NO2,8,119.164,-1.097,Other
+CN1CSC(=S)N(C)C1,Dazomet,533-74-4,0.0,C5H10N2S2,9,162.283,0.797,Other
+Cn1sc(Cl)cc1=O,5-Chloro-2-methyl-3(2H)-isothiazolone,26172-55-4,0.0,C4H4ClNOS,8,149.602,1.1,Other
+CN=C=S,Methyl isothiocyanate,556-61-6,0.0,C2H3NS,4,73.12,0.719,Other
+CNC(=O)NC,"N,N'-Dimethylurea",96-31-1,0.0,C3H8N2O,6,88.11,-0.455,Other
+CNC(=S)S,Ammonium methyldithiocarbamate,144-54-7,0.0,C2H5NS2,5,107.203,0.42,Other
+CNCCCN,"N-Methyl-1,3-propanediamine",6291-84-5,1.0,C4H12N2,6,88.154,-0.445,Other
+CNCCS(=O)(=O)O,N-Methyltaurine,107-68-6,1.0,C3H9NO3S,8,139.176,-0.906,Surfactant_Ethox_Sulf
+COC(=O)CCC(=O)OC,Dimethyl succinate,106-65-0,1.0,C6H10O4,10,146.142,0.113,Other
+COC(=O)CCCC(=O)OC,Dimethyl glutarate,1119-40-0,1.0,C7H12O4,11,160.169,0.503,Other
+COC(=O)c1ccc2cc(C(=O)OC)ccc2c1,"Dimethyl 2,6-naphthalenedicarboxylate",840-65-3,0.0,C14H12O4,18,244.246,2.413,Other
+COC(C)(C)CC(C)=O,4-Methoxy-4-methyl-2-pentanone,107-70-0,0.0,C7H14O2,9,130.187,1.391,Other
+COC(C)(C)CCOC(C)=O,"1-Butanol, 3-methoxy-3-methyl-, acetate",103429-90-9,1.0,C8H16O3,11,160.213,1.365,Other
+COC(C)=O,Methyl acetate,79-20-9,1.0,C3H6O2,5,74.079,0.179,Other
+COCCCN,3-Methoxypropylamine,5332-73-0,0.0,C4H11NO,6,89.138,-0.018,Other
+C=CC(=O)OCCOC,2-Methoxyethyl acrylate,3121-61-7,1.0,C6H10O3,9,130.143,0.362,Other
+COCCOCCOC,Bis(2-methoxyethyl) ether,111-96-6,0.0,C6H14O3,9,134.175,0.296,Surfactant_Ethox_Sulf
+COCN(COC)c1nc(N(COC)COC)nc(N(COC)COC)n1,"N,N,N',N',N'',N''-Hexakis(methoxymethyl)-1,3,5-triazine-2,4,6-triamine",3089-11-0,0.0,C15H30N6O6,27,390.441,-0.086,Other
+CO[PH](=O)OC,Dimethyl hydrogen phosphite,868-85-9,0.0,C2H7O3P,6,110.049,0.669,Other
+COP(=S)(OC)Oc1ccc(C#N)cc1,Cyanophos,2636-26-2,0.0,C9H10NO3PS,15,243.224,2.454,Other
+COP1(=S)OCc2ccccc2O1,Dioxabenzofos,3811-49-2,0.0,C8H9O3PS,13,216.198,2.467,Other
+COc1ccc(C=O)cc1,4-Methoxybenzaldehyde,123-11-5,1.0,C8H8O2,10,136.15,1.508,Other
+COc1ccc(OC)c(Cl)c1,"2-Chloro-1,4-dimethoxybenzene",2100-42-7,0.0,C8H9ClO2,11,172.611,2.357,Other
+COc1cccc(C=O)c1,3-Methoxybenzaldehyde,591-31-1,1.0,C8H8O2,10,136.15,1.508,Other
+CS(=O)(=O)O,Methanesulfonic acid,75-75-2,1.0,CH4O3S,5,96.107,-0.496,Surfactant_Ethox_Sulf
+CSSC,Methyl disulfide,624-92-0,0.0,C2H6S2,4,94.204,1.627,Other
+CSc1ccc(O)cc1,4-(Methylthio)phenol,1073-72-9,0.0,C7H8OS,9,140.207,2.114,Other
+CCC(C)=NO[Si](C)(ON=C(C)CC)ON=C(C)CC,"2-Butanone, O,O',O''-(methylsilylidyne)trioxime",NOCAS_860290,0.0,C13H27N3O3Si,20,301.463,3.963,Other
+Cc1ncc[nH]1,2-Methylimidazole,693-98-1,0.0,C4H6N2,6,82.106,0.718,Other
+Cc1c(Cl)cccc1Cl,"2,6-Dichlorotoluene",118-69-4,0.0,C7H6Cl2,9,161.031,3.302,Other
+Cc1cccnc1,3-Methylpyridine,108-99-6,0.0,C6H7N,7,93.129,1.39,Other
+Cc1ccc(C)c(C(C)c2ccccc2)c1,6165-51-1,6165-51-1,0.0,C16H18,16,210.32,4.455,Other
+Cc1cc(C)cc(OP(=O)(Oc2cc(C)cc(C)c2)Oc2cc(C)cc(C)c2)c1,25653-16-1,25653-16-1,0.0,C24H27O4P,29,410.45,7.182,Other
+Cc1cc(Cl)ccc1OCC(=O)O,MCPA,94-74-6,0.0,C9H9ClO3,13,200.621,2.112,Other
+Cc1ccc(C)c(O)c1,"2,5-Dimethylphenol",95-87-4,0.0,C8H10O,9,122.167,2.009,Other
+CSc1ccc(O)cc1C,3-Methyl-4-(methylthio)phenol,3120-74-9,0.0,C8H10OS,10,154.234,2.423,Other
+Cc1cc(C)c(O)c(C(C)(C)C)c1,"6-tert-Butyl-2,4-dimethylphenol",1879-09-0,0.0,C12H18O,13,178.275,3.307,Other
+Cc1cc(-n2nc3ccc(Cl)cc3n2)c(O)c(C(C)(C)C)c1,Bumetrizole,3896-11-5,0.0,C17H18ClN3O,22,315.804,4.385,Other
+Cc1ccc(O)c(-n2n3c4ccccc4n23)c1,2-(2H-Benzotriazol-2-yl)-4-methylphenol,2440-22-4,0.0,C13H11N3O,17,225.251,2.435,Other
+Cc1ccc(N=Nc2c(O)ccc3ccccc23)c([N+](=O)[O-])c1,C.I. Pigment Red 3,2425-85-6,0.0,C17H13N3O3,23,307.309,5.177,Other
+Cc1cc(-c2cc(C)c(OCC3CO3)c(C)c2)cc(C)c1OCC1CO1,85954-11-6,85954-11-6,0.0,C22H26O4,26,354.446,4.142,Other
+Cc1cccc(Oc2ccccc2)c1,1-Methyl-3-phenoxybenzene,3586-14-9,0.0,C13H12O,14,184.238,3.787,Other
+Cc1cc2c(cc1Nc1ccccc1)C1(OC(=O)c3ccccc31)c1ccc(N(C)C3CCCCC3)cc1O2,55250-84-5,55250-84-5,0.0,C34H32N2O3,39,516.641,8.076,Alkyl_Aliphatic
+Cc1ccc(C(C)C)c(O)c1,Thymol,89-83-8,0.0,C10H14O,11,150.221,2.824,Other
+Cc1ccc(C)c(O)c1C,"2,3,6-Trimethylphenol",2416-94-6,0.0,C9H12O,10,136.194,2.317,Other
+Cc1ccc(C=O)cc1,4-Methylbenzaldehyde,104-87-0,1.0,C8H8O,9,120.151,1.808,Other
+Cc1ccc(Cl)cc1Cl,"2,4-Dichlorotoluene",95-73-8,0.0,C7H6Cl2,9,161.031,3.302,Other
+Cc1ccc(O)c(C(C)(C)C)c1,2-tert-Butyl-4-methylphenol,2409-55-4,0.0,C11H16O,12,164.248,2.998,Other
+CC(=O)c1ccc(C)cc1,p-Methylacetophenone,122-00-9,1.0,C9H10O,10,134.178,2.198,Other
+Cc1ccc(S(N)(=O)=O)cc1,4-Toluenesulfonamide,70-55-3,0.0,C7H9NO2S,11,171.221,0.642,Other
+Cc1ccc([N+](=O)[O-])cc1S(=O)(=O)O,2-Methyl-5-nitrobenzenesulfonic acid,121-03-9,0.0,C7H7NO5S,14,217.202,1.15,Surfactant_Ethox_Sulf
+Cc1cccc(C(C)c2ccccc2)c1C,NOCAS_866013,NOCAS_866013,0.0,C16H18,16,210.32,4.455,Other
+Cc1cccc(C)c1O,"2,6-Dimethylphenol",576-26-1,0.0,C8H10O,9,122.167,2.009,Other
+Cc1cccc([N+](=O)[O-])c1C,"1,2-Dimethyl-3-nitrobenzene",83-41-0,0.0,C8H9NO2,11,151.165,2.212,Other
+Cc1cccc(C(C)(C)C)c1O,2-tert-Butyl-6-methylphenol,2219-82-1,0.0,C11H16O,12,164.248,2.998,Other
+CC=CC(=O)N(CC)c1ccccc1C,Crotamiton,483-63-6,0.0,C13H17NO,15,203.285,2.924,Other
+Cc1ccccc1N=C(N)Nc1ccccc1C,"1,3-Bis(2-methylphenyl)guanidine",97-39-2,0.0,C15H17N3,18,239.322,3.362,Other
+ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,"Hexachloro-1,3-butadiene",87-68-3,0.0,C4Cl6,10,260.762,4.757,Other
+ClCCCBr,1-Bromo-3-chloropropane,109-70-6,0.0,C3H6BrCl,5,157.438,2.01,Halogenated_Aliph
+ClCCCCCl,"1,4-Dichlorobutane",110-56-5,0.0,C4H8Cl2,6,127.014,2.244,Halogenated_Aliph
+ClCCOC(c1ccccc1)c1ccccc1,Benzhydryl 2-chloroethyl ether,32669-06-0,0.0,C15H15ClO,17,246.737,4.031,Halogenated_Aliph
+ClCCOCCOCCCl,"1,2-Bis(2-chloroethoxy)ethane",112-26-5,0.0,C6H12Cl2O2,10,187.066,1.497,Halogenated_Aliph
+ClCCc1ccccc1,"Benzene, (2-chloroethyl)-",622-24-2,0.0,C8H9Cl,9,140.613,2.468,Halogenated_Aliph
+Cl[Si](Cl)(c1ccccc1)c1ccccc1,Dichlorodiphenylsilane,80-10-4,0.0,C12H10Cl2Si,15,253.204,2.721,Other
+Clc1c(Cl)c(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1Cl,Decachlorobiphenyl,2051-24-3,0.0,C12Cl10,22,498.662,9.888,Other
+Clc1ccc(OCOCC#CI)cc1,1-Chloro-4-(((3-iodo-2-propynyl)oxy)methoxy)benzene,29772-02-9,0.0,C10H8ClIO2,14,322.529,3.089,Other
+Clc1cccc(Cl)n1,"2,6-Dichloropyridine",2402-78-0,0.0,C5H3Cl2N,8,147.992,2.388,Other
+Clc1ccccc1C1CO1,62717-50-4,62717-50-4,0.0,C8H7ClO,10,154.596,2.411,Other
+FC(F)(F)C(Cl)Cl,"2,2-Dichloro-1,1,1-trifluoroethane",306-83-2,0.0,C2HCl2F3,7,152.93,2.352,Halogenated_Aliph
+FC(F)(F)c1cccc(C(F)(F)F)c1,"Benzene, 1,3-bis(trifluoromethyl)-",402-31-3,0.0,C8H4F6,14,214.108,3.724,Other
+Fc1ccccc1F,"Benzene, 1,2-difluoro-",367-11-3,0.0,C6H4F2,8,114.094,1.965,Other
+N#Cc1sc2c(=O)c3ccccc3c(=O)c=2sc1C#N,Dithianon,3347-22-6,0.0,C14H4N2O2S2,20,296.332,2.151,Other
+N#Cc1c(Cl)c(Cl)c(Cl)c(Cl)c1C#N,"1,2-Benzenedicarbonitrile, 3,4,5,6-tetrachloro- (9CI)",1953-99-7,0.0,C8Cl4N2,14,265.914,4.044,Other
+N#Cc1ccccc1Cl,2-Chlorobenzonitrile,873-32-5,0.0,C7H4ClN,9,137.569,2.212,Other
+N=C(N)N(c1ccccc1)c1ccccc1,"1,3-Diphenylguanidine",102-06-7,0.0,C13H13N3,16,211.268,2.718,Other
+N=C(N)N[N+](=O)[O-],Nitroguanidine,556-88-7,0.0,CH4N4O2,7,104.069,-1.339,Other
+N#CC(Br)(Br)C(N)=O,"2,2-Dibromo-3-nitrilopropionamide",10222-01-2,0.0,C3H2Br2N2O,8,241.87,0.481,Halogenated_Aliph
+NC(=O)CCC(N)C(=O)O,L-Glutamine,56-85-9,1.0,C5H10N2O3,10,146.146,-1.336,Other
+NC(=O)CI,Iodoacetamide,144-48-9,0.0,C2H4INO,5,184.964,-0.093,Halogenated_Aliph
+NC(=O)Nc1ccccc1,1-Phenylurea,64-10-8,0.0,C7H8N2O,10,136.154,1.177,Other
+NC(CSSCC(N)C(=O)O)C(=O)O,L-Cystine,56-89-3,1.0,C6H12N2O4S2,14,240.306,-0.808,Other
+NCC1CCCC(CN)C1,"1,3-Cyclohexanedimethanamine",2579-20-6,0.0,C8H18N2,10,142.246,0.71,Other
+NCC1CCC(C(=O)O)CC1,Tranexamic acid,1197-18-8,0.0,C8H15NO2,11,157.213,0.836,Other
+NCCC(=O)O,beta-Alanine,107-95-9,1.0,C3H7NO2,6,89.094,-0.58,Other
+NCCN1CCNCC1,1-(2-Aminoethyl)piperazine,140-31-8,0.0,C6H15N3,9,129.207,-1.15,Other
+NCCNCc1ccccc1,"1,2-Ethanediamine, N-(phenylmethyl)-",4152-09-4,0.0,C9H14N2,11,150.225,0.735,Other
+NNC(=O)CCCCC(=O)NN,Hexanedihydrazide,1071-93-8,0.0,C6H14N4O2,12,174.204,-1.473,Alkyl_Aliphatic
+NNc1c(Cl)cc(Cl)cc1Cl,"Hydrazine, (2,4,6-trichlorophenyl)-",5329-12-4,0.0,C6H5Cl3N2,11,211.479,2.932,Other
+Nc1nc(N)nc(-c2ccccc2)n1,"6-Phenyl-1,3,5-triazine-2,4-diamine",91-76-9,0.0,C9H9N5,14,187.206,0.703,Other
+Nc1nccs1,2-Aminothiazole,96-50-4,0.0,C3H4N2S,6,100.146,0.725,Other
+Nc1c(Br)cc(O)c2c1C(=O)c1ccccc1C2=O,"9,10-Anthracenedione, 1-amino-2-bromo-4-hydroxy-",116-82-5,0.0,C14H8BrNO3,19,318.126,2.512,Other
+Nc1c(Cl)cc([N+](=O)[O-])cc1[N+](=O)[O-],"2-Chloro-4,6-dinitroaniline",3531-19-9,0.0,C6H4ClN3O4,14,217.568,1.739,Other
+Nc1c(Cl)cc(-c2cc(Cl)c(N)c(S(=O)(=O)O)c2)cc1S(=O)(=O)O,123251-96-7,123251-96-7,0.0,C12H10Cl2N2O6S2,24,413.26,2.318,Surfactant_Ethox_Sulf
+Nc1ccc(C=Cc2ccc(N)cc2S(=O)(=O)O)c(S(=O)(=O)O)c1,"4,4'-Diamino-2,2'-stilbenedisulfonic acid",28096-93-7,0.0,C14H14N2O6S2,24,370.408,1.515,Surfactant_Ethox_Sulf
+Nc1cccc(S(=O)(=O)c2cccc(N)c2)c1,"3,3'-Sulphonyldianiline",599-61-1,0.0,C12H12N2O2S,17,248.307,1.684,Other
+Nc1ccc(Cc2ccc(N)c(Cl)c2Cl)c(Cl)c1Cl,"Benzenamine, 4,4'-methylenebis(2,3-dichloro-",42240-73-3,0.0,C13H10Cl4N2,19,336.049,5.055,Other
+Nc1ccc(S(N)(=O)=O)cc1,Sulfanilamide,63-74-1,0.0,C6H8N2O2S,11,172.209,-0.084,Other
+Nc1ccc([N+](=O)[O-])cc1Cl,2-Chloro-4-nitroaniline,121-87-9,0.0,C6H5ClN2O2,11,172.571,1.83,Other
+Nc1ccc([N+](=O)[O-])cc1[N+](=O)[O-],"2,4-Dinitroaniline",97-02-9,0.0,C6H5N3O4,13,183.123,1.085,Other
+O=C(Nc1ccc(Cc2ccc(NC(=O)N3CC3)cc2)cc1)N1CC1,"1-Aziridinecarboxamide, N,N'-(methylenedi-4,1-phenylene)bis-",7417-99-4,0.0,C19H20N4O2,25,336.395,2.972,Other
+O=C(OCc1ccccc1)c1ccccc1,Benzyl benzoate,120-51-4,1.0,C14H12O2,16,212.248,3.044,Other
+O=C1C=CC(=O)N1c1ccc(Cc2ccc(N3C(=O)C=CC3=O)cc2)cc1,Bismaleimide,13676-54-5,0.0,C21H14N2O4,27,358.353,2.136,Other
+O=c1n(CC2CO2)c(=O)n(CC2CO2)c(=O)n1CC1CO1,Triglycidyl isocyanurate,2451-62-9,0.0,C12H15N3O6,21,297.267,-2.632,Other
+O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1,"5,5-Diphenylhydantoin",57-41-0,0.0,C15H12N2O2,19,252.273,1.77,Other
+O=C1NC(=O)c2ccccc21,Phthalimide,85-41-6,1.0,C8H5NO2,11,147.133,0.57,Other
+O=c1[nH]sc2ccccc12,"1,2-Benzisothiazolin-3-one",2634-33-5,0.0,C7H5NOS,10,151.19,1.59,Other
+O=C1OC(=O)c2c(Cl)c(Cl)c(Cl)c(Cl)c21,Tetrachlorophthalic anhydride,117-08-8,0.0,C8Cl4O3,15,285.897,3.611,Other
+O=C1OCc2ccccc21,Phthalide,87-41-2,1.0,C8H6O2,10,134.134,1.357,Other
+O=Cc1ccccc1Cl,2-Chlorobenzaldehyde,89-98-5,0.0,C7H5ClO,9,140.569,2.152,Other
+O=S(=O)(c1ccc(Cl)cc1)c1ccc(Cl)cc1,"4,4'-Dichlorodiphenyl sulfone",80-07-9,0.0,C12H8Cl2O2S,17,287.167,3.826,Other
+O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,PFDOA,307-55-1,0.0,C12HF23O2,37,614.092,6.986,PFAS
+O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,PFOA,335-67-1,0.0,C8HF15O2,25,414.064,4.445,PFAS
+O=CC(=O)O,Glyoxylic acid,298-12-4,1.0,C2H2O3,5,74.035,-0.73,Other
+O=C(O)CCCCCCCCC(=O)O,Decanedioic acid,111-20-6,1.0,C10H18O4,14,202.25,2.276,Alkyl_Aliphatic
+O=C(O)CCSCCC(=O)O,Bis(2-carboxyethyl) sulfide,111-17-1,1.0,C6H10O4S,11,178.209,0.669,Other
+O=C(O)c1cc(O)c(O)c(O)c1,Gallic acid,149-91-7,1.0,C7H6O5,12,170.12,0.502,Other
+OCC(O)C(O)C(O)CO,Xylitol,87-99-0,1.0,C5H12O5,10,152.146,-2.946,Other
+OCC(CO)(CO)COCC(CO)(CO)CO,Dipentaerythritol,126-58-9,0.0,C10H22O7,17,254.279,-3.07,Other
+OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,"1-Heptanol, 2,2,3,3,4,4,5,5,6,6,7,7-dodecafluoro-",335-99-9,0.0,C7H4F12O,20,332.084,3.42,PFAS
+OCC1CCCO1,Tetrahydrofurfuryl alcohol,97-99-4,1.0,C5H10O2,7,102.133,0.158,Other
+OCC1CO1,Glycidol,556-52-5,1.0,C3H6O2,5,74.079,-0.623,Other
+OCCNCO,2-(Hydroxymethylamino)ethanol,34375-28-5,1.0,C3H9NO2,6,91.11,-1.482,Other
+O=C(Nc1ccc(Cl)c(Cl)c1)Nc1cc(Cl)ccc1Oc1ccc(Cl)cc1S(=O)(=O)O,Sulcofuron,24019-05-4,0.0,C19H12Cl4N2O5S,31,522.193,6.983,Surfactant_Ethox_Sulf
+Oc1c(Br)c(Br)c(Br)c(Br)c1Br,Pentabromophenol,608-71-9,0.0,C6HBr5O,12,488.593,5.205,Other
+Oc1c(C2CCCCC2)cccc1C1CCCCC1,"2,6-Dicyclohexylphenol",4821-19-6,0.0,C18H26O,19,258.405,5.488,Alkyl_Aliphatic
+O=C(c1ccccc1)c1ccc(O)cc1O,"2,4-Dihydroxybenzophenone",131-56-6,0.0,C13H10O3,16,214.22,2.329,Other
+O=C(Oc1cccc(O)c1)c1ccccc1,Resorcinol monobenzoate,136-36-7,1.0,C13H10O3,16,214.22,2.611,Other
+Oc1ccc(Cc2ccc(O)cc2)cc1,Bis(4-hydroxyphenyl)methane,620-92-8,0.0,C13H12O2,15,200.237,2.689,Other
+Oc1ccc(-c2ccc(O)cc2)cc1,"4,4'-Biphenyldiol",92-88-6,0.0,C12H10O2,14,186.21,2.765,Other
+Oc1ccc(C2(c3ccc(O)cc3)CCCCC2)cc1,Bisphenol Z,843-55-0,0.0,C18H20O2,20,268.356,4.348,Alkyl_Aliphatic
+O=S(=O)(c1ccc(O)cc1)c1ccc(O)cc1,"4,4'-Sulfonyldiphenol",80-09-1,0.0,C12H10O4S,17,250.275,1.931,Other
+Oc1cccc2cccnc12,8-Hydroxyquinoline,148-24-3,0.0,C9H7NO,11,145.161,1.94,Other
+Oc1ccccc1Cc1ccccc1O,2467-02-9,2467-02-9,0.0,C13H12O2,15,200.237,2.689,Other
+S=C(SSSSC(=S)N1CCCCC1)N1CCCCC1,"Tetrasulfane-1,4-diylbis(piperidin-1-ylmethanethione)",120-54-7,0.0,C12H20N2S6,20,384.708,5.206,Alkyl_Aliphatic
+O=[N+]([O-])c1cc(Cl)ccc1O,4-Chloro-2-nitrophenol,89-64-5,0.0,C6H4ClNO3,11,173.555,1.954,Other
+O=[N+]([O-])c1cc([N+](=O)[O-])c(O)c([N+](=O)[O-])c1,Picric acid,88-89-1,0.0,C6H3N3O7,16,229.104,1.117,Other
+O=[N+]([O-])c1ccc(Cl)cc1Cl,"2,4-Dichloronitrobenzene",611-06-3,0.0,C6H3Cl2NO2,11,192.001,2.902,Other
+O=[N+]([O-])c1cccc2c([N+](=O)[O-])cccc12,"1,5-Dinitronaphthalene",605-71-0,0.0,C10H6N2O4,16,218.168,2.656,Other
+c1ccc(-c2cc3ccccc3[nH]2)cc1,"1H-Indole, 2-phenyl-",948-65-2,0.0,C14H11N,15,193.249,3.835,Other
+Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl)cc1,"p,p'-DDT",50-29-3,0.0,C14H9Cl5,19,354.491,6.496,Halogenated_Aliph
+CC(=O)Oc1ccccc1C(=O)O,Aspirin,50-78-2,1.0,C9H8O4,13,180.159,1.31,Other
+O=[N+]([O-])c1ccc(O)c([N+](=O)[O-])c1,"2,4-Dinitrophenol",51-28-5,0.0,C6H4N2O5,13,184.107,1.209,Other
+c1ccc2c(c1)ccc1cc3c(ccc4ccccc43)cc12,"Dibenz(a,h)anthracene",53-70-3,0.0,C22H14,22,278.354,6.299,Other
+c1ccc2cc3c(ccc4ccccc43)cc2c1,Benz(a)anthracene,56-55-3,0.0,C18H12,18,228.294,5.146,Other
+CCCCCCCCCCCCCCCC[N+](C)(C)C,Hexadecyltrimethylammonium bromide,57-09-0,0.0,C19H42N+,20,284.552,6.174,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCCCCC(=O)O,Hexadecanoic acid,57-10-3,1.0,C16H32O2,18,256.43,5.552,Alkyl_Aliphatic
+CC(C)(O)C(Cl)(Cl)Cl,"1,1,1-Trichloro-2-methyl-2-propanol",57-15-8,0.0,C4H7Cl3O,8,177.458,2.128,Halogenated_Aliph
+Oc1c(Cl)cc(Cl)c(Cl)c1Cl,"2,3,4,6-Tetrachlorophenol",58-90-2,0.0,C6H2Cl4O,11,231.893,4.006,Other
+Nc1ccc(N=Nc2ccccc2)cc1,4-Aminoazobenzene,60-09-3,0.0,C12H11N3,15,197.241,3.684,Other
+CNN,Methylhydrazine,60-34-4,0.0,CH6N2,3,46.073,-0.921,Other
+Nc1nc[nH]n1,Amitrole,61-82-5,0.0,C2H4N4,6,84.082,-0.613,Other
+COP(=O)(OC)OC=C(Cl)Cl,Dichlorvos,62-73-7,1.0,C4H7Cl2O4P,11,220.976,2.68,Other
+NCCc1ccccc1,Phenethylamine,64-04-0,1.0,C8H11N,9,121.183,1.188,Other
+CCOS(=O)(=O)OCC,Diethyl sulfate,64-67-5,1.0,C4H10O4S,9,154.187,0.304,Surfactant_Ethox_Sulf
+CC1CC(C)C(=O)C(C(O)CC2CC(=O)NC(=O)C2)C1,Cycloheximide,66-81-9,1.0,C15H23NO4,20,281.352,1.041,Other
+CC(C)=O,Acetone,67-64-1,1.0,C3H6O,4,58.08,0.595,Other
+O=C(O)CS,Thioglycolic acid,68-11-1,1.0,C2H4O2S,5,92.119,0.001,Other
+CCCO,1-Propanol,71-23-8,1.0,C3H8O,4,60.096,0.389,Other
+CC(Cl)(Cl)Cl,"1,1,1-Trichloroethane",71-55-6,0.0,C2H3Cl3,5,133.405,2.377,Halogenated_Aliph
+CBr,Methyl bromide,74-83-9,0.0,CH3Br,2,94.939,1.011,Halogenated_Aliph
+CCBr,Bromoethane,74-96-4,0.0,C2H5Br,3,108.966,1.401,Halogenated_Aliph
+CC#N,Acetonitrile,75-05-8,1.0,C2H3N,3,41.053,0.53,Other
+BrC(Br)Br,Bromoform,75-25-2,0.0,CHBr3,4,252.731,2.455,Halogenated_Aliph
+C=C(Cl)Cl,"1,1-Dichloroethylene",75-35-4,0.0,C2H2Cl2,4,96.944,1.935,Other
+CC(C)(C)O,tert-Butyl alcohol,75-65-0,0.0,C4H10O,5,74.123,0.777,Other
+O=CC(Cl)(Cl)Cl,Chloral,75-87-6,0.0,C2HCl3O,6,147.388,1.556,Halogenated_Aliph
+FC(Cl)(Cl)C(F)(Cl)Cl,"1,2-Difluoro-1,1,2,2-tetrachloroethane",76-12-0,0.0,C2Cl4F2,8,203.83,3.188,Halogenated_Aliph
+Cl[Si](c1ccccc1)(c1ccccc1)c1ccccc1,"Silane, chlorotriphenyl-",NOCAS_870398,0.0,C18H15ClSi,20,294.857,2.892,Other
+CC(C)C(=O)OCC(C)(C)C(O)C(C)C,"Propanoic acid, 2-methyl-, 3-hydroxy-2,2,4-trimethylpentyl ester",NOCAS_872295,1.0,C12H24O3,15,216.321,2.229,Other
+CCC(CO)(CO)CO,"2-Ethyl-2-(hydroxymethyl)-1,3-propanediol",77-99-6,0.0,C6H14O3,9,134.175,-0.64,Other
+CCCCSP(=O)(SCCCC)SCCCC,Tribufos,78-48-8,1.0,C12H27OPS3,17,314.522,6.694,Other
+CC(C)(C#N)N=NC(C)(C)C#N,"2,2'-Azobis(2-methylpropanenitrile)",78-67-1,0.0,C8H12N4,12,164.212,2.043,Other
+CC(C)CO,2-Methyl-1-propanol,78-83-1,1.0,C4H10O,5,74.123,0.635,Other
+CCC(C)=O,Methyl ethyl ketone,78-93-3,1.0,C4H8O,5,72.107,0.985,Other
+C=CC(N)=O,Acrylamide,79-06-1,1.0,C3H5NO,5,71.079,-0.342,Other
+O=C(O)CO,Glycolic acid,79-14-1,1.0,C2H4O3,5,76.051,-0.937,Other
+CC(C)C(=O)O,2-Methylpropanoic acid,79-31-2,1.0,C4H8O2,6,88.106,0.727,Other
+C=C1C2CCC(C2)C1(C)C,Camphene,79-92-5|5794-04-7,0.0,C10H16,10,136.238,2.999,Other
+CC(C)(OOC(C)(C)c1ccccc1)c1ccccc1,Dicumyl peroxide,80-43-3,0.0,C18H22O2,20,270.372,4.805,Other
+O=S(=O)(O)c1cccc2c(S(=O)(=O)O)cccc12,"1,5-Naphthalenedisulfonic acid",81-04-9,1.0,C10H8O6S2,18,288.302,1.333,Surfactant_Ethox_Sulf
+O=C1c2ccccc2-c2cccc3cccc1c23,Benz[de]anthracen-7-one,82-05-3,0.0,C17H10O,18,230.266,4.051,Other
+O=[N+]([O-])c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,Pentachloronitrobenzene,82-68-8,0.0,C6Cl5NO2,14,295.336,4.862,Other
+Cc1cccc(C(=O)O)c1O,2-Hydroxy-3-methylbenzoic acid,83-40-9,0.0,C8H8O3,11,152.149,1.399,Other
+CCOC(=O)c1ccccc1C(=O)OCC,Diethyl phthalate,84-66-2,0.0,C12H14O4,16,222.24,2.04,Other
+CCc1c(Br)c(Br)c(Br)c(Br)c1Br,"2,3,4,5,6-Pentabromoethylbenzene",85-22-3,0.0,C8H5Br5,13,500.648,6.062,Other
+COc1c(N)cccc1[N+](=O)[O-],"Benzenamine, 2-methoxy-3-nitro-",85-45-0,0.0,C7H8N2O3,12,168.152,1.186,Other
+O=NN(c1ccccc1)c1ccccc1,N-Nitrosodiphenylamine,86-30-6,1.0,C12H10N2O,15,198.225,3.506,Other
+c1ccc2c(c1)[nH]c1ccccc12,Carbazole,86-74-8,0.0,C12H9N,13,167.211,3.321,Other
+CC(C)CCOC(=O)c1ccccc1O,Isoamyl salicylate,87-20-7,1.0,C12H16O3,15,208.257,2.595,Other
+Oc1c(Cl)cccc1Cl,"2,6-Dichlorophenol",87-65-0,0.0,C6H4Cl2O,9,163.003,2.699,Other
+Cc1c(Br)c(Br)c(Br)c(Br)c1Br,Pentabromotoluene,87-83-2,0.0,C7H3Br5,12,486.621,5.808,Other
+Oc1c(Cl)cc(Cl)cc1Cl,"2,4,6-Trichlorophenol",88-06-2,1.0,C6H3Cl3O,10,197.448,3.352,Other
+Cc1cc(N)c(S(=O)(=O)O)cc1Cl,2-Amino-5-chloro-4-methylbenzenesulfonic acid,88-53-9,0.0,C7H8ClNO3S,13,221.665,1.477,Surfactant_Ethox_Sulf
+O=[N+]([O-])c1ccccc1Cl,1-Chloro-2-nitrobenzene,88-73-3,0.0,C6H4ClNO2,10,157.556,2.248,Other
+O=C(O)c1ccccc1C(=O)O,Phthalic acid,88-99-3,1.0,C8H6O4,12,166.132,1.083,Other
+COc1ccccc1N,2-Anisidine,90-04-0,1.0,C7H9NO,9,123.155,1.277,Other
+c1ccc(Nc2cccc3ccccc23)cc1,N-Phenyl-1-naphthylamine,90-30-2,0.0,C16H13N,17,219.287,4.583,Other
+CN(C)c1ccc(C(=O)c2ccc(N(C)C)cc2)cc1,Michler's ketone,90-94-8,0.0,C17H20N2O,20,268.36,3.05,Other
+COc1ccccc1OC,"1,2-Dimethoxybenzene",91-16-7,1.0,C8H10O2,10,138.166,1.704,Other
+COc1ccccc1[N+](=O)[O-],1-Methoxy-2-nitrobenzene,91-23-6,0.0,C7H7NO3,11,153.137,1.603,Other
+CCN(CC)c1ccccc1,"N,N-Diethylaniline",91-66-7,0.0,C10H15N,11,149.237,2.533,Other
+O=C(O)c1cc2ccccc2cc1O,3-Hydroxy-2-naphthoic acid,92-70-6,0.0,C11H8O3,14,188.182,2.244,Other
+Brc1ccc(-c2ccc(Br)cc2)cc1,"1,1'-Biphenyl, 4,4'-dibromo-",92-86-4,0.0,C12H8Br2,14,312.004,4.879,Other
+C=CCc1ccc(OC)c(OC)c1,Methyleugenol,93-15-2,1.0,C11H14O2,13,178.231,2.432,Other
+CC(=O)CC(=O)c1ccccc1,1-Benzoylacetone,93-91-4,1.0,C10H10O2,12,162.188,1.848,Other
+c1ccc2scnc2c1,Benzothiazole,95-16-9,0.0,C7H5NS,9,135.191,2.296,Other
+Cc1ccccc1Cl,2-Chlorotoluene,95-49-8,0.0,C7H7Cl,8,126.586,2.648,Other
+Nc1ccccc1N,"1,2-Phenylenediamine",95-54-5,0.0,C6H8N2,8,108.144,0.851,Other
+Cc1ccc(C)c(C)c1,"1,2,4-Trimethylbenzene",95-63-6,0.0,C9H12,9,120.195,2.612,Other
+Cc1cc(Cl)ccc1N,4-Chloro-2-methylaniline,95-69-2,0.0,C7H8ClN,9,141.601,2.231,Other
+Cc1ccc(C)c(N)c1,"2,5-Dimethylaniline",95-78-3,0.0,C8H11N,9,121.183,1.886,Other
+Clc1cc(Cl)c(Cl)cc1Cl,"1,2,4,5-Tetrachlorobenzene",95-94-3,0.0,C6H2Cl4,10,215.894,4.3,Other
+ClCC(Cl)CCl,"1,2,3-Trichloropropane",96-18-4,0.0,C3H5Cl3,6,147.432,2.071,Halogenated_Aliph
+CCC(C)N=O,2-Butanone oxime,96-29-7,0.0,C4H9NO,6,87.122,1.551,Other
+O=C1OCCO1,"1,3-Dioxolan-2-one",96-49-1,1.0,C3H4O3,6,88.062,0.153,Other
+COc1ccc(N)c([N+](=O)[O-])c1,4-Methoxy-2-nitroaniline,96-96-8,0.0,C7H8N2O3,12,168.152,1.186,Other
+OCc1ccco1,Furfuryl alcohol,98-00-0,1.0,C5H6O2,7,98.101,0.772,Other
+FC(F)(F)c1ccccc1,Benzotrifluoride,98-08-8,0.0,C7H5F3,10,146.111,2.705,Other
+O=[N+]([O-])c1cccc(S(=O)(=O)O)c1,3-Nitrobenzenesulfonic acid,98-47-5,0.0,C6H5NO5S,13,203.175,0.841,Surfactant_Ethox_Sulf
+CC1=CCC(C(C)(C)O)CC1,alpha-Terpineol,98-55-5|10482-56-1,1.0,C10H18O,11,154.253,2.504,Other
+CC(C)(C)c1ccc(C(=O)O)cc1,4-tert-Butylbenzoic acid,98-73-7,0.0,C11H14O2,13,178.231,2.682,Other
+CC(=O)c1ccccc1,Acetophenone,98-86-2,1.0,C8H8O,9,120.151,1.889,Other
+O=C(O)c1ccccn1,Picolinic acid,98-98-6,1.0,C6H5NO2,9,123.111,0.78,Other
+Cc1cccc([N+](=O)[O-])c1,3-Nitrotoluene,99-08-1,0.0,C7H7NO2,10,137.138,1.903,Other
+O=C(O)c1ccc(O)c(O)c1,"3,4-Dihydroxybenzoic acid",99-50-3,1.0,C7H6O4,11,154.121,0.796,Other
+CCC(C)c1ccc(O)cc1,4-(Butan-2-yl)phenol,99-71-8,0.0,C10H14O,11,150.221,2.906,Other
+CC(=O)c1ccc(N)cc1,4-Aminoacetophenone,99-92-3,0.0,C8H9NO,10,135.166,1.471,Other
+Cc1ccc([N+](=O)[O-])cc1,4-Nitrotoluene,99-99-0,0.0,C7H7NO2,10,137.138,1.903,Other
+COc1ccc(C(=O)O)cc1,"Benzoic acid, 4-methoxy-",100-09-4,1.0,C8H8O3,11,152.149,1.393,Other
+O=[N+]([O-])c1ccc([N+](=O)[O-])cc1,"1,4-Dinitrobenzene",100-25-4,0.0,C6H4N2O4,12,168.108,1.503,Other
+ClCc1ccccc1,Benzyl chloride,100-44-7,1.0,C7H7Cl,8,126.586,2.425,Halogenated_Aliph
+O=Cc1ccccc1,Benzaldehyde,100-52-7,1.0,C7H6O,8,106.124,1.499,Other
+C1N2CN3CN1CN(C2)C3,Methenamine,100-97-0,1.0,C6H12N4,10,140.19,-1.02,Other
+O=C(Nc1cccc(Cl)c1)OCC#CCCl,Barban,101-27-9,0.0,C11H9Cl2NO2,16,258.104,3.131,Halogenated_Aliph
+CC(C)Nc1ccc(Nc2ccccc2)cc1,N-Isopropyl-N'-phenyl-p-phenylenediamine,101-72-4,0.0,C15H18N2,17,226.323,4.251,Other
+C1CCC(NC2CCCCC2)CC1,Dicyclohexylamine,101-83-7,1.0,C12H23N,13,181.323,3.241,Alkyl_Aliphatic
+C=CCN(CC=C)CC=C,Triallylamine,102-70-5,0.0,C9H15N,10,137.226,1.846,Other
+C=CC(=O)OCC(CC)CCCC,2-Ethylhexyl acrylate,103-11-7,1.0,C11H20O2,13,184.279,2.932,Other
+c1ccc(N=Nc2ccccc2)cc1,Azobenzene,103-33-3,0.0,C12H10N2,14,182.226,4.102,Other
+CCCc1ccccc1,Propylbenzene,103-65-1,1.0,C9H12,9,120.195,2.639,Other
+CN(C)Cc1ccccc1,"N,N-Dimethylbenzylamine",103-83-3,0.0,C9H13N,10,135.21,1.748,Other
+CCCCCCCCCCCCc1ccc(N)cc1,4-Dodecylaniline,104-42-7,1.0,C18H31N,19,261.453,5.732,Alkyl_Aliphatic
+COc1ccc(N)cc1,4-Methoxyaniline,104-94-9,1.0,C7H9NO,9,123.155,1.277,Other
+Cc1ccc(O)c(C)c1,"2,4-Dimethylphenol",105-67-9,1.0,C8H10O,9,122.167,2.009,Other
+Oc1ccc(Br)cc1,4-Bromophenol,106-41-2,0.0,C6H5BrO,8,173.009,2.155,Other
+Nc1ccc(Cl)cc1,4-Chloroaniline,106-47-8,0.0,C6H6ClN,8,127.574,1.922,Other
+CCC1CO1,"1,2-Epoxybutane",106-88-7,1.0,C4H8O,5,72.107,0.795,Other
+CCCC,Butane,106-97-8,1.0,C4H10,4,58.124,1.806,Other
+OCCCl,2-Chloroethanol,107-07-3,1.0,C2H5ClO,4,80.514,0.217,Halogenated_Aliph
+C#CCO,Propargyl alcohol,107-19-7,1.0,C3H4O,4,56.064,-0.388,Other
+CC(O)CC(C)(C)O,"2-Methyl-2,4-pentanediol",107-41-5,1.0,C6H14O2,8,118.176,0.528,Other
+C=COC(C)=O,Vinyl acetate,108-05-4,1.0,C4H6O2,6,86.09,0.693,Other
+CC(=O)OC(C)C,Isopropyl acetate,108-21-4,1.0,C5H10O2,7,102.133,0.958,Other
+Nc1cccc(Cl)c1,3-Chloroaniline,108-42-9,0.0,C6H6ClN,8,127.574,1.922,Other
+Oc1cccc(O)c1,Resorcinol,108-46-3,1.0,C6H6O2,8,110.112,1.098,Other
+Cc1cc(C)cc(C)c1,"1,3,5-Trimethylbenzene",108-67-8,0.0,C9H12,9,120.195,2.612,Other
+Nc1nc(N)nc(N)n1,Melamine,108-78-1,0.0,C3H6N6,9,126.123,-1.382,Other
+Cc1ccccc1,Toluene,108-88-3,1.0,C7H8,7,92.141,1.995,Other
+O=C1CCCCC1,Cyclohexanone,108-94-1,1.0,C6H10O,7,98.145,1.52,Alkyl_Aliphatic
+Oc1cccnc1,3-Pyridinol,109-00-2,1.0,C5H5NO,7,95.101,0.787,Other
+CCCOC(C)=O,Propyl acetate,109-60-4,1.0,C5H10O2,7,102.133,0.96,Other
+COCCO,2-Methoxyethanol,109-86-4,1.0,C3H8O2,5,76.095,-0.375,Other
+c1ccoc1,Furan,110-00-9,0.0,C4H4O,5,68.075,1.28,Other
+CC(=O)OCC(C)C,Isobutyl acetate,110-19-0,1.0,C6H12O2,8,116.16,1.206,Other
+CCCCCC,Hexane,110-54-3,1.0,C6H14,6,86.178,2.587,Alkyl_Aliphatic
+CCOCCO,2-Ethoxyethanol,110-80-5,1.0,C4H10O2,6,90.122,0.015,Other
+C1CCNCC1,Piperidine,110-89-4,1.0,C5H11N,6,85.15,0.76,Alkyl_Aliphatic
+CCCCCCC(C)=O,2-Octanone,111-13-7,1.0,C8H16O,9,128.215,2.546,Alkyl_Aliphatic
+CCCCCCO,1-Hexanol,111-27-3,1.0,C6H14O,7,102.177,1.559,Alkyl_Aliphatic
+OCCNCCO,Diethanolamine,111-42-2,1.0,C4H11NO2,7,105.137,-1.439,Other
+CC(=O)OCCOC(C)=O,"1,2-Ethanediol diacetate",111-55-7,1.0,C6H10O4,10,146.142,0.113,Other
+CCCCOCCO,2-Butoxyethanol,111-76-2,1.0,C6H14O2,8,118.176,0.795,Other
+CCCCNCCCC,N-Butyl-1-butanamine,111-92-2,1.0,C8H19N,9,129.247,2.176,Other
+CCCCCCCCCCCCN(C)C,"N,N-Dimethyldodecan-1-amine",112-18-5,1.0,C14H31N,15,213.409,4.469,Alkyl_Aliphatic
+CCCCOCCOCCO,2-(2-Butoxyethoxy)ethanol,112-34-5,1.0,C8H18O3,11,162.229,0.812,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCO,1-Dodecanol,112-53-8,1.0,C12H26O,13,186.339,3.9,Alkyl_Aliphatic
+CCCCCCCCC=CCCCCCCCC(=O)O,Oleic acid,112-80-1,1.0,C18H34O2,20,282.468,6.109,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCN=C=O,Octadecyl isocyanate,112-96-9,0.0,C19H37NO,21,295.511,6.584,Alkyl_Aliphatic
+OC(c1ccc(Cl)cc1)(c1ccc(Cl)cc1)C(Cl)(Cl)Cl,Dicofol,115-32-2,0.0,C14H9Cl5O,20,370.49,5.6,Halogenated_Aliph
+CC(=O)CO,Hydroxyacetone,116-09-6,1.0,C3H6O2,5,74.079,-0.432,Other
+CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,Di(2-ethylhexyl) phthalate,117-81-7,0.0,C24H38O4,28,390.564,6.433,Other
+Clc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,Hexachlorobenzene,118-74-1,0.0,C6Cl6,12,284.784,5.607,Other
+Cc1ccccc1C(=O)O,2-Methylbenzoic acid,118-90-1,1.0,C8H8O2,10,136.15,1.693,Other
+Cc1cc(Cc2cc(C)cc(C(C)(C)C)c2O)c(O)c(C(C)(C)C)c1,"2,2'-Methylenebis(4-methyl-6-tert-butylphenol)",119-47-1,0.0,C23H32O2,25,340.507,5.9,Other
+CNc1ccccc1C(=O)O,"Benzoic acid, 2-(methylamino)-",119-68-6,1.0,C8H9NO2,11,151.165,1.426,Other
+Oc1ccc(Cl)cc1Cc1ccccc1,Clorophene,120-32-1,1.0,C13H11ClO,15,218.683,3.636,Other
+O=C(ON=C1C=CC(=NOC(=O)c2ccccc2)C=C1)c1ccccc1,"2,5-Cyclohexadiene-1,4-dione, bis(O-benzoyloxime)",NOCAS_861754,0.0,C20H14N2O4,26,346.342,3.538,Other
+c1ccc2[nH]ccc2c1,Indole,120-72-9,1.0,C8H7N,9,117.151,2.168,Other
+Oc1ccc(Cl)cc1Cl,"2,4-Dichlorophenol",120-83-2,0.0,C6H4Cl2O,9,163.003,2.699,Other
+Nc1cccc(S(=O)(=O)O)c1,3-Aminobenzenesulfonic acid,121-47-1,0.0,C6H7NO3S,11,173.193,0.516,Surfactant_Ethox_Sulf
+O=[N+]([O-])c1cccc(Cl)c1,1-Chloro-3-nitrobenzene,121-73-3,0.0,C6H4ClNO2,10,157.556,2.248,Other
+COP(=S)(OC)Oc1ccc([N+](=O)[O-])c(C)c1,Fenitrothion,122-14-5,1.0,C9H12NO5PS,17,277.238,2.799,Other
+c1ccc(Nc2ccccc2)cc1,Diphenylamine,122-39-4,0.0,C12H11N,13,169.227,3.43,Other
+CC(=O)Nc1ccc(N)cc1,4-Aminoacetanilide,122-80-5,1.0,C8H10N2O,11,150.181,1.227,Other
+Oc1ccc(O)cc1,Hydroquinone,123-31-9,1.0,C6H6O2,8,110.112,1.098,Other
+CC(=O)CC(C)(C)O,Diacetone alcohol,123-42-2,1.0,C6H12O2,8,116.16,0.736,Other
+CCCC=O,Butyraldehyde,123-72-8,1.0,C4H8O,5,72.107,0.985,Other
+O=C(O)CCCCC(=O)O,Hexanedioic acid,124-04-9,1.0,C6H10O4,10,146.142,0.716,Alkyl_Aliphatic
+CCCCOCCOCCOC(C)=O,2-(2-Butoxyethoxy)ethyl acetate,124-17-4,1.0,C10H20O4,14,204.266,1.383,Surfactant_Ethox_Sulf
+O=[N+]([O-])C(CO)(CO)CO,"2-(Hydroxymethyl)-2-nitro-1,3-propanediol",126-11-4,1.0,C4H9NO5,10,151.118,-2.021,Other
+O=P(OCC(Br)CBr)(OCC(Br)CBr)OCC(Br)CBr,"Tris(2,3-dibromopropyl) phosphate",126-72-7,1.0,C9H15Br6O4P,20,697.613,5.62,Halogenated_Aliph
+ClC(COCC(Cl)C(Cl)(Cl)Cl)C(Cl)(Cl)Cl,"1,1'-Oxybis[2,3,3,3-tetrachloropropane]",NOCAS_861778,0.0,C6H6Cl8O,15,377.737,4.958,Halogenated_Aliph
+O=C1c2ccccc2C(=O)c2cc(Cl)ccc21,2-Chloroanthraquinone,131-09-9,0.0,C14H7ClO2,17,242.661,3.115,Other
+c1ccc2c(c1)oc1ccccc12,Dibenzofuran,132-64-9,1.0,C12H8O,13,168.195,3.586,Other
+Nc1cc(Cl)cc(C(=O)O)c1Cl,Chloramben,133-90-4,0.0,C7H5Cl2NO2,12,206.028,2.274,Other
+COc1cc(C=O)cc(OC)c1O,Syringaldehyde,134-96-3,1.0,C9H10O4,13,182.175,1.222,Other
+c1ccc(Nc2ccc3ccccc3c2)cc1,N-Phenyl-2-naphthylamine,135-88-6,0.0,C16H13N,17,219.287,4.583,Other
+CCCCCCCCC=CCCCCCCCC(=O)N(C)CCS(=O)(=O)O,Sodium N-methyl-N-oleoyltaurate,137-20-2,1.0,C21H41NO4S,27,403.629,5.37,Surfactant_Ethox_Sulf
+O=[N+]([O-])c1ccc(S(=O)(=O)O)cc1,"Benzenesulfonic acid, 4-nitro-",138-42-1,0.0,C6H5NO5S,13,203.175,0.841,Surfactant_Ethox_Sulf
+CC(=O)OCc1ccccc1,Benzyl acetate,140-11-4,1.0,C9H10O2,11,150.177,1.75,Other
+CCCCOCCOCCOC(=O)CCCCC(=O)OCCOCCOCCCC,Bis[2-(2-butoxyethoxy)ethyl] hexandioate,141-17-3,1.0,C22H42O8,30,434.57,3.3,Surfactant_Ethox_Sulf
+O=C(O)CC(=O)O,Propanedioic acid,141-82-2,1.0,C3H4O4,7,104.061,-0.454,Other
+C1=CCCC1,Cyclopentene,142-29-0,1.0,C5H8,5,68.119,1.726,Other
+CCCNCCC,Dipropylamine,142-84-7,1.0,C6H15N,7,101.193,1.396,Other
+CC(C)C(O)C(C)(C)CO,"2,2,4-Trimethyl-1,3-pentanediol",144-19-4,1.0,C8H18O2,10,146.23,1.022,Other
+COc1cccc(O)c1,3-Methoxyphenol,150-19-6,1.0,C7H8O2,9,124.139,1.401,Other
+CCCCCCCCCCCCOS(=O)(=O)O,Lauryl sulfate,151-41-7,1.0,C12H26O4S,17,266.403,3.727,Surfactant_Ethox_Sulf
+c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,Perylene,198-55-0,0.0,C20H12,20,252.316,5.737,Other
+c1ccc2cccc-2cc1,Azulene,275-51-4,0.0,C10H8,10,128.174,2.791,Other
+CCOP(=S)(S)OCC,"O,O-Diethyl dithiophosphate",298-06-6,0.0,C4H11O2PS2,9,186.238,2.214,Other
+CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,Diuron,330-54-1,0.0,C9H10Cl2N2O,14,233.098,3.087,Other
+CC(=O)Nc1ccc2c(c1)Cc1cc(F)ccc1-2,7-Fluoro-N-2-acetylaminofluorene,343-89-5,0.0,C15H12FNO,18,241.265,3.355,Other
+N#CNC(=N)N,Cyanoguanidine,461-58-5,0.0,C2H4N4,6,84.082,-1.049,Other
+ClC1=C(Cl)C2(Cl)C3C4C=CC(C4)C3C1(Cl)C2(Cl)Cl,Isodrin,465-73-6,0.0,C12H8Cl6,18,364.914,5.27,Halogenated_Aliph
+c1ccc2c(c1)CC1c3ccccc3CCN1C2,Berbine,NOCAS_870550,0.0,C17H17N,18,235.33,3.342,Other
+O=C(O)c1ccnc(C(=O)O)c1,"2,4-Pyridinedicarboxylic acid",499-80-9,1.0,C7H5NO4,12,167.12,0.478,Other
+CC(C)CC(=O)O,Isovaleric acid,503-74-2,1.0,C5H10O2,7,102.133,1.117,Other
+Nc1ccccn1,2-Aminopyridine,504-29-0,0.0,C5H6N2,7,94.117,0.664,Other
+CCOC(=O)C(O)(c1ccc(Cl)cc1)c1ccc(Cl)cc1,Chlorobenzilate,510-15-6,0.0,C16H14Cl2O3,21,325.191,3.792,Other
+CC(=O)C1CCOC1=O,3-Acetyldihydro-2(3H)-furanone,517-23-7,1.0,C6H8O3,9,128.127,0.139,Other
+O=C(O)C(Br)C(Br)C(=O)O,"Butanedioic acid, 2,3-dibromo-",NOCAS_862120,0.0,C4H4Br2O4,10,275.88,0.683,Halogenated_Aliph
+O=[N+]([O-])c1ccccc1[N+](=O)[O-],"1,2-Dinitrobenzene",528-29-0,0.0,C6H4N2O4,12,168.108,1.503,Other
+Oc1ccccc1I,2-Iodophenol,533-58-4,0.0,C6H5IO,8,220.009,1.997,Other
+CC(C)c1ccc(CO)cc1,4-Isopropylbenzyl alcohol,536-60-7,1.0,C10H14O,11,150.221,2.302,Other
+Oc1ccc(I)cc1,4-Iodophenol,540-38-5,0.0,C6H5IO,8,220.009,1.997,Other
+Clc1cccc(Cl)c1,"1,3-Dichlorobenzene",541-73-1,0.0,C6H4Cl2,8,147.004,2.993,Other
+CC(C)CCOCCC(C)C,Isoamyl ether,544-01-4,0.0,C10H22O,11,158.285,3.095,Other
+CCC(CC)[N+](=O)[O-],3-Nitropentane,551-88-2,1.0,C5H11NO2,8,117.148,1.452,Other
+O=[N+]([O-])c1cccc(O)c1,3-Nitrophenol,554-84-7,1.0,C6H5NO3,10,139.11,1.3,Other
+Cc1cccc(OP(=O)(Oc2cccc(C)c2)Oc2cccc(C)c2)c1,Tri-m-tolyl phosphate,563-04-2,1.0,C21H21O4P,26,368.369,6.257,Other
+O=S(=O)(O)c1ccc2c(O)cc(S(=O)(=O)O)cc2c1,"2,7-Naphthalenedisulfonic acid, 4-hydroxy-",578-85-8,1.0,C10H8O7S2,19,304.301,1.039,Surfactant_Ethox_Sulf
+S=c1[nH]c2ccccc2[nH]1,2-Mercaptobenzimidazole,583-39-1,0.0,C7H6N2S,10,150.206,2.225,Other
+C=Cc1cccc([N+](=O)[O-])c1,3-Nitrostyrene,586-39-0,0.0,C8H7NO2,11,149.149,2.238,Other
+Oc1cccc(Br)c1,"Phenol, 3-bromo-",591-20-8,0.0,C6H5BrO,8,173.009,2.155,Other
+CCCCC(C)=O,2-Hexanone,591-78-6,0.0,C6H12O,7,100.161,1.766,Other
+C=CC(C)O,(2S)-but-3-en-2-ol,6118-13-4,1.0,C4H8O,5,72.107,0.553,Other
+COC(=O)c1ccccc1C(=O)c1ccccc1,Methyl o-benzoylbenzoate,606-28-0,0.0,C15H12O3,18,240.258,2.704,Other
+Cc1ccc([N+](=O)[O-])c([N+](=O)[O-])c1,"3,4-Dinitrotoluene",610-39-9,0.0,C7H6N2O4,13,182.135,1.811,Other
+Cc1ccc(O)cc1Cl,"Phenol, 3-chloro-4-methyl-",615-62-3,0.0,C7H7ClO,9,142.585,2.354,Other
+CCCN(CCC)N=O,N-Nitrosodipropylamine,621-64-7,0.0,C6H14N2O,9,130.191,1.79,Other
+N#Cc1ccc(C#N)cc1,"1,4-Benzenedicarbonitrile",623-26-7,0.0,C8H4N2,10,128.134,1.43,Other
+CCNC(C)=O,"Acetamide, N-ethyl-",625-50-3,1.0,C4H9NO,6,87.122,0.142,Other
+CN1CCCCC1,"Piperidine, 1-methyl-",626-67-5,0.0,C6H13N,7,99.177,1.102,Alkyl_Aliphatic
+CCCCCCCCCCCCCC,Tetradecane,629-59-4,1.0,C14H30,14,198.394,5.707,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCC,Heptadecane,629-78-7,1.0,C17H36,17,240.475,6.878,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCC,Docosane,629-97-0,1.0,C22H46,22,310.61,8.828,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Nonacosane,630-03-5,1.0,C29H60,29,408.799,11.559,Alkyl_Aliphatic
+O=C(O)c1ccccc1S(=O)(=O)O,"Benzoic acid, 2-sulfo-",632-25-7,0.0,C7H6O5S,13,202.187,0.632,Surfactant_Ethox_Sulf
+CCOC(=O)C(C)(C)Oc1ccc(Cl)cc1,Clofibrate,637-07-0,1.0,C12H15ClO3,16,242.702,3.061,Other
+ClP(Cl)c1ccccc1,Phenyl phosphorus dichloride,644-97-3,0.0,C6H5Cl2P,9,178.986,3.101,Other
+CN(C)P(=O)(N(C)C)N(C)C,Hexamethylphosphoramide,680-31-9,0.0,C6H18N3OP,11,179.204,0.779,Other
+O=Cc1ccc([N+](=O)[O-])o1,5-Nitro-2-furaldehyde,698-63-5,1.0,C5H3NO4,10,141.082,1.0,Other
+CC(C)(C)c1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1,"2,4,6-Tris(tert-butyl)phenol",732-26-3,0.0,C18H30O,19,262.437,5.285,Other
+Clc1ccccc1NNc1ccccc1Cl,"1,2-Bis(2-chlorophenyl)hydrazine",782-74-1,0.0,C12H10Cl2N2,16,253.132,4.432,Other
+CC(=O)OC1CC(C)OC(C)O1,Dimethoxane,828-00-2,1.0,C8H14O4,12,174.196,1.047,Other
+CN1CCCC1=O,N-Methyl-2-pyrrolidone,872-50-4,1.0,C5H9NO,7,99.133,0.239,Other
+O=C1OC(=O)C2CC=CCC12,"trans-4-Cyclohexene-1,2-dicarboxylic anhydride",85-43-8,0.0,C8H8O3,11,152.149,0.652,Other
+CCCCCCCCCC[N+](C)(C)Cc1ccccc1,Benzyldimethyldecylammonium chloride,965-32-2,0.0,C19H34N+,20,276.488,5.404,Surfactant_Ethox_Sulf
+C=Cc1ccc(Cl)cc1,"Benzene, 1-chloro-4-ethenyl-",1073-67-2,0.0,C8H7Cl,9,138.597,2.983,Other
+CCCCCCCCN(CCCCCCCC)CCCCCCCC,Trioctylamine,1116-76-3,1.0,C24H51N,25,353.679,8.37,Alkyl_Aliphatic
+COc1cc(C=CC(=O)O)ccc1O,Ferulic acid,1135-24-6,1.0,C10H10O4,14,194.186,1.499,Other
+CCCCC(CC)COP(=O)(Oc1ccccc1)Oc1ccccc1,2-Ethylhexyl diphenyl phosphate,1241-94-7,0.0,C20H27O4P,25,362.406,6.486,Other
+CC(C)(C)c1cc(C(C)(C)C)cc(C(C)(C)C)c1,"1,3,5-Tri-tert-butylbenzene",1460-02-2,0.0,C18H30,18,246.438,5.579,Other
+CCCCCCCCCCCCS(=O)(=O)O,1-Dodecanesulfonic acid,1510-16-3,1.0,C12H26O3S,16,250.404,3.795,Surfactant_Ethox_Sulf
+COC(C)(C)C,Methyl tert-butyl ether,1634-04-4,0.0,C5H12O,6,88.15,1.431,Other
+N#Cc1cc(I)c(O)c(I)c1,Ioxynil,1689-83-4,0.0,C7H3I2NO,11,370.915,2.473,Other
+Clc1cc2c(cc1Cl)Oc1cc(Cl)c(Cl)cc1O2,"2,3,7,8-Tetrachlorodibenzo-p-dioxin",1746-01-6,0.0,C12H4Cl4O2,18,321.974,6.198,Other
+O=[N+]([O-])c1ccc(Oc2ccc(Cl)cc2Cl)cc1,Nitrofen,1836-75-5,0.0,C12H7Cl2NO3,18,284.098,4.694,Other
+CCCCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],Benfluralin,1861-40-1,0.0,C13H16F3N3O4,23,335.282,4.148,Other
+Nc1c(Cl)c(Cl)nc(C(=O)O)c1Cl,Picloram,1918-02-1,0.0,C6H3Cl3N2O2,13,241.461,2.322,Other
+CN(C)C(=O)Nc1ccc(Oc2ccc(Cl)cc2)cc1,Chloroxuron,1982-47-4,0.0,C15H15ClN2O2,20,290.75,4.226,Other
+CCCCCCCCCCN,1-Decanamine,2016-57-1,1.0,C10H23N,11,157.301,3.086,Alkyl_Aliphatic
+Cc1ccc(O)cc1[N+](=O)[O-],3-Nitro-p-cresol,2042-14-0,0.0,C7H7NO3,11,153.137,1.609,Other
+CCOP(=S)(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1,EPN,2104-64-5,0.0,C14H14NO4PS,21,323.31,3.645,Other
+COc1cccc2ccccc12,"Naphthalene, 1-methoxy-",2216-69-5,0.0,C11H10O,12,158.2,2.848,Other
+OCCCOCCCO,Bis(3-hydroxypropyl) ether,NOCAS_862919,0.0,C6H14O3,9,134.175,-0.232,Other
+C=CC(C)CCC=C(C)C,"3,7-Dimethylocta-1,6-diene",2436-90-0,1.0,C10H18,10,138.254,3.555,Other
+C=CC(=O)OCCCCCC,Hexyl acrylate,2499-95-8,1.0,C9H16O2,11,156.225,2.296,Alkyl_Aliphatic
+Cc1cc(O)ccc1[N+](=O)[O-],4-Nitro-m-cresol,2581-34-2,0.0,C7H7NO3,11,153.137,1.609,Other
+O=S(=O)(O)c1cc(S(=O)(=O)O)c2c(N=Nc3ccc(S(=O)(=O)O)c4ccccc34)c(O)ccc2c1,SX purple,2611-82-7,0.0,C20H14N2O10S3,35,538.537,3.854,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCOP(=O)(O)O,Dodecyl dihydrogen phosphate,12751-23-4,1.0,C12H27O4P,17,266.318,4.017,Alkyl_Aliphatic
+CC(C)(C)c1cc(-c2ccccc2)cc(C(C)(C)C)c1O,"[1,1'-Biphenyl]-4-ol, 3,5-bis(1,1-dimethylethyl)-",2668-47-5,0.0,C20H26O,21,282.427,5.654,Other
+CCOP(=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,Chlorpyrifos,2921-88-2,0.0,C9H11Cl3NO3PS,18,350.591,4.718,Other
+CCCCCCCC(=O)N(CCO)CCO,"Octanamide, N,N-bis(2-hydroxyethyl)-",3077-30-3,1.0,C12H25NO3,16,231.336,1.16,Alkyl_Aliphatic
+C=C(C)C(=O)OCC(CC)(COC(=O)C(=C)C)COC(=O)C(=C)C,Trimethylolpropane trimethacrylate,3290-92-4,1.0,C18H26O6,24,338.4,2.741,Other
+CCCCCCCCCCCCCCCCCC(=O)NCO,"Octadecanamide, N-(hydroxymethyl)-",3370-35-2,1.0,C19H39NO2,22,313.526,5.314,Alkyl_Aliphatic
+CCCCCC[Si](Cl)(CCCCCC)CCCCCC,"Silane, chlorotrihexyl-",3634-67-1,0.0,C18H39ClSi,20,319.049,7.912,Alkyl_Aliphatic
+CC(N)c1ccccc1,"Benzenemethanamine, .alpha.-methyl-, (R)-",NOCAS_862301,0.0,C8H11N,9,121.183,1.706,Other
+CCc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1,"2,6-Di-tert-butyl-4-ethylphenol",4130-42-1,0.0,C16H26O,17,234.383,4.55,Other
+Nc1ccc(N)nc1,"Pyridine, 2,5-diamino-",4318-76-7,1.0,C5H7N3,8,109.132,0.246,Other
+CCCCCCCCCCCCOCCCCCCCCCCCC,Didodecyl ether,4542-57-8,1.0,C24H50O,25,354.663,8.845,Alkyl_Aliphatic
+Clc1nnc(Cl)c2ccccc12,"1,4-Dichlorophthalazine",4752-10-7,0.0,C8H4Cl2N2,12,199.04,2.937,Other
+CCCCOCC(C)O,1-Butoxy-2-propanol,5131-66-8,1.0,C7H16O2,9,132.203,1.184,Other
+CC(C)=CCCC(C)=CC=O,"3,7-Dimethyl-2,6-octadienal",5392-40-5,1.0,C10H16O,11,152.237,2.878,Other
+N#CCCCCCCCCCCC(=O)O,11-Cyanoundecanoic acid,5810-18-4,1.0,C12H21NO2,15,211.305,3.496,Alkyl_Aliphatic
+O=C1Nc2ccccc2CCc2ccccc21,"5,6,11,12-Tetrahydrodibenz(b,f)azocin-6-one",6047-29-6,1.0,C15H13NO,17,223.275,3.038,Other
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC,Tetratetracontane,7098-22-8,1.0,C44H90,44,619.204,17.41,Alkyl_Aliphatic
+O=C(O)C=Cc1ccc(O)cc1,p-Hydroxycinnamic acid,7400-08-0,1.0,C9H8O3,12,164.16,1.49,Other
+CCCCCCCCCCCCCCCC(=O)N(CCO)CCO,"Amides, C12-18, N,N-bis(hydroxyethyl)",68155-06-6,1.0,C20H41NO3,24,343.552,4.281,Alkyl_Aliphatic
+CC(C)CN1CCOCC1,4-Isobutylmorpholine,10315-98-7,0.0,C8H17NO,10,143.23,0.975,Other
+Clc1ccc(C(Cl)(Cl)Cl)c(Cl)c1,"2,4-Dichloro-1-(trichloromethyl)benzene",13014-18-1,0.0,C7H3Cl5,12,264.366,4.82,Halogenated_Aliph
+CCCCNCC,N-Ethyl-N-butylamine,13360-63-9,1.0,C6H15N,7,101.193,1.396,Other
+CC(CCl)OP(=O)(OC(C)CCl)OC(C)CCl,Tris(2-chloroisopropyl)phosphate,13674-84-5,0.0,C9H18Cl3O4P,17,327.572,4.026,Halogenated_Aliph
+CCC(C)N,2-Butanamine,13952-84-6,1.0,C4H11N,5,73.139,0.744,Other
+Cc1ccc(NC(=O)N(C)C)cc1Cl,Chlorotoluron,15545-48-9,0.0,C10H13ClN2O,14,212.68,2.742,Other
+CC=C1CC2C=CC1C2,5-Ethylidene-2-norbornene,16219-75-3,0.0,C9H12,9,120.195,2.529,Other
+O=[N+]([O-])c1c(Cl)cc(Cl)cc1Cl,"2,4,6-Trichloronitrobenzene",18708-70-8,0.0,C6H2Cl3NO2,12,226.446,3.555,Other
+CNC(=O)CC(C)=O,N-Methyl-3-oxobutyramide,20306-75-6,1.0,C5H9NO2,8,115.132,-0.288,Other
+CC(=O)OCC(CO)OC(C)=O,"1,2,3-Propanetriol, diacetate",25395-31-7,1.0,C7H12O5,12,176.168,-0.527,Other
+O=C(O)CCCCCCBr,7-Bromoheptanoic acid,30515-28-7,1.0,C7H13BrO2,10,209.083,2.416,Halogenated_Aliph
+CN(C)CCCN(CCCN(C)C)CCCN(C)C,"N,N-Bis[3-(dimethylamino)propyl]-N',N'-dimethylpropane-1,3-diamine",33329-35-0,0.0,C15H36N4,19,272.481,1.144,Other
+CCCCCCCCCCCCCCCCO,1-Hexadecanol,36653-82-4,1.0,C16H34O,17,242.447,5.46,Alkyl_Aliphatic
+CCCCCCc1ccc(-c2ccc(C#N)cc2)cc1,4-Hexyl-4'-cyanobiphenyl,41122-70-7,0.0,C19H21N,20,263.384,5.348,Alkyl_Aliphatic
+CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc1cccc(Oc2ccccc2)c1,(+)-trans-Permethrin,51877-74-8,0.0,C21H20Cl2O3,26,391.294,6.113,Other
+Nc1c(Oc2ccc(Br)cc2)cc(O)c2c1C(=O)c1ccccc1C2=O,"9,10-Anthracenedione, 1-amino-2-(4-bromophenoxy)-4-hydroxy-",59722-76-8,0.0,C20H12BrNO4,26,410.223,4.305,Other
+N#CCCN(CCC#N)c1ccc(N=Nc2c(Cl)cc([N+](=O)[O-])cc2Cl)cc1,"Propanenitrile, 3,3'-[[4-[(2,6-dichloro-4-nitrophenyl)azo]phenyl]imino]bis-",67923-43-7,0.0,C18H14Cl2N6O2,28,417.256,5.951,Other
+c1cc(-c2ncco2)cc(-c2ncco2)c1,"1,3-Bis(2-oxazolyl)benzene",NOCAS_877055,0.0,C12H8N2O2,16,212.208,2.997,Other
+Nc1ncc(C=O)s1,2-Amino-5-formylthiazole,1003-61-8,1.0,C4H4N2OS,8,128.156,0.538,Other
+CC(=O)Oc1cccnc1,3-Pyridyl acetate,17747-43-2,1.0,C7H7NO2,10,137.138,1.007,Other
+CCCCC1CCC(OC(=O)C2CCC(CCCC)CC2)CC1,4-Butylcyclohexyl 4-butylcyclohexylcarboxylate,NOCAS_878600,1.0,C21H38O2,23,322.533,6.275,Other
+COC(=O)CC[N+](=O)[O-],Methyl 3-nitropropanoate,20497-95-4,1.0,C4H7NO4,9,133.103,-0.174,Other
+c1ccc(N(CC2CO2)CC2CO2)cc1,NOCAS_862832,NOCAS_862832,0.0,C12H15NO2,15,205.257,1.291,Other
+c1cc(N(CC2CO2)CC2CO2)ccc1Cc1ccc(N(CC2CO2)CC2CO2)cc1,"4,4'-Methylenebis(N,N-diglycidylaniline)",28768-32-3,0.0,C25H30N2O4,31,422.525,2.485,Other
+C1=CCC2CC=CC2C1,"3a,4,7,7a-Tetrahydroindene",3048-65-5,0.0,C9H12,9,120.195,2.529,Other
+C=C(Br)c1ccccc1,"Styrene, alpha-bromo-",98-81-7,0.0,C8H7Br,9,183.048,3.052,Other
+C=CC(=O)OCCn1c(=O)n(CCOC(=O)C=C)c(=O)n(CCOC(=O)C=C)c1=O,"(2,4,6-Trioxo-1,3,5-triazinane-1,3,5-triyl)triethane-2,1-diyl trisprop-2-enoate",40220-08-4,0.0,C18H21N3O9,30,423.378,-1.641,Other
+C=CCOC(=O)OCCOCCOC(=O)OCC=C,"2,5,8,10-Tetraoxatridec-12-enoic acid, 9-oxo-, 2-propenyl ester",142-22-3,1.0,C12H18O7,19,274.269,1.681,Surfactant_Ethox_Sulf
+C=C(C)C(=O)OC1CCCCC1,Cyclohexyl methacrylate,101-43-9,1.0,C10H16O2,12,168.236,2.438,Alkyl_Aliphatic
+C=CCOC(=O)C(=C)C,Allyl methacrylate,96-05-9,1.0,C7H10O2,9,126.155,1.292,Other
+CC(=O)C(N=Nc1ccc(-c2ccc(N=NC(C(C)=O)C(=O)Nc3ccccc3)c(Cl)c2)cc1Cl)C(=O)Nc1ccccc1,C.I. Pigment Yellow 12,NOCAS_859966,0.0,C32H26Cl2N6O4,44,629.504,8.02,Other
+CC(=O)CC(=O)Nc1ccc(-c2ccc(NC(=O)CC(C)=O)c(C)c2)cc1C,"Butanamide, N,N'-(3,3'-dimethyl[1,1'-biphenyl]-4,4'-diyl)bis[3-oxo-",91-96-3,0.0,C22H24N2O4,28,380.444,3.806,Other
+CC(C)(C)CC(C)(C)c1ccc(O)cc1,"4-(1,1,3,3-Tetramethylbutyl)phenol",140-66-9,0.0,C14H22O,15,206.329,4.106,Other
+CC(C)(C)OO,tert-Butyl hydroperoxide,75-91-2,0.0,C4H10O2,6,90.122,1.274,Other
+CC(C)(C)c1cc(CO)cc(C(C)(C)C)c1O,di-tert-Butyl-4-hydroxymethyl phenol,88-26-6,0.0,C15H24O2,17,236.355,3.48,Other
+CC(C)(C)c1cc(-n2nc3ccc(Cl)cc3n2)c(O)c(C(C)(C)C)c1,"Phenol, 2-(5-chloro-2H-benzotriazol-2-yl)-4,6-bis(1,1-dimethylethyl)-",3864-99-1,0.0,C20H24ClN3O,25,357.885,5.375,Other
+CC(C)(C)c1ccc2c(c1)C(=O)c1ccccc1C2=O,"9,10-Anthracenedione, 2-(1,1-dimethylethyl)-",84-47-9,0.0,C18H16O2,20,264.324,3.76,Other
+C=C(CC(C)(C)c1ccccc1)c1ccccc1,alpha-(2-Methyl-2-phenylpropyl)styrene,6362-80-7,0.0,C18H20,18,236.358,5.068,Other
+CC(C)(c1ccccc1)c1ccc(Nc2ccc(C(C)(C)c3ccccc3)cc2)cc1,4-(2-Phenylpropan-2-yl)-N-[4-(2-phenylpropan-2-yl)phenyl]aniline,10081-67-1,0.0,C30H31N,31,405.585,8.082,Other
+CC(=O)C=C(C)C,4-Methylpent-3-en-2-one,141-79-7,1.0,C6H10O,7,98.145,1.542,Other
+C=CC(C)(O)CCC=C(C)C,Linalool,78-70-6,1.0,C10H18O,11,154.253,2.67,Other
+CC(=O)C(C)C,3-Methyl-2-butanone,563-80-4,1.0,C5H10O,6,86.134,1.231,Other
+CC(C)CC(C)(C)C,"2,2,4-Trimethylpentane",540-84-1,0.0,C8H18,8,114.232,3.079,Other
+CC(C)CCCCCCCCCCCCCCC(=O)O,Isostearic acid,2724-58-5,1.0,C18H36O2,20,284.484,6.188,Alkyl_Aliphatic
+CC(C)Nc1ccc(NC(C)C)c2c1C(=O)c1ccccc1C2=O,"1,4-Bis(N-isopropylamino)anthraquinone",14233-37-5,0.0,C20H22N2O2,24,322.408,4.103,Other
+CC(C)OC(=O)OOC(C)(C)C,NOCAS_862908,NOCAS_862908,0.0,C8H16O4,12,176.212,2.278,Other
+CC(C)c1ccc(C=O)cc1,4-Isopropylbenzaldehyde,122-03-2,1.0,C10H12O,11,148.205,2.623,Other
+CC(C)c1cccc(C(C)C)c1O,Propofol,2078-54-8,0.0,C12H18O,13,178.275,3.639,Other
+CC(CC=O)CC(C)(C)C,"3,5,5-Trimethylhexanal",5435-64-3,0.0,C9H18O,10,142.242,2.648,Other
+CC(CO)(CO)CO,"2-(Hydroxymethyl)-2-methyl-1,3-propanediol",77-85-0,0.0,C5H12O3,8,120.148,-1.03,Other
+CC(N)=S,Thioacetamide,62-55-5,0.0,C2H5NS,4,75.136,0.292,Other
+CC(O)CNCC(C)O,Diisopropanolamine,110-97-4,1.0,C6H15NO2,9,133.191,-0.662,Other
+CC12CCC(CC1=O)C2(C)C,Camphor,76-22-2,1.0,C10H16O,11,152.237,2.402,Other
+CC1(C)CC(=O)CC(C)(C)N1,"2,2,6,6-Tetramethyl-4-piperidone",826-36-8,0.0,C9H17NO,11,155.241,1.496,Other
+CC1(CCl)CO1,NOCAS_870659,NOCAS_870659,0.0,C4H7ClO,6,106.552,1.014,Halogenated_Aliph
+CC1=CC(C)(C)Nc2ccccc21,147-47-7,147-47-7,0.0,C12H15N,13,173.259,3.294,Other
+CC1=NN(c2cc(Cl)c(S(=O)(=O)O)cc2Cl)C(=O)C1,"Benzenesulfonic acid, 2,5-dichloro-4-(4,5-dihydro-3-methyl-5-oxo-1H-pyrazol-1-yl)-",84-57-1,0.0,C10H8Cl2N2O4S,19,323.157,2.353,Surfactant_Ethox_Sulf
+CC1COC(=O)O1,Propylene carbonate,108-32-7,1.0,C4H6O3,7,102.089,0.542,Other
+CCC(=O)c1ccccc1,1-Phenylpropan-1-one,93-55-0,1.0,C9H10O,10,134.178,2.279,Other
+CCC(CC)C(=O)OCCOCCOCCOC(=O)C(CC)CC,NOCAS_861696,NOCAS_861696,1.0,C18H34O6,24,346.464,2.978,Surfactant_Ethox_Sulf
+C=CC(=O)OCC(CC)(COC(=O)C=C)COC(=O)C=C,Trimethylolpropane triacrylate,15625-89-5,0.0,C15H20O6,21,296.319,1.57,Other
+CCC(O)CO,"1,2-Butanediol",584-03-2,1.0,C4H10O2,6,90.122,-0.25,Other
+CCC=CCCO,(Z)-3-Hexen-1-ol,928-96-1,1.0,C6H12O,7,100.161,1.335,Other
+CCCCC(CC)(CO)CO,"2-Butyl-2-ethyl-1,3-propanediol",115-84-4,0.0,C9H20O2,11,160.257,1.558,Other
+CCCCCBr,1-Bromopentane,110-53-2,0.0,C5H11Br,6,151.047,2.572,Halogenated_Aliph
+CCCCCC1OC1CC1OC1CCCCCCCC(=O)OCC(COC(=O)CCCCCCCC1OC1CC1OC1CCCCC)OC(=O)CCCCCCCC1OC1CC1OC1CCCCC,8013-07-8,8013-07-8,1.0,C57H98O12,69,975.399,12.692,Alkyl_Aliphatic
+CCCCCCC(C)O,2-Octanol,123-96-6,1.0,C8H18O,9,130.231,2.338,Alkyl_Aliphatic
+CCCCCCCCCCCC(=O)OOC(=O)CCCCCCCCCCC,"Peroxide, bis(1-oxododecyl)",105-74-8,1.0,C24H46O4,28,398.628,7.83,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCC(=O)OCC(O)C1OCC(O)C1O,Sorbitan monohexadecanoate,5050-91-9,1.0,C22H42O6,28,402.572,3.492,Surfactant_Ethox_Sulf
+CCCCCCCCCCCCCCCCCCC1CO1,19780-16-6,19780-16-6,1.0,C20H40O,21,296.539,7.037,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCCCCOC(=O)CCc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1,"Octadecyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate",2082-79-3,0.0,C35H62O3,38,530.878,10.724,Alkyl_Aliphatic
+CCCCCCCCCCCCCCCc1cccc(O)c1,"Phenol, 3-pentadecyl-",501-24-6,1.0,C21H36O,22,304.518,7.026,Alkyl_Aliphatic
+CCCCCCCCCCCCCl,1-Chlorododecane,112-52-7,1.0,C12H25Cl,13,204.785,5.146,Halogenated_Aliph
+CCCCCCCCCc1cccc(O)c1CCCCCCCCC,"Phenol, dinonyl-",1323-65-5,0.0,C24H42O,25,346.599,7.978,Alkyl_Aliphatic
+CCCCCCCCc1ccc(Nc2ccc(CCCCCCCC)cc2)cc1,"4,4'-Dioctyldiphenylamine",101-67-7,0.0,C28H43N,29,393.659,9.236,Alkyl_Aliphatic
+CCCCN(CCCC)CCCC,Tributylamine,102-82-9,0.0,C12H27N,13,185.355,3.689,Other
+CCCCc1ccc(C=O)cc1,"Benzaldehyde, 4-butyl-",1200-14-2,0.0,C11H14O,12,162.232,2.842,Other
+CCN(CC)c1ccc(C=O)cc1,4-(Diethylamino)benzaldehyde,120-21-8,0.0,C11H15NO,13,177.247,2.345,Other
+CCN(O)CC,"N,N-Diethylhydroxylamine",3710-84-7,0.0,C4H11NO,6,89.138,0.717,Other
+CCOC(=O)CC(=O)OCC,Diethyl propanedioate,105-53-3,1.0,C7H12O4,11,160.169,0.503,Other
+CCc1ccc(-c2ccccc2)cc1,"1,1'-Biphenyl, 4-ethyl-",5707-44-8,0.0,C14H14,14,182.266,3.916,Other
+CCc1ccccc1[N+](=O)[O-],"Benzene, 1-ethyl-2-nitro-",612-22-6,0.0,C8H9NO2,11,151.165,2.157,Other
+CN(C)CCCCCCN(C)C,"N,N,N',N`-Tetramethylhexanediamine",111-18-2,0.0,C10H24N2,12,172.316,1.67,Alkyl_Aliphatic
+CN(C)c1cccc(C(=O)O)c1,"Benzoic acid, 3-(dimethylamino)-",99-64-9,0.0,C9H11NO2,12,165.192,1.451,Other
+CNCCO,N-Methylethanolamine,109-83-1,1.0,C3H9NO,5,75.111,-0.802,Other
+COC(=O)CC(=O)C(C)(C)C,"Methyl 4,4,4-trimethylacetoacetate",55107-14-7,0.0,C8H14O3,11,158.197,1.165,Other
+COCCOCCOCCO,2-[2-(2-Methoxyethoxy)ethoxy]ethanol,112-35-6,1.0,C7H16O4,11,164.201,-0.342,Surfactant_Ethox_Sulf
+COc1c2occc2cc2ccc(=O)oc12,8-Methoxypsoralen,298-81-7,0.0,C12H8O4,16,216.192,2.548,Other
+COc1ccc(O)c(C(C)(C)C)c1,121-00-6,121-00-6,0.0,C11H16O2,13,180.247,2.698,Other
+COc1ccc(C=O)cc1OC,Veratraldehyde,120-14-9,1.0,C9H10O3,12,166.176,1.516,Other
+CCOC(=O)CC(=O)c1ccc(OC)cc1,"Benzenepropanoic acid, 4-methoxy-.beta.-oxo-, ethyl ester",2881-83-6,1.0,C12H14O4,16,222.24,1.831,Other
+C[N+](C)(C)OP(=O)(O)OP(=O)(O)OCC1OC(n2ccc(N)nc2=O)C(O)C1O,Citicoline,987-78-0,1.0,C12H23N4O11P2+,29,461.281,-1.683,Surfactant_Ethox_Sulf
+Cc1ccsc1,"Thiophene, 3-methyl-",616-44-4,0.0,C5H6S,6,98.17,2.057,Other
+Cc1ccc(C)c(Cc2ccccc2)c1,"2,5-Dimethyldiphenylmethane",13540-50-6,0.0,C15H16,15,196.293,3.894,Other
+Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(CC(O)C(O)C(O)CO)c2cc1C,Riboflavin,83-88-5,0.0,C17H20N4O6,27,376.369,-1.724,Other
+Cc1ccc(C(C)(C)C)c(O)c1,2-tert-Butyl-5-methylphenol,88-60-8,0.0,C11H16O,12,164.248,2.998,Other
+Cc1ccc([N+](=O)[O-])cc1Cl,2-Chloro-1-methyl-4-nitrobenzene,121-86-8,0.0,C7H6ClNO2,11,171.583,2.557,Other
+Cc1ccc([N+](=O)[O-])cc1[N+](=O)[O-],121-14-2,121-14-2,0.0,C7H6N2O4,13,182.135,1.811,Other
+Cc1cccc2ccccc12,1-Methylnaphthalene,90-12-0,0.0,C11H10,11,142.201,3.148,Other
+Cc1ccccc1N(CC1CO1)CC1CO1,40027-50-7,40027-50-7,0.0,C13H17NO2,16,219.284,1.599,Other
+ClCCCCCCCCCl,"Octane, 1,8-dichloro-",2162-99-4,0.0,C8H16Cl2,10,183.122,3.805,Halogenated_Aliph
+Clc1ccc(Cl)cc1,"1,4-Dichlorobenzene",106-46-7,0.0,C6H4Cl2,8,147.004,2.993,Other
+Clc1cccc2ccccc12,1-Chloronaphthalene,90-13-1,0.0,C10H7Cl,11,162.619,3.493,Other
+ClCc1ccccc1Cl,2-Chlorobenzyl chloride,611-19-8,0.0,C7H6Cl2,9,161.031,3.079,Halogenated_Aliph
+FC(F)(Br)C(F)(F)Br,"1,2-Dibromo-1,1,2,2-tetrafluoroethane",124-73-2,0.0,C2Br2F4,8,259.822,2.962,PFAS
+FC(F)(F)C1(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C1(F)C(F)(F)F,306-98-9,306-98-9,0.0,C8F16,24,400.056,5.082,PFAS
+N#CCC(=O)O,Cyanoacetic acid,372-09-8,1.0,C3H3NO2,6,85.062,-0.015,Other
+N#Cc1cccnc1,3-Pyridinecarbonitrile,100-54-9,0.0,C6H4N2,8,104.112,0.953,Other
+N=C(N)S(=O)O,Amino(imino)methanesulfinic acid,1758-73-2,1.0,CH4N2O2S,6,108.122,-0.898,Other
+NC(=O)N=NC(N)=O,Azodicarbonamide,123-77-3,0.0,C2H4N4O2,8,116.08,-0.404,Other
+NCC(=O)O,Glycine,56-40-6,1.0,C2H5NO2,5,75.067,-0.97,Other
+NCCCC1OCC2(CO1)COC(CCCN)OC2,"2,4,8,10-Tetraoxaspiro[5.5]undecane-3,9-dipropanamine",21587-74-6,0.0,C13H26N2O4,19,274.361,0.196,Other
+NCCNCCNCCN,Triethylenetetramine,112-24-3,0.0,C6H18N4,10,146.238,-1.917,Other
+N#Cc1cc([N+](=O)[O-])ccc1N,2-Amino-5-nitrobenzonitrile,17420-30-3,0.0,C7H5N3O2,12,163.136,1.049,Other
+Nc1ccc2c(S(=O)(=O)O)cccc2c1S(=O)(=O)O,"2-Aminonaphthalene-1,5-disulfonic acid",117-62-4,0.0,C10H9NO6S2,19,303.317,0.915,Surfactant_Ethox_Sulf
+O=C(Nc1ccc(Cl)cc1)Nc1ccc(Cl)c(Cl)c1,Triclocarban,101-20-2,0.0,C13H9Cl3N2O,19,315.587,5.291,Other
+O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)C(Cl)Cl,cis-Captafol,2425-06-1,0.0,C10H9Cl4NO2S,18,349.066,3.521,Halogenated_Aliph
+O=C1C=CC(=O)c2ccccc21,"1,4-Naphthoquinone",130-15-4,0.0,C10H6O2,12,158.156,1.622,Other
+O=C1CNC(=O)N1,Hydantoin,461-72-3,1.0,C3H4N2O2,7,100.077,-1.174,Other
+O=c1oc(=O)c2cc3c(=O)oc(=O)c3cc12,"1H,3H-Benzo(1,2-c:4,5-c')difuran-1,3,5,7-tetrone",89-32-7,1.0,C10H2O6,16,218.12,-0.505,Other
+O=C1c2ccccc2C(=O)N1SC(F)(Cl)Cl,Fluorofolpet,719-96-0,0.0,C9H4Cl2FNO2S,16,280.107,2.989,Halogenated_Aliph
+O=S1(=O)CCCO1,"1,3-Propane sultone",1120-71-4,1.0,C3H6O3S,7,122.145,-0.263,Surfactant_Ethox_Sulf
+O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,Perfluoromyristic acid,376-06-7,0.0,C14HF27O2,43,714.106,8.257,PFAS
+O=C(O)C1CCCCC1C(=O)OC(=O)C1CCCCC1C(=O)O,13149-00-3,13149-00-3,0.0,C16H22O7,23,326.345,1.838,Alkyl_Aliphatic
+O=C(O)c1ccc(C(=O)O)nc1,"2,5-Pyridinedicarboxylic acid",100-26-5,0.0,C7H5NO4,12,167.12,0.478,Other
+OCC(O)C(O)C(O)C(O)CO,D-Glucitol,50-70-4,1.0,C6H14O6,12,182.172,-3.585,Other
+OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,"1-Undecanol, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11-eicosafluoro-",307-70-0,0.0,C11H4F20O,32,532.112,5.962,PFAS
+OCC1CC23CCC1(CC2)CC3CO,Tricyclodecanedimethanol,26896-48-0,0.0,C12H20O2,14,196.29,1.558,Other
+OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1,2,2-Tetrahydroperfluoro-1-decanol",678-39-7,0.0,C10H5F17O,28,464.115,5.378,PFAS
+O=C(OCCO)c1ccc(C(=O)OCCO)cc1,bis(Hydroxyethyl) terephthalate,959-26-2,1.0,C12H14O6,18,254.238,-0.015,Other
+O=C1c2ccccc2C(=O)C1c1nc2ccccc2c(Br)c1O,C.I. Disperse Yellow 64,10319-14-9,0.0,C18H10BrNO3,23,368.186,3.866,Other
+O=Cc1ccc(O)cc1,p-Hydroxybenzaldehyde,123-08-0,1.0,C7H6O2,9,122.123,1.205,Other
+O=C(c1ccc(O)cc1)c1ccc(O)c(O)c1O,"2,3,4,4'-Tetrahydroxybenzophenone",31127-54-5,0.0,C13H10O5,18,246.218,1.74,Other
+S=C1NCCN1,Ethylene thiourea,96-45-7,0.0,C3H6N2S,6,102.162,-0.536,Other
+O=[N+]([O-])C(Br)(CO)CO,Bronopol,52-51-7,0.0,C3H6BrNO4,9,199.988,-0.661,Halogenated_Aliph
+O=[N+]([O-])c1cc(Cl)ccc1Cl,"1,4-Dichloro-2-nitrobenzene",89-61-2,0.0,C6H3Cl2NO2,11,192.001,2.902,Other
+O=[N+]([O-])c1ccc(CCl)cc1,4-Nitrobenzyl chloride,100-14-1,0.0,C7H6ClNO2,11,171.583,2.334,Halogenated_Aliph
+O=[N+]([O-])c1cccc(Cl)c1Cl,"2,3-Dichloronitrobenzene",3209-22-1,0.0,C6H3Cl2NO2,11,192.001,2.902,Other
+c1c[nH]cn1,Imidazole,288-32-4,1.0,C3H4N2,5,68.079,0.41,Other
+c1ccc2n[nH]nc2c1,"1,2,3-Benzotriazole",95-14-7,0.0,C6H5N3,9,119.127,0.958,Other

@@ -1,0 +1,11 @@
+dataset,task,raw_records,rejected_heavy_metal,rejected_other,label_conflicts,final_unique,source
+OPERA_LogP,reg,14050,10,11,0,14021,"US EPA OPERA S1 (Mansouri et al., 2018)"
+OPERA_WS,reg,4224,10,1,0,4189,"US EPA OPERA S1 (Mansouri et al., 2018)"
+OPERA_VP,reg,2713,9,1,0,2701,"US EPA OPERA S1 (Mansouri et al., 2018)"
+OPERA_BP,reg,5435,18,1,0,5414,"US EPA OPERA S1 (Mansouri et al., 2018)"
+OPERA_MP,reg,8653,25,3,0,8571,"US EPA OPERA S1 (Mansouri et al., 2018)"
+OPERA_RBioDeg,cls,1608,1,0,0,1602,"US EPA OPERA S1 (Mansouri et al., 2018)"
+BCF_Curated,reg,1690,0,0,0,1690,FF-DMPNN BCF compiled experimental set + 18 PFAS external (Zhao et al.)
+EnviroTox_FISH,reg,28358,355,90,0,2202,"HESI EnviroTox v2.0.0 Acute (Connors et al., 2019)"
+EnviroTox_INVERT,reg,14047,355,90,0,1883,"HESI EnviroTox v2.0.0 Acute (Connors et al., 2019)"
+EnviroTox_GHS_Min,reg_ghs,47250,355,90,0,2982,"HESI EnviroTox v2.0.0 Acute Min(Fish,Invert,Algae)"

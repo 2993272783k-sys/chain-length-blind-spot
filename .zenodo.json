@@ -1,0 +1,26 @@
+{
+  "title": "The Chain-Length Blind Spot: Auditing Binary Fingerprint Degeneracy and Read-Across Failure Across Homologous Environmental Contaminants",
+  "description": "Code, curated analysis-ready datasets, result tables, and publication figures for an audit of binary circular fingerprint degeneracy and read-across failure across homologous environmental contaminants.",
+  "creators": [
+    {
+      "name": "Kui, Haobo",
+      "affiliation": "College of Chemistry and Chemical Engineering, Harbin Normal University, Harbin 150025, China"
+    }
+  ],
+  "upload_type": "software",
+  "publication_date": "2026-12-03",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "environmental cheminformatics",
+    "molecular similarity",
+    "binary fingerprint",
+    "read-across",
+    "q-RASAR",
+    "PFAS",
+    "applicability domain"
+  ],
+  "notes": "Code and derived data. Raw third-party datasets are not redistributed; download instructions are in data/README.md."
+}
