@@ -91,7 +91,7 @@ def save_fig(fig, name):
 # ==============================================================================
 def make_fig1():
     fig = plt.figure(figsize=(10.5, 4.3))
-    gs = gridspec.GridSpec(1, 2, width_ratios=[1.12, 1.0], wspace=0.28)
+    gs = gridspec.GridSpec(1, 2, width_ratios=[1.12, 1.0], wspace=0.28, bottom=0.28, top=0.88)
 
     # Panel A: PFCA homologous series C3..C14 similarity to PFOA (C8)
     ax1 = fig.add_subplot(gs[0])
@@ -110,17 +110,18 @@ def make_fig1():
     ax1.plot(cs, sim_bin, "-o", color=C_BIN, lw=2.0, ms=5.5, label="Binary Morgan $r=2$ (Tanimoto)")
     ax1.plot(cs, sim_cnt, "-s", color=C_CNT, lw=2.0, ms=5.0, label="Count Morgan $r=2$ (Ruzicka)")
     ax1.plot(cs, sim_ap, "-^", color=C_AP, lw=1.8, ms=5.0, label="Count AtomPair (Ruzicka)")
-    ax1.axvline(8, color=C_GRAY, ls="--", lw=1.0, alpha=0.8)
-    ax1.text(8.22, 0.90, "Reference:\nPFOA ($C_8$)", fontsize=7.5, color="#333333")
-    ax1.annotate("Degeneracy onset\n($C_6$: $T_{\\mathrm{bin}}=1.000$)", xy=(6, 1.0), xytext=(2.85, 0.87),
+    ax1.axvline(8, color=C_GRAY, ls="--", lw=1.0, alpha=0.8, label="PFOA reference ($C_8$)")
+    ax1.annotate("Degeneracy onset\n($C_6$: $T_{\\mathrm{bin}}=1.000$)", xy=(6, 1.0), xytext=(6.18, 1.035),
+                 ha="left", va="bottom",
                  arrowprops=dict(arrowstyle="->", color=C_BIN, lw=1.0), fontsize=7.3, color=C_BIN, fontweight="bold")
     ax1.set_xlabel("Perfluoroalkyl Carboxylic Acid Chain Length (Total Carbons)")
     ax1.set_ylabel("Similarity to PFOA ($C_8$)")
     ax1.set_xticks(cs)
     ax1.set_xticklabels([f"$C_{{{c}}}$" for c in cs])
-    ax1.set_ylim(0.28, 1.06)
+    ax1.set_ylim(0.28, 1.13)
     ax1.set_xlim(2.7, 14.3)
-    ax1.legend(loc="lower left", frameon=True, framealpha=0.94, edgecolor="#CCCCCC", fontsize=7.2)
+    ax1.legend(loc="upper left", bbox_to_anchor=(0.0, -0.26), ncol=2, frameon=False,
+               fontsize=6.3, columnspacing=0.9, handlelength=1.8, labelspacing=0.35)
     ax1.set_title("A. Exact Binary Degeneracy Onset in PFAS Homologs", loc="left", pad=8)
 
     # Panel B: Split heatmap (upper=Binary Morgan r=2, lower=Count Morgan r=2) for actual BCF_Curated PFCAs (C4-C18)
@@ -192,16 +193,27 @@ def make_fig2():
                      capprops=dict(color=C_BIN, lw=1.0))
     rng = np.random.default_rng(7)
     for idx, vals in enumerate(box_data, start=1):
-        sub_v = vals if len(vals) <= 120 else rng.choice(vals, 120, replace=False)
+        if len(vals) <= 120:
+            sub_v = vals
+            max_pos = int(np.argmax(vals))
+        else:
+            max_pos = int(np.argmax(vals))
+            other_idx = np.delete(np.arange(len(vals)), max_pos)
+            chosen = np.concatenate(([max_pos], rng.choice(other_idx, 119, replace=False)))
+            sub_v = vals[chosen]
+            max_pos = 0
         xj = idx + rng.uniform(-0.18, 0.18, size=len(sub_v))
         ax1.scatter(xj, sub_v, s=7, color=C_BIN, alpha=0.28, edgecolors="none", zorder=2)
+        ax1.scatter(xj[max_pos], sub_v[max_pos], s=20, color="#7F0000", alpha=0.9,
+                    edgecolors="white", linewidths=0.4, zorder=4)
         ax1.text(idx, min(max(vals), 4.6) + 0.14, f"{med_sigs[idx-1]:.2f}$\\sigma$", ha="center", va="bottom",
                  fontsize=6.8, color="#333333", fontweight="bold")
 
     ax1.axhline(1.0, color=C_GRAY, ls="--", lw=0.9, alpha=0.8)
-    ax1.text(0.55, 1.07, "1.0 $\\sigma_y$ (dataset SD)", fontsize=7.2, color=C_GRAY)
+    ax1.text(0.55, 5.18, "Dashed line: 1.0 $\\sigma_y$ (dataset SD)", fontsize=6.8, color=C_GRAY,
+             ha="left", va="top")
     ax1.set_xticks(range(1, len(CONT_ENDPOINTS) + 1))
-    ax1.set_xticklabels([f"{SHORT_NAMES[d]}\n(n={n_pairs_list[i]})" for i, d in enumerate(CONT_ENDPOINTS)], fontsize=7.3)
+    ax1.set_xticklabels([f"{SHORT_NAMES[d]}\nn={n_pairs_list[i]}" for i, d in enumerate(CONT_ENDPOINTS)], fontsize=7.1)
     ax1.set_ylabel("Standardized Property Gap $|\\Delta y| / \\sigma_y$ at $T_{\\mathrm{bin}} = 1.000$")
     ax1.set_ylim(-0.1, 5.4)
     ax1.set_title("A. True Property Gaps Among $T_{\\mathrm{bin}}=1.000$ Pairs ($\\Delta n \\geq 2$)", loc="left", pad=8)
@@ -230,7 +242,7 @@ def make_fig2():
     rho_ap, _ = spearmanr(subp["dk"], subp["t_cnt_ap"])
 
     ax2.plot(dks, np.ones_like(dks, dtype=float), "-o", color=C_BIN, lw=2.0, ms=4.5,
-             label="Binary Morgan $r=2$ & Bin. Tversky ($\\rho=$ undef.)")
+             label="Binary Morgan / Tversky\n($\\rho$ undefined)")
     ax2.errorbar(dks, grp[("t_cnt_m2", "mean")], yerr=grp[("t_cnt_m2", "std")].fillna(0),
                  fmt="-s", color=C_CNT, lw=1.8, ms=4.5, capsize=2.5,
                  label=f"Count Morgan $r=2$ ($\\rho = {rho_m2:.2f}$)")
@@ -243,7 +255,8 @@ def make_fig2():
     ax2.set_ylabel("Pairwise Structural Similarity (OPERA LogP)")
     ax2.set_ylim(0.06, 1.07)
     ax2.set_xticks(dks)
-    ax2.legend(loc="lower left", frameon=True, framealpha=0.94, edgecolor="#CCCCCC", fontsize=7.1)
+    ax2.legend(loc="lower left", bbox_to_anchor=(0.0, 0.0), frameon=True, framealpha=0.96,
+               edgecolor="#CCCCCC", fontsize=6.4, borderpad=0.35, labelspacing=0.35)
     ax2.set_title("B. Monotonic Decay vs. Flat Binary Degeneracy", loc="left", pad=8)
 
     save_fig(fig, "fig2_property_spread_and_decay")
@@ -307,9 +320,9 @@ def make_fig3():
     ax2.bar(x - 0.5 * w2, pool_vals, width=w2, color=C_POOL, alpha=0.88,
             label="Bin. Morgan / Bin. Tversky All-Ties Pool (100%)")
     ax2.bar(x + 0.5 * w2, cnt_vals, width=w2, color=C_CNT, alpha=0.90,
-            label="Count Morgan $r=2$ (zero jitter)")
+            label="Count Morgan $r=2$ (All-Ties Pool)")
     ax2.bar(x + 1.5 * w2, ap_vals, width=w2, color=C_AP, alpha=0.90,
-            label="Count AtomPair (zero jitter)")
+            label="Count AtomPair (All-Ties Pool)")
 
     ax2.axhline(100.0, color=C_GRAY, ls="--", lw=0.8, alpha=0.7)
     ax2.set_xticks(x)
@@ -407,20 +420,21 @@ def make_fig5():
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.2, 4.4), gridspec_kw={"wspace": 0.28})
 
-    # Panel A: Regulatory FNR (%) with exact FN/Pos labels across 5 key regulatory checks
+    # Panel A: Regulatory FNR (%) with exact FN/Pos labels across all six regulatory checks
     scenarios = [
-        ("OPERA_LogP", "REACH_AnnexXIII_LogKow>=4.5", "REACH Screen\nLogKow≥4.5\n(Pos=132)"),
-        ("BCF_Curated", "REACH_B_LogBCF>=3.301", "REACH B\nBCF≥2000\n(Pos=9)"),
-        ("BCF_Curated", "REACH_vB_LogBCF>=3.699", "REACH vB\nBCF≥5000\n(Pos=4)"),
-        ("EnviroTox_INVERT", "GHS_Acute_Cat1_<=1mgL", "GHS Cat 1\nInvert ≤1mg/L\n(Pos=33)"),
-        ("EnviroTox_GHS_Min", "GHS_Acute_Cat1_<=1mgL", "GHS Cat 1\nMin ≤1mg/L\n(Pos=54)"),
+        ("OPERA_LogP", "REACH_AnnexXIII_LogKow>=4.5", "REACH\nLog Kow\n≥4.5\nPos=132"),
+        ("BCF_Curated", "REACH_B_LogBCF>=3.301", "REACH B\nBCF\n≥2000\nPos=9"),
+        ("BCF_Curated", "REACH_vB_LogBCF>=3.699", "REACH vB\nBCF\n≥5000\nPos=4"),
+        ("EnviroTox_FISH", "GHS_Acute_Cat1_<=1mgL", "GHS Fish\nCat. 1\n≤1 mg/L\nPos=23"),
+        ("EnviroTox_INVERT", "GHS_Acute_Cat1_<=1mgL", "GHS Invert\nCat. 1\n≤1 mg/L\nPos=33"),
+        ("EnviroTox_GHS_Min", "GHS_Acute_Cat1_<=1mgL", "GHS Min\nCat. 1\n≤1 mg/L\nPos=54"),
     ]
     x = np.arange(len(scenarios))
     w = 0.20
 
     s_mid, s_lo, s_hi = [], [], []
     pool_fnr, cnt_fnr, ap_fnr = [], [], []
-    pool_lbls, cnt_lbls = [], []
+    pool_lbls, cnt_lbls, ap_lbls = [], [], []
 
     for ds, rule, _ in scenarios:
         sub = t3[(t3["scope"] == "Degenerate") & (t3["dataset"] == ds) & (t3["rule"] == rule)]
@@ -442,6 +456,7 @@ def make_fig5():
         ap_fnr.append(float(r_ap["FNR_pct"]))
         pool_lbls.append(f"{int(r_bp['FN'])}/{int(pos)}")
         cnt_lbls.append(f"{int(r_cp['FN'])}/{int(pos)}")
+        ap_lbls.append(f"{int(r_ap['FN'])}/{int(pos)}")
 
     ax1.bar(x - 1.5 * w, s_mid, width=w, color=C_BIN, alpha=0.88,
             yerr=[s_lo, s_hi], capsize=2.5, error_kw=dict(ecolor="black", lw=1.0),
@@ -453,18 +468,17 @@ def make_fig5():
     ax1.bar(x + 1.5 * w, ap_fnr, width=w, color=C_AP, alpha=0.90,
             label="Count AtomPair (Pool)")
 
-    # Annotate exact FN/Pos cleanly without collision
+    # Use one three-line label per group so exact counts cannot collide across adjacent bars.
     for i in range(len(scenarios)):
-        y_off_p = 2.2 if i != 4 else 5.5
-        ax1.text(x[i] - 0.5 * w, pool_fnr[i] + y_off_p, pool_lbls[i], ha="center", va="bottom",
-                 fontsize=6.2, color="#995500", fontweight="bold")
-        ax1.text(x[i] + 0.65 * w, cnt_fnr[i] + 2.0, cnt_lbls[i], ha="center", va="bottom",
-                 fontsize=6.2, color=C_CNT, fontweight="bold")
+        group_top = max(s_mid[i] + s_hi[i], pool_fnr[i], cnt_fnr[i], ap_fnr[i]) + 3.0
+        label = f"BP {pool_lbls[i]}\nCM {cnt_lbls[i]}\nAP {ap_lbls[i]}"
+        ax1.text(x[i], group_top, label, ha="center", va="bottom", linespacing=1.05,
+                 fontsize=5.9, color="#333333", fontweight="bold")
 
     ax1.set_xticks(x)
     ax1.set_xticklabels([s[2] for s in scenarios], fontsize=7.2)
     ax1.set_ylabel("Hazard False Negative Rate (FNR, %)")
-    ax1.set_ylim(0, 140)
+    ax1.set_ylim(0, 150)
     ax1.legend(loc="upper right", frameon=True, framealpha=0.94, fontsize=6.7)
     ax1.set_title("A. Regulatory Hazard False Negatives (Degenerate Subset)", loc="left", pad=8)
 
