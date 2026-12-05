@@ -425,9 +425,9 @@ def make_fig5():
         ("OPERA_LogP", "REACH_AnnexXIII_LogKow>4.5", "REACH\nLog Kow\n>4.5\nPos=130"),
         ("BCF_Curated", "REACH_B_LogBCF>=3.301", "REACH B\nBCF\n≥2000\nPos=9"),
         ("BCF_Curated", "REACH_vB_LogBCF>=3.699", "REACH vB\nBCF\n≥5000\nPos=4"),
-        ("EnviroTox_FISH", "GHS_Acute_Cat1_<=1mgL", "GHS Fish\nproxy\n≤1 mg/L\nPos=23"),
-        ("EnviroTox_INVERT", "GHS_Acute_Cat1_<=1mgL", "GHS Invert\nproxy\n≤1 mg/L\nPos=33"),
-        ("EnviroTox_GHS_Min", "GHS_Acute_Cat1_<=1mgL", "GHS Min\nproxy\n≤1 mg/L\nPos=54"),
+        ("EnviroTox_FISH", "GHS_Cat1_proxy_<=1mgL", "GHS Fish\nproxy\n≤1 mg/L\nPos=23"),
+        ("EnviroTox_INVERT", "GHS_Cat1_proxy_<=1mgL", "GHS Invert\nproxy\n≤1 mg/L\nPos=33"),
+        ("EnviroTox_GHS_Min", "GHS_Cat1_proxy_<=1mgL", "GHS Min\nproxy\n≤1 mg/L\nPos=54"),
     ]
     x = np.arange(len(scenarios))
     w = 0.20

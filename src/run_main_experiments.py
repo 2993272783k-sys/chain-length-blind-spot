@@ -548,7 +548,7 @@ def main():
             reg_rules.append(("REACH_B_LogBCF>=3.301", np.log10(2000), "ge"))
             reg_rules.append(("REACH_vB_LogBCF>=3.699", np.log10(5000), "ge"))
         elif ds_name in ("EnviroTox_FISH", "EnviroTox_INVERT", "EnviroTox_GHS_Min"):
-            reg_rules.append(("GHS_Acute_Cat1_<=1mgL", 0.0, "le"))
+            reg_rules.append(("GHS_Cat1_proxy_<=1mgL", 0.0, "le"))
         elif ds_name == "OPERA_RBioDeg":
             reg_rules.append(("REACH_P_NotReadyBiodeg(0)", 0.5, "le"))
 
