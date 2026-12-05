@@ -28,11 +28,12 @@ pip install -r requirements.txt
 
 python src/run_main_experiments.py
 python src/run_qrasar_audit.py
+python src/run_grouped_qrasar.py
 python src/make_figures.py
 python src/make_graphical_abstract.py
 ```
 
-`run_main_experiments.py` uses the curated files in `data/processed/` and writes tables and predictions to `results/`. `make_figures.py` reads those tables and writes `figures/`.
+`run_main_experiments.py` uses the curated files in `data/processed/` and writes tables and predictions to `results/`. `run_qrasar_audit.py` performs the random-fold q-RASAR audit, while `run_grouped_qrasar.py` performs the formula-homology-grouped five-fold sensitivity analysis. `make_figures.py` reads those tables and writes `figures/`.
 
 To rebuild `data/processed/` from the raw public data, follow [`data/README.md`](data/README.md) and run:
 

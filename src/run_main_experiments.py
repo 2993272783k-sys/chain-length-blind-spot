@@ -8,7 +8,7 @@ Implements all 5 experimental modules across 10 curated datasets (9 main + GHS_M
   Module B: Table 2 - 10 Pure-Structure Metrics x All Endpoints (Global AND Degenerate Subset,
                       Strict top-k (k=1,3,5), All-Ties Pooling, 10-shuffle Tie-Breaking Jitter)
   Module C: Table 3 - Regulatory Hazard Misclassification Audit (exact FN/Positives for REACH B/vB,
-                      REACH logKow>=4.5 screening, GHS Acute Cat 1 <=1 mg/L, RBioDeg flips)
+                      REACH logKow>4.5 screening, GHS threshold-screening proxy <=1 mg/L, RBioDeg flips)
   Module D: Long-Chain Neighbor Selection Fidelity, BCF Inverted-U Chain Segments, and AD Threshold Audit
   Module E: Section 4 Practical Hybrid Remedy (Count Morgan + Size/Chain-Length Hybrid)
 
@@ -306,12 +306,19 @@ def cls_metrics(y_true, y_score, thresh=0.5):
 
 def reg_threshold_audit(y_true, y_pred, thresh, direction="ge"):
     """
-    direction='ge': positive hazard if y >= thresh (REACH logKow >= 4.5, logBCF >= 3.301 / 3.699)
-    direction='le': positive hazard if y <= thresh (GHS Acute Aquatic Cat 1 <= 0.0 i.e. <= 1 mg/L)
+    direction='ge': positive hazard if y >= thresh (REACH B/vB logBCF >= 3.301 / 3.699)
+    direction='gt': positive hazard if y > thresh (REACH Annex XIII logKow > 4.5;
+                    ECHA guidance uses a strict boundary, so the two exact 4.5 values
+                    are not counted as positives)
+    direction='le': positive hazard if y <= thresh (GHS threshold-screening proxy
+                    <= 0.0 i.e. <= 1 mg/L; not a formal Acute Category 1 classification)
     """
     if direction == "ge":
         pos_true = y_true >= thresh
         pos_pred = y_pred >= thresh
+    elif direction == "gt":
+        pos_true = y_true > thresh
+        pos_pred = y_pred > thresh
     else:
         pos_true = y_true <= thresh
         pos_pred = y_pred <= thresh
@@ -536,7 +543,7 @@ def main():
         # ---- MODULE C: Table 3 - Regulatory Hazard Misclassification Audit ----
         reg_rules = []
         if ds_name == "OPERA_LogP":
-            reg_rules.append(("REACH_AnnexXIII_LogKow>=4.5", 4.5, "ge"))
+            reg_rules.append(("REACH_AnnexXIII_LogKow>4.5", 4.5, "gt"))
         elif ds_name == "BCF_Curated":
             reg_rules.append(("REACH_B_LogBCF>=3.301", np.log10(2000), "ge"))
             reg_rules.append(("REACH_vB_LogBCF>=3.699", np.log10(5000), "ge"))

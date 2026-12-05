@@ -151,19 +151,19 @@ def bootstrap_regulatory_cis():
     """Compute 1,000-resample bootstrap 95% CIs for key regulatory FNR and BA on Degenerate Subset."""
     rng = np.random.default_rng(2026)
     configs = [
-        ("OPERA_LogP", "REACH_LogKow>=4.5", 4.5, "ge"),
+        ("OPERA_LogP", "REACH_LogKow>4.5", 4.5, "gt"),
         ("BCF_Curated", "REACH_B_LogBCF>=3.301", np.log10(2000), "ge"),
         ("BCF_Curated", "REACH_vB_LogBCF>=3.699", np.log10(5000), "ge"),
-        ("EnviroTox_FISH", "GHS_Cat1_<=1mgL", 0.0, "le"),
-        ("EnviroTox_INVERT", "GHS_Cat1_<=1mgL", 0.0, "le"),
-        ("EnviroTox_GHS_Min", "GHS_Cat1_<=1mgL", 0.0, "le"),
+        ("EnviroTox_FISH", "GHS_Cat1_proxy_<=1mgL", 0.0, "le"),
+        ("EnviroTox_INVERT", "GHS_Cat1_proxy_<=1mgL", 0.0, "le"),
+        ("EnviroTox_GHS_Min", "GHS_Cat1_proxy_<=1mgL", 0.0, "le"),
     ]
     out_rows = []
     for ds, rule, thresh, direction in configs:
         df = pd.read_csv(f"results/predictions/{ds}_loo_preds.csv")
         sub = df[df["is_degen"]].reset_index(drop=True)
         yt = sub["y"].values
-        pos_true = (yt >= thresh) if direction == "ge" else (yt <= thresh)
+        pos_true = (yt >= thresh) if direction == "ge" else ((yt > thresh) if direction == "gt" else (yt <= thresh))
         n = len(yt)
         for col, lbl in [
             ("Bin_Morgan_r2_pool", "Bin_Morgan_r2 (All-Ties Pool)"),
@@ -171,7 +171,7 @@ def bootstrap_regulatory_cis():
             ("Count_AtomPair_pool", "Count_AtomPair (Pool)"),
         ]:
             yp = sub[col].values
-            pos_pred = (yp >= thresh) if direction == "ge" else (yp <= thresh)
+            pos_pred = (yp >= thresh) if direction == "ge" else ((yp > thresh) if direction == "gt" else (yp <= thresh))
             fnrs, bas = [], []
             for _ in range(1000):
                 idx = rng.integers(0, n, size=n)
